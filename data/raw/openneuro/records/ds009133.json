@@ -1,0 +1,108 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds009133",
+  "payload": {
+    "created": "2026-11-20T05:19:56.101Z",
+    "id": "ds009133",
+    "latestSnapshot": {
+      "created": "2026-11-23T01:12:53.000Z",
+      "description": {
+        "Authors": [
+          "Joshua Rawsthorne",
+          "Tina Tang",
+          "Nahian Chowdhury"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds009133.v2.0.0",
+        "Funding": null,
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "Effects of Active and Sham tDCS on Pain Perception and Brain Activity",
+        "ReferencesAndLinks": null
+      },
+      "readme": "This dataset contains raw neurophysiological and pain-outcome data from 42 human participants who took part in up to three experimental sessions. Across the sessions, the study compared three transcranial direct current stimulation (tDCS) conditions: \n- Active (2 mA)\n- Minimal intensity (0.3 mA)\n- Low intensity (0.0 mA). \n\nData are organised by participant (`sub-XX`) and session (`ses-01`, `ses-02`, and `ses-03`). Within each session, resting-state EEG recordings are labelled `task-rest` and TMS-evoked EEG recordings are labelled `task-tep`. The acquisition labels `acq-01pre` and `acq-02post` identify recordings collected before and after the session’s stimulation procedure. TEP refers to a TMS-evoked potential, which is the EEG response measured following a TMS pulse. The accompanying pain-outcome data include pain ratings, heat pain threshold (HPT), and pressure pain threshold (PPT), with `post-0` and `post-30` indicating measurements collected immediately and 30 minutes after stimulation, respectively.\n\nThe EEG and TMS-EEG recordings are stored in BrainVision format as linked `.vhdr`, `.vmrk`, and `.eeg` files. The `.vhdr` file should be opened when loading a recording, the `.eeg` file contains the recorded EEG signal, and the `.vmrk` file contains the associated event and stimulus markers. Original motor-evoked potential files named `MEPpre`, `MEPpost5`, and `MEPpost35` are retained as text files under `sourcedata`; these are source MEP recordings and have not been converted into validated EMG-BIDS files. All EEG and TMS-EEG recordings are raw and have not been preprocessed, so users should apply and document appropriate filtering, re-referencing, artefact removal, and TMS-artefact correction before analysis.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "eeg"
+        ],
+        "secondaryModalities": [],
+        "sessions": [
+          "03",
+          "01",
+          "02"
+        ],
+        "size": 203110728342,
+        "subjects": [
+          "07",
+          "03",
+          "10",
+          "02",
+          "11",
+          "04",
+          "06",
+          "12",
+          "01",
+          "20",
+          "19",
+          "18",
+          "29",
+          "26",
+          "24",
+          "15",
+          "34",
+          "42",
+          "05",
+          "21",
+          "37",
+          "43",
+          "22",
+          "27",
+          "23",
+          "31",
+          "40",
+          "09",
+          "14",
+          "28",
+          "16",
+          "17",
+          "30",
+          "38",
+          "39",
+          "32",
+          "35",
+          "33",
+          "41",
+          "08",
+          "13",
+          "36"
+        ],
+        "tasks": [
+          "rest",
+          "tep"
+        ],
+        "totalFiles": 2248
+      },
+      "tag": "2.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": false,
+      "ages": [],
+      "associatedPaperDOI": "N/A",
+      "dataProcessed": null,
+      "dxStatus": "Healthy / Control",
+      "grantFunderName": "Neuroscience Research Australia / Rebecca Cooper Foundation",
+      "modalities": [
+        "eeg"
+      ],
+      "species": "Human",
+      "studyDesign": "Cross-over",
+      "studyDomain": "TMS, EEG, TMS-EEG",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-11-22T22:36:53.111Z"
+  },
+  "source": "openneuro"
+}

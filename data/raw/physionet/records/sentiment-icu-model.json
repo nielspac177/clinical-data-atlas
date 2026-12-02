@@ -1,0 +1,43 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "sentiment-icu-model",
+  "payload": {
+    "abstract": "<p>Research has shown that reliance on general-domain lexicons and tools are ineffective in capturing clinical sentiment from ICU clinical notes. However, general-domain methods are prevalent due to difficulty of accessing appropriate clinical data and limited time that specialized clinicians can provide to manually label such data, which is required for models&rsquo; development. As a result, clinical sentiment has been under-researched, and no effective model was found for classifying clinical sentiment. This resource addresses this gap by providing an effective model trained for distinguishing clinical sentiment in ICU clinical notes.</p>\n<p>This model was trained on clinical notes extracted from MIMIC-III using specific labeling scheme and evaluated vs. clinicians labeling. It enables investigation of clinical sentiment polarity on Intensive Care Unit (ICU) clinical notes, and studying and improving different approaches to sentiment analysis in the clinical text.</p>\n<p>The model can be used directly for: (1) further training and evaluating as an independent AI supervised learning model, and (2) developing a hybrid approach incorporating linguistic features or lexicons.</p>\n<p>This model was initialized from ClinicalT5 provided in Physionet and trained for clinical sentiment classification. Because ClinicalT5 was trained on MIMIC-III and IV notes, and to avoid the potential leak of data, which can happen with encoder-decoder transformers, ClinicalT5 was only released by Physionet to credentialed users. Therefore, SentimentICUModel is released within Physionet under the same conditions.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 411204479,
+    "core_doi": "10.13026/xkk7-fk71",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 449067019,
+    "public_project_uuid": "78441d9e-005c-4339-ab4a-0c0a56b0990d",
+    "publish_date": "2026-11-19",
+    "resource_type": "Model",
+    "short_description": "This model is a clinical large language model that effectively captures positivity or negativity (also referred to as clinical sentiment) about patients’ clinical progress in ICU clinical notes.",
+    "slug": "sentiment-icu-model",
+    "source_url": "https://physionet.org/content/sentiment-icu-model/1.0.0/",
+    "title": "SentimentICUModel: A Clinical Large Language Model for Clinical Sentiment Polarity Identification in ICU Clinical Notes",
+    "topics": [
+      "natural language processing",
+      "generative ai",
+      "large language models",
+      "critical care",
+      "generative artificial intelligence",
+      "sentiment analysis",
+      "nlp",
+      "clinical notes",
+      "clinical sentiment",
+      "llms"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/wqp4-ac75"
+  },
+  "source": "physionet"
+}

@@ -1,0 +1,142 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008821",
+  "payload": {
+    "created": "2026-09-15T15:05:50.625Z",
+    "id": "ds008821",
+    "latestSnapshot": {
+      "created": "2026-10-05T16:19:14.000Z",
+      "description": {
+        "Authors": [
+          "Raphaël Le Bouc",
+          "Gilles de Hollander",
+          "Marcus Grueschow",
+          "Rafael Polania",
+          "Christian C. Ruff"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008821.v1.0.0",
+        "Funding": [],
+        "HowToAcknowledge": "",
+        "License": "CC0",
+        "Name": "Value_pRF Experiment1",
+        "ReferencesAndLinks": []
+      },
+      "readme": "# Value_pRF Experiment1\n\n## Overview\nThis dataset contains functional MRI data from a behavioral economics experiment investigating how risky choices are made and how risk preferences change rapidly during decision-making. The data are organized according to the Brain Imaging Data Structure (BIDS) standard.\n\n## Publication\nRapid Changes in Risk Preferences Originate from Bayesian Inference on Parietal Magnitude Representations\n\nAuthors: Raphael Le Bouc, Gilles de Hollander, Marcus Grueschow, Shira M. Lupkin, Vincent B. McGinty, Rafael Polania, Christian C. Ruff\n\nPreprint: https://www.biorxiv.org/content/10.64898/2026.03.28.715037v1.full\n\n## Experiment Description\nIn Experiment1, participants completed a value rating task while undergoing fMRI scanning, and a choice task outside of the scanner. \nThe experiment examined whether the brain employs a probabilistic population code to represent value and value uncertainty. The study focuses on the ventromedial prefrontal cortex representations of value and their influence on preference instability, choice stochasticity, and confidence .\n\nThe Experiment2 dataset is available at https://openneuro.org/datasets/ds008822.\n\n## Dataset Contents\n- **Bold fMRI data**: Functional brain imaging during the value rating task\n- **Anatomical data**: High-resolution structural MRI for each participant\n\n## Data Organization\nData are organized according to BIDS standard with the following structure:\n\n```\ndataset_bids/\n├── sub-XX/\n│   ├── ses-01/\n│   │   ├── anat/\n│   │   │   └── anatomical images\n│   │   ├── func/\n│   │   │   ├── BOLD images\n│   │   └── fmap/\n│   │       └── fieldmap images\n│   └── ...other sessions...\n└── dataset_description.json\n```\n\n## Usage\nFor complete analysis code and scripts, see: https://github.com/ruffgroup/value_prf\n\n## License\nThis dataset is made available under the Public Domain Dedication and License v1.0. Full text: http://www.opendatacommons.org/licenses/pddl/1.0/\n\nWe request that researchers using this dataset acknowledge the authors and cite the associated publication.\n\n## Contact\nFor questions regarding this dataset, please contact the corresponding authors or visit the project repository.",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [
+          "00001"
+        ],
+        "size": 10673036423,
+        "subjects": [
+          "00022",
+          "00007",
+          "00016",
+          "00038",
+          "00006",
+          "00012",
+          "00032",
+          "00041",
+          "00039",
+          "00036",
+          "00035",
+          "00031",
+          "00029",
+          "00028",
+          "00027",
+          "00026",
+          "00025",
+          "00024",
+          "00023",
+          "00021",
+          "00018",
+          "00017",
+          "00014",
+          "00013",
+          "00011",
+          "00010",
+          "00009",
+          "00005",
+          "00004",
+          "00003",
+          "00002",
+          "00033",
+          "00019",
+          "00030",
+          "00020",
+          "00034"
+        ],
+        "tasks": [
+          "None",
+          "fmri"
+        ],
+        "totalFiles": 1088
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "mri"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-10-09T09:01:43.333Z"
+  },
+  "source": "openneuro"
+}

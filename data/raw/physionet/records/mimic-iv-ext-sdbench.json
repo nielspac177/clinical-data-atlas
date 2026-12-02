@@ -1,0 +1,41 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-sdbench",
+  "payload": {
+    "abstract": "<p>MIMIC-IV-Ext-SDBench contains 488 case records derived from MIMIC-IV emergency department encounters in which the patient was subsequently admitted as an inpatient. Each case is formatted primarily for use with the Sequential Diagnosis Benchmark, an interactive diagnostic-reasoning benchmark in which an agent starts from a brief vignette and must request further information iteratively from a gatekeeper agent that mediates access to the underlying case record. Once an agent emits a diagnosis, a judge agent grades it against the ground truth.</p>\n<p>Each MIMIC-IV-Ext-SDBench case provides an initial diagnosis-free vignette, the de-identified discharge summary and the ground truth diagnosis sourced from MIMIC-IV-Note v2.2. The dataset is split into 163 train, 254 validation and 71 clinician-reviewed test cases.</p>\n<p>Beyond its use as a dataset for SDBench specifically, it can be used as a curated dataset for other sequential and non-sequential diagnostic reasoning tasks, evaluations, and benchmarks, with the clinician-reviewed test set providing expert-checked ground truth diagnoses.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 2167386,
+    "core_doi": "10.13026/zf5m-xc44",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 6600474,
+    "public_project_uuid": "7a8e15ec-67bf-4add-aacf-7e5099d1e30c",
+    "publish_date": "2026-10-22",
+    "resource_type": "Database",
+    "short_description": "488 MIMIC-IV cases contain initial vignettes, discharge summaries, test names and diagnoses; 71 test cases are clinician-reviewed. Designed primarily for SDBench, they also support diagnostic benchmarks and clinical information extraction.",
+    "slug": "mimic-iv-ext-sdbench",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-sdbench/1.0.0/",
+    "title": "MIMIC-IV-Ext-SDBench: Sequential Diagnosis Benchmark Cases Derived from MIMIC-IV",
+    "topics": [
+      "llm evaluation",
+      "sdbench",
+      "sequential diagnosis",
+      "large language models",
+      "clinical reasoning",
+      "diagnostic reasoning",
+      "benchmark",
+      "cost-aware diagnosis"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/xdmx-ty42"
+  },
+  "source": "physionet"
+}

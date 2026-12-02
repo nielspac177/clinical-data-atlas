@@ -10,7 +10,7 @@
   "native_id": "HCC-TACE-Seg",
   "payload": {
     "datacite": {
-      "citationCount": 12,
+      "citationCount": 16,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -139,7 +139,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2022-08-17",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Hepatocellular carcinoma (HCC) is the most common primary liver with incidences doubled over the past two decades due to increasing risk factors. Despite surveillance, the majority of HCC cases are diagnosed at advanced stages that can be treated only using (Transarterial chemoembolization) TACE, or systemic therapy. TACE failure can occur to 60% of patients receiving the procedure, with subsequent financial and emotional burden. Radiomics have emerged as a new tool capable of predicting tumor response to TACE from pre-procedural CT study.\n\nThis retrospectively acquired data collection includes pre- and post-procedure CT imaging studies of 105 confirmed HCC patients who underwent TACE between 2002 and 2012 with an available treatment outcome, in the form of time-to-progression and overall survival. Baseline imaging includes multiphasic contrast-enhanced CT with no image artifacts (e.g. surgical clip) and was obtained 1-12 weeks (average 3 weeks) prior to the first TACE session. Semiautomatic segmentation of liver, tumor, and blood vessels created using AMIRA was manually clinically curated. These segmentations of each pre-procedural CT study were done for the purpose of algorithm training for prediction and automatic liver tumor segmentation, and are provided here (NIfTI converted to DICOM-SEG format).",
@@ -149,7 +154,10 @@
       ],
       "doi": "10.7937/tcia.5fna-0924",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "XLSX"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -160,7 +168,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 10,
+      "metadataVersion": 14,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -220,7 +228,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Hepatocellular Carcinoma"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Liver"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -240,12 +267,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:05Z",
+      "updated": "2026-11-12T20:54:34Z",
       "url": "https://www.cancerimagingarchive.net/collection/hcc-tace-seg/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 12767
+      "viewCount": 15258
     },
     "nbia": {
       "body_parts": [

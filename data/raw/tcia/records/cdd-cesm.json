@@ -6,7 +6,7 @@
   "native_id": "cdd-cesm",
   "payload": {
     "datacite": {
-      "citationCount": 4,
+      "citationCount": 5,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -81,7 +81,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2021-12-31",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Deep learning (DL) has a promising potential in reducing the workload of radiologists and helping them provide a more accurate diagnosis. However, fully annotated and large-sized datasets are required. This dataset is a collection of 2,006 high-resolution Contrast-enhanced spectral mammography (CESM) images with annotations and medical reports. \nAcquisition protocol: \n\nCESM is done using the standard digital mammography equipment, with additional software that performs dual-energy image acquisition. Two minutes after intravenously injecting the patient with non-ionic low-osmolar iodinated contrast material (dose: 1.5 mL/kg), craniocaudal (CC) and mediolateral oblique (MLO) views are obtained. Each view comprises two exposures, one with low energy (peak kilo-voltage values ranging from 26 to 31kVp) and one with high energy (45 to 49 kVp). Low and high-energy images are then recombined and subtracted through appropriate image processing to suppress the background breast parenchyma. A complete examination is carried out in about 5-6 minutes.\n\nImage preprocessing:\n\nThe images were converted from DICOM to JPEG using RadiAnt with best 100% image quality (lossless).  They have an average of 2355 x 1315 pixels.\n\nSupporting data:\n\nFull medical reports are also provided for each case (DOCX) along with manual segmentation annotation for the abnormal findings in each image (CSV file).  Each image with its corresponding manual annotation (breast composition, mass shape, mass margin, mass density, architectural distortion, asymmetries, calcification type, calcification distribution, mass enhancement pattern, non-mass enhancement pattern, non-mass enhancement distribution, and overall BIRADS assessment) is compiled into 1 Excel file. \n\nhttps://www.robots.ox.ac.uk/~vgg/software/via/via.html was used for the segmentation annotation.  It can be used to show the annotations on the images by clicking on Annotation--> import annotations (from csv), and then proceeding to upload any image to view the annotations drawn over it.  Moreover, a helper repository is created to help with pre-processing, model training, model evaluation, and segmentation annotation loading: https://github.com/omar-mohamed/CDD-CESM-Dataset\n\nRegarding the tabs on the annotations Excel file, these are commonly used radiological descriptors as defined by the American College of Radiology 2013 lexicon.",
@@ -91,7 +96,13 @@
       ],
       "doi": "10.7937/29kw-ae92",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DOCX",
+        "JPG",
+        "XLSX",
+        "ZIP"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -102,7 +113,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 11,
+      "metadataVersion": 15,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -142,7 +153,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Breast"
+        },
+        {
+          "subject": "Breast Cancer"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -162,12 +192,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:05Z",
+      "updated": "2026-11-12T20:50:45Z",
       "url": "https://www.cancerimagingarchive.net/collection/cdd-cesm/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 6849
+      "viewCount": 8140
     },
     "nbia": null
   },

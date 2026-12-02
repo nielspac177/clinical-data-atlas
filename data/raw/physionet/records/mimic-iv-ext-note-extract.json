@@ -1,0 +1,39 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-note-extract",
+  "payload": {
+    "abstract": "<p>MIMIC is one of the most widely used public hospital datasets for machine learning on electronic health records [3], but its structured tables answer many clinical questions only through coded surrogates, or not at all. For example, a patient's past medical history, documented allergies, and pertinent diagnostic findings are only available in MIMIC's discharge summaries. Studies that need this information must therefore extract it from unstructured text, a labor-intensive process that is repeated independently across projects.</p>\n<p>We release <em>MIMIC-Note-Extract (MNE)</em>, a large-scale dataset containing data from all 16 sections of 300,720 MIMIC-IV-Note v2.2 discharge summaries. We use regex rules and large language models (LLMs) to transform these sections into structured tables while preserving their clinical content. Validation by three medical doctors confirms extraction accuracy above 92% across sections.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 0,
+    "core_doi": "10.13026/rpd5-e431",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 1215574456,
+    "public_project_uuid": "4edc07da-28ed-4322-abe3-7b341c105b07",
+    "publish_date": "2026-10-21",
+    "resource_type": "Database",
+    "short_description": "MNE contains clinical information from 300k MIMIC-IV-Note discharge summaries, converted into structured tabular data. All sections of the discharge summaries are covered, including patient history, allergies, medications, pertinent findings, etc.",
+    "slug": "mimic-iv-ext-note-extract",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-note-extract/1.0/",
+    "title": "MIMIC-IV-Ext MIMIC Note Extract: A Large-Scale Structured Dataset Extracted from MIMIC-IV-Note Discharge Summaries",
+    "topics": [
+      "mimic",
+      "large language models",
+      "clinical information extraction",
+      "structured clinical datasets",
+      "electronic health records",
+      "clinical nlp"
+    ],
+    "version": "1.0",
+    "version_doi": "10.13026/cq50-rd11"
+  },
+  "source": "physionet"
+}

@@ -6,7 +6,7 @@
   "native_id": "mu-glioma-post",
   "payload": {
     "datacite": {
-      "citationCount": 1,
+      "citationCount": 2,
       "container": {},
       "contentUrl": null,
       "contributors": [],
@@ -161,7 +161,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2025-03-21",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This dataset includes MR imaging from 203 glioma patients with 617 different post-treatment MR time points, and tumor segmentations. Clinical data includes patient demographics, genomics, and treatment details. Preprocessing of MR images followed a standardized pipeline with automatic tumor segmentation based on nnUNet deep learning approach. The automatic tumor segmentations were manually validated and refined by neuroradiologists.\n\nThe heterogeneity of glioma imaging characteristics and management strategies contributes to a lack of reliable findings when evaluating treatment outcomes with conventional MRI, and the overlapping imaging features of radiation necrosis and tumor progression post-treatment can be particularly challenging for radiologists. This robust dataset should contribute to the development of AI models to improve evaluation of treatment outcomes. ",
@@ -171,7 +176,10 @@
       ],
       "doi": "10.7937/7k9k-3c83",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "NIfTI",
+        "XLSX"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -182,7 +190,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 1,
+      "metadataVersion": 5,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2025,
@@ -206,7 +214,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Brain"
+        },
+        {
+          "subject": "Brain Cancer"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Other"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -221,12 +248,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:08Z",
+      "updated": "2026-11-12T20:57:22Z",
       "url": "https://www.cancerimagingarchive.net/collection/mu-glioma-post/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 14392
+      "viewCount": 16937
     },
     "nbia": null
   },

@@ -1,0 +1,40 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-cpt",
+  "payload": {
+    "abstract": "<p>MIMIC-IV-Ext-CPT is a credentialed-access dataset for predicting procedure and service code identifiers from deidentified MIMIC clinical notes. Version 1.0.1 contains 30,938 historically curated radiology training records, 7,705 annotated clinical test records, and 412,297 auxiliary records with weak admission-level labels. The auxiliary records come from MIMIC-III radiology and discharge notes and MIMIC-IV-Note discharge summaries.</p>\n<p>Each record contains one report and its assigned code set in seven columns: a project-specific <code>sample_id</code>, deidentified <code>report</code> text, pipe-delimited non-E/M <code>cpt_codes</code>, pipe-delimited Evaluation and Management <code>em_codes</code>, and three corresponding label counts. Labels originate from structured coding fields; admission-level labels are not verified evidence of every procedure in an individual note. This revision removes 30 test records whose report text also occurs in training after Unicode, whitespace, and case normalization. Training and auxiliary files are unchanged. Test labels remain within the training vocabulary. The resource supports research on multi-label procedure-code prediction. It does not establish patient-level split independence or support autonomous billing.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 425512463,
+    "core_doi": "10.13026/tkyf-8856",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 425594378,
+    "public_project_uuid": "5ae27bdf-4b45-42d8-8bd1-6b686039f087",
+    "publish_date": "2026-11-12",
+    "resource_type": "Database",
+    "short_description": "MIMIC-IV-Ext-CPT is a credentialed-access benchmark for multi-label CPT/E&M code prediction from deidentified clinical text. It supports reproducible research on long-tailed medical procedure coding using MIMIC-derived clinical reports.",
+    "slug": "mimic-iv-ext-cpt",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-cpt/1.0.1/",
+    "title": "MIMIC-IV-Ext-CPT - Procedure Code Labels for MIMIC Clinical Notes",
+    "topics": [
+      "electronic health records",
+      "clinical natural language processing",
+      "evaluation and management",
+      "mimic",
+      "medical coding",
+      "current procedural terminology",
+      "procedure coding"
+    ],
+    "version": "1.0.1",
+    "version_doi": "10.13026/15h1-9682"
+  },
+  "source": "physionet"
+}

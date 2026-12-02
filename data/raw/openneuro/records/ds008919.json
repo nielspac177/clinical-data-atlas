@@ -1,0 +1,181 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008919",
+  "payload": {
+    "created": "2026-10-10T01:48:54.663Z",
+    "id": "ds008919",
+    "latestSnapshot": {
+      "created": "2026-11-13T19:11:20.000Z",
+      "description": {
+        "Authors": [
+          "Pascal Tétreault"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008919.v1.0.1",
+        "Funding": [
+          "Fonds de recherche du Québec – Santé (FRQS) - J1 salary award",
+          "Arthritis Society star career development award",
+          "Quebec Bio-Imaging Network (QBIN)",
+          "Quebec Pain Research Network (QPRN)"
+        ],
+        "HowToAcknowledge": "",
+        "License": "CC0",
+        "Name": "TPIL_CLBP_no_treatment_longitudinal",
+        "ReferencesAndLinks": [
+          "Sean, M., Cote, S., Coulombe‐Lévêque, A., Huck, J., Martel, M., Liu, Z. M., Léonard, G., Whittingstall, K. & Tétreault, P. Distinct grey matter alterations in untreated mild to moderate chronic low back pain: a longitudinal magnetic resonance imaging study. European Journal of Pain 30.4 (2026)",
+          "Fortier, M. A., Little, G., Bautin, P., Sean, M., & Tétreault, P. Towards repeatable and converging methods in diffusion MRI: Evidence from a longitudinal chronic pain cohort. Aperture Neuro vol.6 (2026)",
+          "Sean, M., Coulombe-Lévêque, A., Nadeau, W., Charest, A. C., Martel, M., Léonard, G., & Tétreault, P. Counting your chickens before they hatch: improvements in an untreated chronic pain population, beyond regression to the mean and the placebo effect. Pain Reports 9.3 (2024)"
+        ]
+      },
+      "readme": "## Participants:\n\nFor this study 27 participants with chronic lower back pain (14 males, 13 females) and 25 control participants (10 males, 15 females) were recruited and scanned at 3 time points (0, 2 and 4 months) in Sherbrooke, Quebec, Canada (april 2021 to july 2022). Inclusion/exclusion protocol made sure that participants were over 18 years old, had pain primarily localized in the lower back for more than 16 weeks (4 months) prior to first visit with or without pain radiating to the legs or radiating to the neck, had a pain visual analogue scale score (VAS) over 30 mm within the last 24 hours (maximum of 100 mm), had no history of neurological or psychiatric impairment and did not use medication such as: cortisone infiltrations (within last 2 years), chronic opioids and antidepressants. \n\n\n## MRI data:\n\nAll participants were imaged using a 3.0 T MRI scanner (Philips Ingenia, Siemens) across T1-weighted, BOLD, TOF, SWI and diffusion weighted contrasts. \n\nT1-weighted images (~ 5 min) were obtained using a MAG prepared (MP) Gradient Recalled (GR) sequence with repetition time (RT) = 7.9 ms, echo time (TE) = 3.5 ms, flip angle = 8°, voxel size 1.00mm x 1.00mm x 1.00mm. \n\nBOLD images (~ 10 min) were obtained using a 2D segmented k-space (SK) Fat Saturation (FS) Gradient recalled (GR) sequence with repetition time (RT) = 1.075 s, echo time (TE) = 30 ms, flip angle = 55°, voxel size 3.00mm x 3.00mm x 3.00mm. For each subject 576 volumes were obtained including 1 reversed phase encoding (AP) volume for correcting susceptibility induced distortions. SENSE = 1.2 and multi band (MB) = 4\n\nDiffusion-weighted images (~ 9 min) were obtained using a 2D segmented k-space (SK) Fat Saturation (FS) Spin Echo (SE) sequence with repetition time (RT) = 4.800 s, echo time (TE) = 92 ms, flip angle = 90°, voxel size 2.00mm x 2.00mm x 2.00mm. For each subject 108 diffusion volumes (7 b = 0 mm2/s, 8 b = 300 mm2/s, 32 b = 1,000 mm2/s, 60 b = 2,000 mm2/s) were obtained including a b0 with reverse phase encoding (AP) for correction of susceptibility induced distortions. SENSE = 1.9\n\n\n## Notes on data:\n### decouverte fortuite (rejected subjects in dataset_outlier)\nsubject sub-018 was removed (decouverte fortuite at first visit v1)\n\n### absent visits\nsubjects sub-037, sub-039, sub-008 have only first visit v1\nsubject sub-016 has only first and second visit (v1 and v2)\nsubject sub-019_v3 missing QSM\n\nsubjects sub-007_ses-v3, sub-010_ses-v2 had problems during acquisition and a .5 version is available (use that)\nsubject sub-012_ses-v2 DWI resolution: 1.76mm x 1.76mm x 2.00mm, the DWI image was kept (normal reverse acq, good TOPUP results on visual inspection, brainstem slightly cut)\nsubject sub-014_ses-v3 DWI resolution: 2.00mm x 2.00mm x 2.24mm, the DWI image was kept (normal reverse acq, good TOPUP results on visual inspection)\nsubject sub-019_ses-v3 T1w resolution: 0.99mm x 0.99mm x 1.00mm, the T1w image was kept\nsubject sub-031_ses-v1 T1w resolution: 0.96mm x 0.96mm x 1.00mm, the T1w image was kept\n\n### weird acquisiton removed (rejected acquistion in dataset_outlier)\nsubject sub-004_ses-v2 BOLD resolution: 3.00mm x 3.00mm x 3.00mm x 2.07s, the BOLD image was removed (normal reverse acq)\nsubject sub-035_ses-v1 BOLD resolution: 3.00mm x 3.00mm x 3.00mm x 2.07s, the BOLD image was removed (normal reverse acq)\nsubject sub-057_ses-v2 BOLD was removed (lost reverse acq for fmri)\nsubject sub-004_ses-v1 BOLD and DWI was removed (lost reverse acq for fmri + dmri)\n\n### mutliple runs (rejected runs in dataset_outlier)\nsubject sub-014_ses-v1 DWI was taken twice because first image has movement, run 2 was kept\nsubject sub-019_ses-v1 DWI was taken twice because first image was to blurry, run 2 was kept\nsubject sub-025_ses-v1 DWI was taken twice because first image has movement, run 2 was kept\nsubject sub-034_ses-v2 QSM was taken twice (no mention in redcap but more artifacts visible on run 1), run 2 was kept\nsubject sub-035_ses-v2 QSM was taken twice (no mention in redcap but more artifacts visible on run 1), run 2 was kept\n\n\n## Slice timing for fMRI:\n\n0\t2\t4\t11\t9\t7\t1\t3\t5\t10\t8\t6\n12\t14\t16\t23\t21\t19\t13\t15\t17\t22\t20\t18\n24\t26\t28\t35\t33\t31\t25\t27\t29\t34\t32\t30\n36\t38\t40\t47\t45\t43\t37\t39\t41\t46\t44\t42\n\n0, 12, 24 and 36 were acquired in parallel at t=0\n2, 14, 26 and 38 were acquired in parallel at t=TR/12\n...\n\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_diffusion",
+          "mri_structural",
+          "mri_functional"
+        ],
+        "sessions": [
+          "v2",
+          "v3",
+          "v1"
+        ],
+        "size": 29162640675,
+        "subjects": [
+          "006",
+          "007",
+          "041",
+          "061",
+          "064",
+          "008",
+          "055",
+          "057",
+          "056",
+          "053",
+          "052",
+          "012",
+          "010",
+          "004",
+          "002",
+          "029",
+          "046",
+          "013",
+          "014",
+          "015",
+          "050",
+          "042",
+          "048",
+          "023",
+          "022",
+          "017",
+          "024",
+          "016",
+          "019",
+          "025",
+          "036",
+          "030",
+          "032",
+          "031",
+          "027",
+          "040",
+          "058",
+          "065",
+          "039",
+          "038",
+          "035",
+          "034",
+          "062",
+          "047",
+          "059",
+          "049",
+          "060",
+          "054",
+          "063",
+          "051",
+          "021",
+          "037"
+        ],
+        "tasks": [
+          "rest"
+        ],
+        "totalFiles": 1799
+      },
+      "tag": "1.0.1"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        58,
+        60,
+        28,
+        48,
+        54,
+        24,
+        73,
+        26,
+        43,
+        31,
+        20,
+        68,
+        54,
+        23,
+        43,
+        58,
+        49,
+        64,
+        46,
+        30,
+        53,
+        22,
+        54,
+        56,
+        66,
+        48,
+        63,
+        29,
+        28,
+        36,
+        30,
+        33,
+        29,
+        34,
+        23,
+        48,
+        36,
+        22,
+        44,
+        50,
+        37,
+        56,
+        23,
+        25,
+        55,
+        30,
+        58,
+        58,
+        60,
+        48,
+        36,
+        29
+      ],
+      "associatedPaperDOI": "https://doi.org/10.1002/ejp.70272; https://doi.org/10.52294/001c.161956;  10.1097/PR9.0000000000001157",
+      "dataProcessed": null,
+      "dxStatus": "Chronic back pain",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "Longitudinal observational study of untreated participants with chronic low back pain (CLBP). Participants underwent MRI assessments at multiple time points to investigate longitudinal changes in brain structure and function associated with chronic low back pain.",
+      "studyDomain": "Chronic back pain",
+      "studyLongitudinal": "Longitudinal"
+    },
+    "publishDate": "2026-10-13T14:51:19.015Z"
+  },
+  "source": "openneuro"
+}

@@ -1,0 +1,152 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008254",
+  "payload": {
+    "created": "2026-07-14T07:32:12.952Z",
+    "id": "ds008254",
+    "latestSnapshot": {
+      "created": "2026-08-17T02:52:50.000Z",
+      "description": {
+        "Authors": [
+          "Lei Qiao",
+          "Lijie Zhang"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008254.v1.0.5",
+        "Funding": [],
+        "HowToAcknowledge": "",
+        "License": "CC0",
+        "Name": "Salience Network and Adaptive Control",
+        "ReferencesAndLinks": [
+          "https://github.com/Donders-Institute/bidscoin"
+        ]
+      },
+      "readme": "# BIDS Neuroimaging Dataset\n\n## Overview\n\nThis directory is the root of a BIDS-formatted neuroimaging dataset comprising **43 participants** (`sub-110` through `sub-152`). The dataset includes structural (T1w) and functional (BOLD) MRI, organized per subject following the [Brain Imaging Data Structure (BIDS)](https://bids.neuroimaging.io/) specification.\n\nRaw DICOM data were converted to BIDS using **BIDScoin 4.6.1**. T1-weighted anatomical images have additionally been defaced and de-identified for sharing (see below).\n\nRoot-level files:\n\n| File | Description |\n|------|-------------|\n| `dataset_description.json` | Dataset-level metadata (conversion, license, authors, funding, etc.) |\n| `participants.tsv` / `participants.json` | Subject-level phenotypic information |\n| `README` | This document |\n\n## Directory Structure\n\nEach subject follows standard BIDS layout. Example for `sub-152`:\n\n```\nsub-152/\n  sub-152_scans.tsv\n  anat/\n    sub-152_acq-iso1mm_T1w.nii.gz\n    sub-152_acq-iso1mm_T1w.json\n    sub-152_acq-iso1mm_desc-defacemask_T1w.nii.gz    (optional)\n  func/\n    sub-152_task-flexibilitystability_run-1_bold.json\n    sub-152_task-PA_dir-PA_bold.json\n    ...\n```\n\nFunctional BOLD NIfTI files (`.nii.gz`) for all subjects follow the same BIDS naming convention and may be merged into each subject's `func/` folder during dataset curation.\n\n## Modalities\n\n### Anatomical (`anat/`)\n\n| Suffix | Description |\n|--------|-------------|\n| `T1w` | 3D T1-weighted MPRAGE, 1 mm isotropic (`t1_mprage_sag_iso_TI1000`), Siemens Prisma 3T |\n| `desc-defacemask` | Binary mask documenting voxels removed during defacing (optional) |\n\n### Functional (`func/`)\n\n| Task / scan | Description |\n|-------------|-------------|\n| `task-flexibilitystability` | Task-based BOLD (e.g. `run-1`) |\n| `task-PA` | Phase-encoding reference / fieldmap-related EPI (PA direction) |\n\nTypical BOLD acquisition parameters (from sidecar JSON): TR = 1 s, TE = 30 ms, multiband factor = 5, 2 mm slice thickness, phase-encoding direction `j-` (AP).\n\nAssociated `_events.tsv` and `_events.json` files may be present for task runs where applicable.\n\n## Defacing (Anatomical T1w Only)\n\nDefacing applies **only** to T1w images. BOLD data are not defaced.\n\n- **Method**: pydeface standard template and facemask, with affine registration via SimpleITK.\n- **Effect**: Facial voxels are set to zero in `*_T1w.nii.gz`.\n- **Mask file**: `*_desc-defacemask_T1w.nii.gz` records where defacing was applied (1 = retained, 0 = removed). It is **not** the original non-defaced image.\n\n## JSON Sidecar De-identification\n\nThe following fields were removed from T1w and BOLD JSON sidecars:\n\n- `InstitutionName`, `InstitutionalDepartmentName`, `InstitutionAddress`\n- `DeviceSerialNumber`, `StationName`\n- `AcquisitionTime`, `ProcedureStepDescription`, `StudyDescription`\n- `ShimSetting`, `ConsistencyInfo`, `TxRefAmp`\n\nEach de-identified sidecar includes `\"Deidentified\": true`. Defaced T1w sidecars additionally include `\"Defaced\": true`.\n\n\n\n## Dataset Description Files\n\n- **`dataset_description.json`**: Primary dataset metadata for the full BIDS collection (anatomical, functional, and other modalities). `GeneratedBy` lists both BIDScoin conversion and the deface pipeline.\n\n## Processing Provenance\n\n| Step | Tool | Location |\n|------|------|----------|\n| DICOM → BIDS | BIDScoin 4.6.1 | `./code/bidscoin` (if present) |\n| T1w deface + de-identification | pydeface template + SimpleITK | `../task-deface-pipeline/scripts/` |\n| BOLD JSON de-identification | custom sidecar scrubber | `../task-deface-pipeline/scripts/` |\n| Processing log | — | `../task-deface-pipeline/logs/processing_report.csv` |\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [],
+        "size": 52156435413,
+        "subjects": [
+          "134",
+          "140",
+          "142",
+          "133",
+          "126",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "120",
+          "121",
+          "122",
+          "123",
+          "124",
+          "125",
+          "127",
+          "128",
+          "129",
+          "130",
+          "131",
+          "132",
+          "135",
+          "145",
+          "151",
+          "149",
+          "150",
+          "148",
+          "147",
+          "146",
+          "152",
+          "143",
+          "138",
+          "144",
+          "141",
+          "139",
+          "137",
+          "136"
+        ],
+        "tasks": [
+          "ep2d_bold_task_run1"
+        ],
+        "totalFiles": 349
+      },
+      "tag": "1.0.5"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        24,
+        24,
+        19,
+        18,
+        20,
+        19,
+        23,
+        19,
+        19,
+        21,
+        21,
+        19,
+        21,
+        19,
+        19,
+        19,
+        22,
+        23,
+        19,
+        20,
+        22,
+        23,
+        18,
+        18,
+        20,
+        18,
+        18,
+        24,
+        20,
+        23,
+        20,
+        23,
+        19,
+        23,
+        20,
+        23,
+        18,
+        19,
+        21,
+        21,
+        24,
+        19,
+        21
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "Healthy / Control",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "",
+      "studyDomain": "",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-10-21T07:48:28.192Z"
+  },
+  "source": "openneuro"
+}

@@ -53,7 +53,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2022-02-18",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Data was generated as part of two ongoing clinical trials investigating the use of contrast-enhanced ultrasound to a) characterize indeterminate liver lesions and b) monitor treatment response to loco regional therapy. Ultrasound data was obtained on a variety of state of the art ultrasound scanners with curvilinear probes. Gain, dynamic range, focus position and depth were optimized for image quality by the performing sonographer. Images of the mass in both sagittal and transverse planes were obtained and saved in DICOM format. Full cine-loops of the contrast enhanced ultrasound are also saved in DICOM format. The reference standard used for lesion characterization included tissue pathology and contrast-enhanced cross-sectional imaging within 1 month of the ultrasound exam. The initial treatment response to transarterial chemoembolization is also available for many HCC cases and uses pathology, retreatment angiography, or longer-term tumor response on cross-sectional imaging as a reference standard.\n\nWe expect these images can be used in a wide variety of image processing application. We are currently exploring a variety of automated intelligence algorithms for AI-based lesion characterization. Algorithms for object detection and segmentation may also be of interest. As the studies that have generated this data are also ongoing, it is expected that we can add volumetric data, contrast-enhanced ultrasound cine loops, and longer-term treatment response data to this data set in the future.",
@@ -63,7 +68,10 @@
       ],
       "doi": "10.7937/tcia.2021.v4z7-tc39",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "XLSX"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -74,7 +82,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 7,
+      "metadataVersion": 12,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -87,12 +95,22 @@
         {
           "relatedIdentifier": "10.18287/jbpe22.08.030307",
           "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
         },
         {
           "relatedIdentifier": "10.1002/ima.22782",
           "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
         }
       ],
       "relatedItems": [],
@@ -109,7 +127,23 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Liver"
+        },
+        {
+          "subject": "Liver Cancer"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -124,12 +158,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:14Z",
+      "updated": "2026-11-12T20:48:57Z",
       "url": "https://www.cancerimagingarchive.net/collection/b-mode-and-ceus-liver/",
-      "version": "1",
+      "version": "2",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 4905
+      "viewCount": 5637
     },
     "nbia": {
       "body_parts": [

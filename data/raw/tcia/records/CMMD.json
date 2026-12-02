@@ -10,7 +10,7 @@
   "native_id": "CMMD",
   "payload": {
     "datacite": {
-      "citationCount": 21,
+      "citationCount": 27,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -105,7 +105,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2021-04-06",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Breast carcinoma is the second largest cancer in the world among women. Early detection of breast cancer has been shown to increase the survival rate, thereby significantly increasing patients' lifespans. Mammography, a noninvasive imaging tool with low cost, is widely used to diagnose breast disease at an early stage due to its high sensitivity. The recent popularization of artificial intelligence in computer-aided diagnosis creates opportunities for advances in areas such as (1) Computer-aided detection for locating suspect lesions such as mass and microcalcification, leaving the classification to the radiologist; and (2) Computer-aided diagnosis for characterizing the suspicious region of lesion and/or estimate its probability of onset; and (3) Findings of predictive image-based biomarkers by applying the computational methods to mine the potential relationships between image representation and molecular subtype, including Luminal A, Luminal B, HER2 positive, and Triple-negative.\n\nHowever, existing publicly available mammography databases are limited by small sample size, lack of diversity in patient populations, missing biopsy confirmations and unknown molecular sub-types.  To help fill the gap, we built a database conducted on 1,775 patients from China with benign or malignant breast disease who underwent mammography examination between July 2012 and January 2016. The database consists of 3,728 mammographies from these 1,775 patients, with biopsy confirmed type of benign or malignant tumors. For 749 of these patients (1,498 mammographies) we also include patients' molecular subtypes. Image data were acquired on a GE Senographe DS mammography system.  ",
@@ -115,7 +120,10 @@
       ],
       "doi": "10.7937/tcia.eqde-4b16",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "XLSX"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -126,7 +134,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 16,
+      "metadataVersion": 20,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -241,7 +249,23 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Breast"
+        },
+        {
+          "subject": "Breast Cancer"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -261,12 +285,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:09Z",
+      "updated": "2026-11-12T20:51:27Z",
       "url": "https://www.cancerimagingarchive.net/collection/cmmd/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 11487
+      "viewCount": 13506
     },
     "nbia": {
       "body_parts": [

@@ -1,0 +1,139 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008849",
+  "payload": {
+    "created": "2026-09-19T21:28:46.278Z",
+    "id": "ds008849",
+    "latestSnapshot": {
+      "created": "2026-10-20T07:34:50.000Z",
+      "description": {
+        "Authors": [
+          "Omri Raccah",
+          "Aryan Agarwal",
+          "Yannan Zhu",
+          "Nicholas B. Turk-Browne"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008849.v1.0.0",
+        "Funding": [
+          "NIH/NEI F32 EY035941 (O.R.)",
+          "NIH R01 MH069456 (N.B.T-B.)",
+          "Canadian Institute for Advanced Research (N.B.T-B.)"
+        ],
+        "HowToAcknowledge": "Please cite Raccah, O., Agarwal, A., Zhu, Y., & Turk-Browne, N. B. The human hippocampus supports auditory coding and multisensory integration. PLOS Biology (2026).",
+        "License": "CC0",
+        "Name": "The human hippocampus supports auditory coding and multisensory integration",
+        "ReferencesAndLinks": [
+          "https://doi.org/10.17605/OSF.IO/JCG8A",
+          "https://github.com/omriraccah/multimem_fMRI_expt",
+          "https://github.com/omriraccah/multimem_fMRI_analysis",
+          "https://doi.org/10.64898/2026.03.01.708855"
+        ]
+      },
+      "readme": "# The human hippocampus supports auditory coding and multisensory integration\n\nThis dataset contains raw and preprocessed 3T fMRI data from\n32 healthy adults which accompany:\n\n  Raccah, O., Agarwal, A., Zhu, Y., & Turk-Browne, N. B. (2026). The human\n  hippocampus supports auditory coding and multisensory integration.\n  PLOS Biology.\n\n## Participants\n\n32 participants (sub-mm01 through sub-mm32). `participants.tsv` includes\neach participant, with an `included` flag and an `exclusion_reason`. Two\nparticipants (sub-mm04, sub-mm12) were excluded from all analyses reported\nin the paper for excessive head motion. Their data are included here in\nfull.\n\n## Task\n\nEach participant completed 9 runs of the task.\n\nEach run's `events.tsv` contains:\n\n  onset       run-relative onset in seconds\n  duration    event duration in seconds\n  trial_type  trial condition label\n  stim_path   partial path of the stimulus file presented on that trial\n\n## Acquisition\n\nSiemens MAGNETOM Prisma 3T (syngo MR XA30), 64-channel head/neck coil.\n\n  T1w   208 x 256 x 256, 1.0 mm isotropic, whole head\n  T2w   384 x 384 x 54, 0.438 x 0.438 x 1.8 mm, oblique coronal slab\n\tperpendicular to the hippocampal long axis.\n  BOLD  9 runs, TR = 1.5 s, TE = 32 ms, flip angle = 64 deg,\n        multiband factor 6\n  fmap  reverse-phase-encode spin-echo EPI (dir-AP and dir-PA)\n\n## Raw data\n\nBIDS layout under `sub-<label>/`:\n\n  anat/   T1w, T2w\n  func/   9 BOLD runs, with events.tsv and events.json\n  fmap/   dir-AP and dir-PA\n\n## Derivatives\n\n### derivatives/fmriprep/\n\nPreprocessed anatomical and functional data using fMRIPrep\n23.2.1. Two output spaces provided:\n\n  T1w                      participant native space\n  MNI152NLin2009cAsym      volumetric template space\n\nAlso included per participant: preprocessed T2w, brain and ribbon\nmasks, tissue probability maps and discrete segmentation, cortical\nsurfaces, the transforms between spaces, preprocessed BOLD, and run-level confound\ntimeseries.\n\n### derivatives/rois/\n\nROIs masks used in the paper:\n\n  ASHS/bin_masks_5B_T1/    hippocampal subfield masks in T1 space\n  ASHS/bin_masks_5B_T2/    hippocampal subfield masks in T2 space\n\n  harvard-oxford/          Harvard-Oxford atlas:\n                             Heschl's Gyrus (includes H1 and H2)\n                             Superior Temporal Gyrus, posterior division\n                             Lateral Occipital Cortex, inferior division\n                             Occipital Pole\n\n  antpost-segs/            anterior and posterior hippocampal divisions:\n\t\t\t     left, right, and combined\n\n## Contact\n\nOmri Raccah - omri.raccah@yale.edu",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [],
+        "size": 171558063276,
+        "subjects": [
+          "mm12",
+          "mm04",
+          "mm08",
+          "mm01",
+          "mm02",
+          "mm13",
+          "mm16",
+          "mm18",
+          "mm20",
+          "mm26",
+          "mm19",
+          "mm29",
+          "mm03",
+          "mm05",
+          "mm06",
+          "mm10",
+          "mm09",
+          "mm11",
+          "mm07",
+          "mm14",
+          "mm15",
+          "mm17",
+          "mm21",
+          "mm22",
+          "mm23",
+          "mm24",
+          "mm25",
+          "mm27",
+          "mm28",
+          "mm32",
+          "mm30",
+          "mm31"
+        ],
+        "tasks": [
+          "multisensorymemory"
+        ],
+        "totalFiles": 1126
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "mri"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-10-20T07:38:07.782Z"
+  },
+  "source": "openneuro"
+}

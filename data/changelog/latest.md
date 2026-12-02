@@ -1,1525 +1,1623 @@
-# Monthly refresh 2026-08-23: +1 new, ~1518 changed, -0 removed
+# Monthly refresh 2026-12-01: +151 new, ~361 changed, -6 removed
 
-**+1 new, ~1518 changed, -0 removed, 1137 unchanged**
+**+151 new, ~361 changed, -6 removed, 2289 unchanged**
 
 ## Sources
 
 | source | status | listed | written | unchanged | removed | seconds | error |
 |---|---|---|---|---|---|---|---|
-| gdc | ok | 93 | 0 | 93 | 0 | 0.58 |  |
-| openneuro | ok | 1859 | 1 | 1858 | 0 | 85.80 |  |
-| physionet | ok | 532 | 0 | 532 | 0 | 7.71 |  |
-| tcia | ok | 241 | 0 | 241 | 0 | 14.90 |  |
+| gdc | ok | 93 | 0 | 93 | 0 | 0.16 |  |
+| openneuro | ok | 1960 | 198 | 1762 | 6 | 67.73 |  |
+| physionet | ok | 575 | 78 | 497 | 0 | 6.03 |  |
+| tcia | ok | 244 | 240 | 4 | 1 | 594.93 |  |
 
 ## Failures
 
 none
 
-## Added (1)
+## Added (151)
 
-- `openneuro:ds008695` — Multi-b-value longitudinal test-retest diffusion MRI brain dataset — https://openneuro.org/datasets/ds008695
+- `openneuro:ds005113` — EEG: Flankers with varying luminance — https://openneuro.org/datasets/ds005113
+- `openneuro:ds006023` — University of Florida Mouse APP-PS1 fMRI Study — https://openneuro.org/datasets/ds006023
+- `openneuro:ds006254` — IEEG CCEP Recording — https://openneuro.org/datasets/ds006254
+- `openneuro:ds006445` — Detecting Concussion with Tensor-valued Diffusion Encoding — https://openneuro.org/datasets/ds006445
+- `openneuro:ds006677` — Sherlock and localizers — https://openneuro.org/datasets/ds006677
+- `openneuro:ds007221` — Cross-Environment Multi-Paradigm Motor Imagery EEG Dataset — https://openneuro.org/datasets/ds007221
+- `openneuro:ds007512` — SemReps-8K-attention-and-imagery — https://openneuro.org/datasets/ds007512
+- `openneuro:ds007745` — RSA of Sub-Components of Reading Study — https://openneuro.org/datasets/ds007745
+- `openneuro:ds007801` — OpenNeuro EEG Dataset — https://openneuro.org/datasets/ds007801
+- `openneuro:ds007953` — Social Detection 7T — https://openneuro.org/datasets/ds007953
+- `openneuro:ds007994` — Retinopathy — https://openneuro.org/datasets/ds007994
+- `openneuro:ds008003` — Working Memory Disruption and Altered Alpha Dynamics In Misophonics — https://openneuro.org/datasets/ds008003
+- `openneuro:ds008081` — A multi-factor EEG and ergonomic dataset of steady-state visual evoked potentials under realistic backgrounds — https://openneuro.org/datasets/ds008081
+- `openneuro:ds008198` — Auditory N1/MMN during treadmill walking (passive frequency oddball) — https://openneuro.org/datasets/ds008198
+- `openneuro:ds008205` — 3D-QALAS synthetic MRI with Zero-DeepSub in children: initial experience including post-contrast imaging feasibility — https://openneuro.org/datasets/ds008205
+- `openneuro:ds008254` — Salience Network and Adaptive Control — https://openneuro.org/datasets/ds008254
+- `openneuro:ds008257` — EEG Moments Dataset (EMD) — https://openneuro.org/datasets/ds008257
+- `openneuro:ds008302` — Cognitive overload and rest dataset. Simultaneous EEG + PPG + ECG + eye-tracking — https://openneuro.org/datasets/ds008302
+- `openneuro:ds008322` — Duorhythm: EEG hyperscanning during dyadic joint rhythmic action — https://openneuro.org/datasets/ds008322
+- `openneuro:ds008349` — A comprehensive physiological dataset of pain and aversive modalities for pain biomarkers research — https://openneuro.org/datasets/ds008349
+- `openneuro:ds008384` — QUANTUM_4S — https://openneuro.org/datasets/ds008384
+- `openneuro:ds008447` — Dataset: Modality-specific reactive and predictive responses in the human superior colliculus — https://openneuro.org/datasets/ds008447
+- `openneuro:ds008495` — SI-Neural-Computations — https://openneuro.org/datasets/ds008495
+- `openneuro:ds008507` — RetinoMaps — https://openneuro.org/datasets/ds008507
+- `openneuro:ds008544` — Open mobile Diffuse Optical Tomography Dataset Under Cognitive-Motor Dual-Task Interference — https://openneuro.org/datasets/ds008544
+- `openneuro:ds008557` — Naturalistic Social Mind Neuroimaging Database (NSM) — https://openneuro.org/datasets/ds008557
+- `openneuro:ds008701` — MET - Music-Induced Emotion EEG Dataset — https://openneuro.org/datasets/ds008701
+- `openneuro:ds008714` — Naturalistic Neuroimaging Database - Teens — https://openneuro.org/datasets/ds008714
+- `openneuro:ds008719` — CIRM: high-resolution T1w and dual-echo pCASL in coronary artery disease and controls — https://openneuro.org/datasets/ds008719
+- `openneuro:ds008725` — Memtrain MEG — https://openneuro.org/datasets/ds008725
+- `openneuro:ds008727` — CorrNet_Dataset — https://openneuro.org/datasets/ds008727
+- `openneuro:ds008730` — Flavors of Reward Positivity: Testing the Psychometric Properties of Tasks used to Elicit the Reward Positivity in Healthy Individuals — https://openneuro.org/datasets/ds008730
+- `openneuro:ds008745` — Neural representations of speech production in neocortical and cerebellar regions — https://openneuro.org/datasets/ds008745
+- `openneuro:ds008755` — Mouse Cocaine Self-Administration Withdrawal DTI — https://openneuro.org/datasets/ds008755
+- `openneuro:ds008765` — Taxonomic and Thematic Semantic Relationships across the Adult Lifespan — https://openneuro.org/datasets/ds008765
+- `openneuro:ds008768` — Resting-State EEG in Parkinson's Disease and Healthy Controls — https://openneuro.org/datasets/ds008768
+- `openneuro:ds008771` — Reduced NEXI protocol for the quantification of human gray matter microstructure on the Connectome 2.0 scanner — https://openneuro.org/datasets/ds008771
+- `openneuro:ds008783` — Development and Clinical Translation of RPBM for Quantitative Assessment of Myofascial Pain — https://openneuro.org/datasets/ds008783
+- `openneuro:ds008784` — Dermatomal_Mapping_R01_Aim1 — https://openneuro.org/datasets/ds008784
+- `openneuro:ds008786` — Region-specific uncoupling of oxygen and glucose metabolism in the human cortex during visual stimulation — https://openneuro.org/datasets/ds008786
+- `openneuro:ds008792` — Test-retest accelerated single-echo and multi-echo fMRI dataset for reliability and reproducibility assessment — https://openneuro.org/datasets/ds008792
+- `openneuro:ds008798` — Disrupted functional connectivity during stroke recovery revealed via bedside optical neuroimaging dataset — https://openneuro.org/datasets/ds008798
+- `openneuro:ds008803` — Lumbosacral spinal cord task-based fMRI (motor, stretch, tendon vibration) and high-resolution anatomical MRI dataset — https://openneuro.org/datasets/ds008803
+- `openneuro:ds008807` — Synthetic 3D Brain MRI Dataset from a Brain Metastasis Cohort — https://openneuro.org/datasets/ds008807
+- `openneuro:ds008809` — ChineseInnerSpeech_HI — https://openneuro.org/datasets/ds008809
+- `openneuro:ds008811` — Synthetic 3D Brain MRI Dataset from a Glioma Cohort — https://openneuro.org/datasets/ds008811
+- `openneuro:ds008813` — PSYCH-REST — https://openneuro.org/datasets/ds008813
+- `openneuro:ds008821` — Value_pRF Experiment1 — https://openneuro.org/datasets/ds008821
+- `openneuro:ds008822` — Value_pRF Experiment2 — https://openneuro.org/datasets/ds008822
+- `openneuro:ds008825` — Myelin Imaging Reliability and ReprOducibility Resource (MIRROR) — https://openneuro.org/datasets/ds008825
+- `openneuro:ds008826` — Heart Rate and Breathing Effects on Attention and Memory — https://openneuro.org/datasets/ds008826
+- `openneuro:ds008830` — Distributed range adaptation in human parietal encoding of numbers — https://openneuro.org/datasets/ds008830
+- `openneuro:ds008834` — PKUEEG — https://openneuro.org/datasets/ds008834
+- `openneuro:ds008836` — Heartbeat-evoked responses and self-reported meditative depth in Vipassana practitioners — https://openneuro.org/datasets/ds008836
+- `openneuro:ds008837` — Neural and physiological dynamics before and after unpredictable collision events in virtual reality — https://openneuro.org/datasets/ds008837
+- `openneuro:ds008844` — The Neural Basis of Morphological Learning of Words — https://openneuro.org/datasets/ds008844
+- `openneuro:ds008847` — OUD resting-state network segregation — https://openneuro.org/datasets/ds008847
+- `openneuro:ds008849` — The human hippocampus supports auditory coding and multisensory integration — https://openneuro.org/datasets/ds008849
+- `openneuro:ds008851` — EEG Data for Emotion Recognition: Alcohol Cue-Reactivity Dataset (Alcohol Dependence vs Healthy Controls) — https://openneuro.org/datasets/ds008851
+- `openneuro:ds008858` — EEG Based MI-BCI Mouse Cursor Control Dataset — https://openneuro.org/datasets/ds008858
+- `openneuro:ds008859` — EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings — https://openneuro.org/datasets/ds008859
+- `openneuro:ds008861` — MEG+EEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds — https://openneuro.org/datasets/ds008861
+- `openneuro:ds008867` — EEG and hedonic responses to sonic-seasoning soundscapes — https://openneuro.org/datasets/ds008867
+- `openneuro:ds008870` — Is Geometry the Language of Mathematics or is Space the Language of Both? (fMRI study) — https://openneuro.org/datasets/ds008870
+- `openneuro:ds008875` — Resting-state EEG in Parkinson's disease and controls — https://openneuro.org/datasets/ds008875
+- `openneuro:ds008878` — Chinese compound word priming EEG local review snapshot — https://openneuro.org/datasets/ds008878
+- `openneuro:ds008892` — CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS — https://openneuro.org/datasets/ds008892
+- `openneuro:ds008893` — ptbp — https://openneuro.org/datasets/ds008893
+- `openneuro:ds008894` — Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk — https://openneuro.org/datasets/ds008894
+- `openneuro:ds008895` — An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes — https://openneuro.org/datasets/ds008895
+- `openneuro:ds008896` — Preprocessed EEG data in CLN3 disease and NIH healthy volunteers — https://openneuro.org/datasets/ds008896
+- `openneuro:ds008898` — sample dataset for odor- and speech-evoked fMRI experiment at 7 Tesla — https://openneuro.org/datasets/ds008898
+- `openneuro:ds008919` — TPIL_CLBP_no_treatment_longitudinal — https://openneuro.org/datasets/ds008919
+- `openneuro:ds008940` — Dietary identity and the neural categorization of food images: an open EEG dataset with Food-pics stimuli — https://openneuro.org/datasets/ds008940
+- `openneuro:ds008941` — In-group neural alignment serves as a biomarker of social identity — https://openneuro.org/datasets/ds008941
+- `openneuro:ds008942` — Distinct spatial organization of human hippocampal perfusion and microvascular pulsatility across age — https://openneuro.org/datasets/ds008942
+- `openneuro:ds008948` — Grid-like coding of affective space — https://openneuro.org/datasets/ds008948
+- `openneuro:ds008959` — MetaMosquito — https://openneuro.org/datasets/ds008959
+- `openneuro:ds008963` — PEACE: Mental simulation of walking in forest and city environments with body-focused versus external attention (fMRI) — https://openneuro.org/datasets/ds008963
+- `openneuro:ds008968` — Spell-IT-Out — https://openneuro.org/datasets/ds008968
+- `openneuro:ds008970` — UMR-5T human MRI — https://openneuro.org/datasets/ds008970
+- `openneuro:ds008973` — MR-EyeTrack: gaze-resolved 3D T1w MRI of the eye with simultaneous eye tracking — https://openneuro.org/datasets/ds008973
+- `openneuro:ds008985` — Stroop and Go/No-Go fMRI in healthy adults — https://openneuro.org/datasets/ds008985
+- `openneuro:ds008987` — Adult resting-state fMRI data for three cortical scene systems — https://openneuro.org/datasets/ds008987
+- `openneuro:ds009006` — ds009006 — https://openneuro.org/datasets/ds009006
+- `openneuro:ds009010` — Squirrel monkey spinal cord normalized fMRI data in the the custom template space — https://openneuro.org/datasets/ds009010
+- `openneuro:ds009028` — SIAT awake-mouse MRI — https://openneuro.org/datasets/ds009028
+- `openneuro:ds009033` — EEG and hedonic responses to sonic-seasoning soundscapes — https://openneuro.org/datasets/ds009033
+- `openneuro:ds009047` — A multimodal structural MRI and clinical dataset of adults with dizziness and vertigo — https://openneuro.org/datasets/ds009047
+- `openneuro:ds009055` — Young Adult Eating Habits — https://openneuro.org/datasets/ds009055
+- `openneuro:ds009057` — Squirrel monkey spinal cord normalized fMRI data in the the custom template space — https://openneuro.org/datasets/ds009057
+- `openneuro:ds009062` — Wanglab_vmPFC — https://openneuro.org/datasets/ds009062
+- `openneuro:ds009081` — EEG during Balinese dance movements and balance tasks in expert dancers and non-dancers — https://openneuro.org/datasets/ds009081
+- `openneuro:ds009082` — EEG Lie Detection Dataset using Emotiv EPOC+: Instructed-Response and Free-Response Protocols — https://openneuro.org/datasets/ds009082
+- `openneuro:ds009090` — AL1 multimodal EEG-fMRI dataset (defaced) — https://openneuro.org/datasets/ds009090
+- `openneuro:ds009097` — Resting-state EEG of children with developmental dyslexia before and after 60 sessions of Auto Train Brain neurofeedback and multisensory learning — https://openneuro.org/datasets/ds009097
+- `openneuro:ds009107` — PSYCH-REST — https://openneuro.org/datasets/ds009107
+- `openneuro:ds009109` — LittlePrince_MEG_French_Distraction_2026 — https://openneuro.org/datasets/ds009109
+- `openneuro:ds009115` — Neural correlates of prediction errors of perceived exertion: an fMRI dataset — https://openneuro.org/datasets/ds009115
+- `openneuro:ds009125` — 2.0 MR-Eye ophthalmic MRI — 52 participants — https://openneuro.org/datasets/ds009125
+- `openneuro:ds009126` — LittlePrince_MEG_French_Distraction_2026 — https://openneuro.org/datasets/ds009126
+- `openneuro:ds009133` — Effects of Active and Sham tDCS on Pain Perception and Brain Activity — https://openneuro.org/datasets/ds009133
+- `openneuro:ds009134` — The neural processes of illusory occlusion in object recognition — https://openneuro.org/datasets/ds009134
+- `openneuro:ds009136` — Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research — https://openneuro.org/datasets/ds009136
+- `openneuro:ds009145` — Aging spatial memory — https://openneuro.org/datasets/ds009145
+- `openneuro:ds009147` — Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test — https://openneuro.org/datasets/ds009147
+- `openneuro:ds009150` — A sex-balanced longitudinal developmental resting-state fMRI rat dataset — https://openneuro.org/datasets/ds009150
+- `physionet:auricle` — Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment — https://physionet.org/content/auricle/1.0.1/
+- `physionet:barcelona-sicu-signals` — Continuous high-density physiological signals from a surgical intensive care unit at Hospital Clínic de Barcelona — https://physionet.org/content/barcelona-sicu-signals/1.0.0/
+- `physionet:but-cgm` — Brno University of Technology Continuous Glycaemia, ECG, Activity and Food Intake Database (BUT CGM) — https://physionet.org/content/but-cgm/1.0.0/
+- `physionet:cardiowave-portable` — CardioWave-Portable: a portable ECG and PPG dataset for cuffless blood pressure estimation — https://physionet.org/content/cardiowave-portable/1.0.0/
+- `physionet:cerebral-palsy-timed-stairs` — Performance Measurements from split Timed Up and Down Stairs test in Cerebral Palsy with and without Ankle Foot Orthoses — https://physionet.org/content/cerebral-palsy-timed-stairs/1.0.0/
+- `physionet:chexmask-u` — CheXmask-U: Uncertainty Estimation for Landmark-Based Anatomical Segmentation Masks in Chest X-ray Images — https://physionet.org/content/chexmask-u/1.0.0/
+- `physionet:concern-early-warning` — CONCERN Early Warning System Trial — https://physionet.org/content/concern-early-warning/1.0.0/
+- `physionet:ehr-reasoncon` — EHR-ReasonCon: Reasoning-Intensive Consistency Verification Between Clinical Notes and Structured Tables in Electronic Health Records — https://physionet.org/content/ehr-reasoncon/1.0.0/
+- `physionet:ehrnote-chatqa` — EHRNote-ChatQA: A Benchmark for Evidence-Grounded Multi-Turn Clinical Question Answering over Longitudinal Discharge Summaries — https://physionet.org/content/ehrnote-chatqa/1.0.0/
+- `physionet:elder-icu-db` — ELDER-ICU-DB: A Comprehensive Critical Care Data Resource for International Multicenter Study on Elderly ICU Patients — https://physionet.org/content/elder-icu-db/1.0.0/
+- `physionet:finger-pip-database` — Finger - PIP Database: Signals from Novel Biomedical FSR — https://physionet.org/content/finger-pip-database/1.0.0/
+- `physionet:gastric-ultrasound` — Point-of-Care Gastric Ultrasound in Healthy Volunteers: Cine Loops and Still Images Across Four Controlled Gastric Content States — https://physionet.org/content/gastric-ultrasound/1.0.0/
+- `physionet:inredd-pan924-ext-boneloss-769` — InReDD-Dataset-PAN924-Ext-BoneLoss-769 — https://physionet.org/content/inredd-pan924-ext-boneloss-769/1.0.0/
+- `physionet:jsmf-access` — JSMF ACCESS intraoperative derived EEG data set — https://physionet.org/content/jsmf-access/1.0.0/
+- `physionet:mama-miaai-herewegoagain` — MAMA-MIAAI - Here We Go Again: An Extended Breast MRI Dataset with Bias Field Correction and Automated Breast Tissue Segmentation for Radiomics and AI Research — https://physionet.org/content/mama-miaai-herewegoagain/1.0.0/
+- `physionet:mimic-cxr-ext-mimic-cxr-db` — MIMIC-CXR-Ext-MIMIC-CXR-DB: Linking MIMIC-IV Chest Radiographs with Rich and Harmonized Clinical Context — https://physionet.org/content/mimic-cxr-ext-mimic-cxr-db/1.0/
+- `physionet:mimic-cxr-ext-reref` — MIMIC-CXR-Ext-ReRef: A Radiologist-Validated Dataset of MIMIC-CXR Report Pairs Following Different Reporting Practices — https://physionet.org/content/mimic-cxr-ext-reref/1.0.0/
+- `physionet:mimic-ext-synnotes` — MIMIC-Ext-SynNotes: Large-Scale Synthetic Clinical Notes via Rephrasing MIMIC-III/IV with LLMs — https://physionet.org/content/mimic-ext-synnotes/1.0/
+- `physionet:mimic-iii-ext-mimic-patient` — MIMIC-III-Ext-MIMIC-Patient: Structured Per-Patient JSON Records for Clinical Question Answering — https://physionet.org/content/mimic-iii-ext-mimic-patient/1.0.0/
+- `physionet:mimic-iii-ext-sbdh` — MIMIC-III-Ext-SBDH: An annotated social and behavioral determinants of health dataset — https://physionet.org/content/mimic-iii-ext-sbdh/1.0.0/
+- `physionet:mimic-iv-ed-ext-triagesim` — MIMIC-IV-ED-Ext-TriageSim: A Dataset of Simulated Nurse-Patient Emergency Triage Dialogues Grounded in MIMIC-IV-ED Visits — https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/
+- `physionet:mimic-iv-ext-cpt` — MIMIC-IV-Ext-CPT - Procedure Code Labels for MIMIC Clinical Notes — https://physionet.org/content/mimic-iv-ext-cpt/1.0.1/
+- `physionet:mimic-iv-ext-devise` — MIMIC-IV-Ext-DeVisE. Counterfactual ICU Admission Notes for Behavioral Evaluation of Medical Language Models — https://physionet.org/content/mimic-iv-ext-devise/1.0.0/
+- `physionet:mimic-iv-ext-dischargebench` — MIMIC-IV-Ext-DischargeBench: Dataset for Pre-Deployment Evaluation of LLM Discharge Educators through Patient Simulation — https://physionet.org/content/mimic-iv-ext-dischargebench/1.0.0/
+- `physionet:mimic-iv-ext-ecg-glucose` — MIMIC-IV-Ext-ECG-Glucose: Temporally Aligned 12-Lead ECG and Laboratory Blood Glucose Pairs with Quality and Pharmacological Annotations — https://physionet.org/content/mimic-iv-ext-ecg-glucose/1.0.0/
+- `physionet:mimic-iv-ext-entitycoding` — MIMIC-IV-Ext-EntityCoding: Clinical Named Entity Recognition and Assertion Classification Dataset for ICD Coding — https://physionet.org/content/mimic-iv-ext-entitycoding/1.0.0/
+- `physionet:mimic-iv-ext-gender-stigma` — MIMIC-IV-Ext Gender-Expansive Patient Stigmatizing Language Annotations — https://physionet.org/content/mimic-iv-ext-gender-stigma/1.0.0/
+- `physionet:mimic-iv-ext-note-extract` — MIMIC-IV-Ext MIMIC Note Extract: A Large-Scale Structured Dataset Extracted from MIMIC-IV-Note Discharge Summaries — https://physionet.org/content/mimic-iv-ext-note-extract/1.0/
+- `physionet:mimic-iv-ext-sdbench` — MIMIC-IV-Ext-SDBench: Sequential Diagnosis Benchmark Cases Derived from MIMIC-IV — https://physionet.org/content/mimic-iv-ext-sdbench/1.0.0/
+- `physionet:mistie-iii-brain-segmentation` — Brain Segmentation Performance in Head CT from MISTIE III Trial — https://physionet.org/content/mistie-iii-brain-segmentation/1.0/
+- `physionet:noise-holter-database` — Noise Holter Database: a multi-device, multi-arrhythmia real-world clinical ECG signal quality benchmark — https://physionet.org/content/noise-holter-database/1.0.0/
+- `physionet:pulsedb-ext-synthetic-model` — PulseDB-Ext: Blood Pressure and Synthetic Modeled Quantities — https://physionet.org/content/pulsedb-ext-synthetic-model/1.0.0/
+- `physionet:qol-stress` — QoL_Stress: A Multimodal Dataset of Physiological and Self-Reported Stress Responses — https://physionet.org/content/qol-stress/1.1.0/
+- `physionet:reevalmed` — ReEvalMed: Rethinking Medical Report Evaluation by Aligning Metrics with Real-World Clinical Judgment — https://physionet.org/content/reevalmed/1.0.0/
+- `physionet:scai-sci-gait` — SCAI-SCI Gait Dataset: Motion Capture of Overground Walking in Adults with Spinal Cord Injury — https://physionet.org/content/scai-sci-gait/1.0.0/
+- `physionet:sex-differences-hearing-loss` — Sex differences in age-related hearing loss — https://physionet.org/content/sex-differences-hearing-loss/1.0.0/
+- `physionet:supportive-periodontal-therapy` — Supportive Periodontal Therapy Clinical Examination Data — https://physionet.org/content/supportive-periodontal-therapy/1.0.0/
+- `physionet:target-map` — TARGET-MAP: Transcranial doppler AutoReGulation assessment of brain perfusion in nEurocritical patients for MAP optimization — https://physionet.org/content/target-map/1.0.0/
+- `physionet:turkmednli` — TurkMedNLI: A Turkish Natural Language Inference Dataset for the Clinical Domain — https://physionet.org/content/turkmednli/1.0.0/
+- `physionet:veterinary-vitals-anesthesia` — A Veterinary Vital Sign Time-Series Database Collected During General Anesthesia — https://physionet.org/content/veterinary-vitals-anesthesia/1.0.0/
+- `physionet:vitaldb-anesllm` — VitalDB - AnesLLM: a dataset and benchmark based on real intraoperative anaesthetic decisions — https://physionet.org/content/vitaldb-anesllm/1.0/
+- `tcia:fhcc-ptrc-melanoma` — Identification of Proteomic Subtypes with Differential Responses to Immune Checkpoint Inhibition in Melanoma (FHCC PTRC-Melanoma) — https://www.cancerimagingarchive.net/collection/fhcc-ptrc-melanoma
+- `tcia:pedi-cranial-ct-healthy` — A Normative Dataset of Healthy Pediatric Cranial Computed Tomography (CT) Images (Pedi-Cranial-CT-Healthy) — https://www.cancerimagingarchive.net/collection/pedi-cranial-ct-healthy/
+- `tcia:ucsd-bmets-longitudinal` — The University of California San Diego Longitudinal Brain Metastases Annotated Multimodal MRI Dataset (UCSD-BMETS-Longitudinal) — https://www.cancerimagingarchive.net/collection/ucsd-bmets-longitudinal
 
-## Removed (0)
+## Removed (6)
 
-none
+- `openneuro:ds005849` — Precision imaging of individual human brains during deep brain stimulation (open-DBS) — https://openneuro.org/datasets/ds005849
+- `openneuro:ds007602` — EEG-Speech Brain Decoding Dataset — https://openneuro.org/datasets/ds007602
+- `openneuro:ds007808` — EEG-Speech Brain Decoding Dataset — https://openneuro.org/datasets/ds007808
+- `openneuro:ds008062` — EEG and hedonic responses to sonic-seasoning soundscapes — https://openneuro.org/datasets/ds008062
+- `openneuro:ds008092` — Food-image categorization with consumer EEG (vegetarian vs. meat) — https://openneuro.org/datasets/ds008092
+- `openneuro:ds008108` — A Comprehensive Multimodal Dataset for Investigating Cognitive Impairment in Obstructive Sleep Apnea — https://openneuro.org/datasets/ds008108
 
-## Changed (1518)
+## Changed (361)
 
-- `openneuro:ds000002` — Classification learning
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds002 Description: Classific…` → `OpenfMRI dataset of adults performing deterministic and probabilistic classification learning tasks with a mixed event-r…`
-- `openneuro:ds000005` — Mixed-gambles task
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds005 Description: Mixed-gam…` → `OpenfMRI dataset of adults performing a mixed-gambles task, collected for a study of loss aversion in decision-making un…`
-- `openneuro:ds000006` — ds000006
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds006A Description: Living-n…` → `OpenfMRI dataset of adults making living-nonliving decisions about plain or mirror-reversed text, released into the publ…`
-- `openneuro:ds000007` — Stop-signal task with spoken & manual responses
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds007 Description: Stop-sign…` → `OpenfMRI dataset of adults performing stop-signal tasks with spoken and manual responses, collected for a study of neura…`
-- `openneuro:ds000009` — The generality of self-control
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds009 Description: The Gener…` → `OpenfMRI dataset on the generality of self-control, with adults completing balloon analog risk, discounting, emotional r…`
-- `openneuro:ds000011` — Classification learning and tone-counting
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds011 Description: Classific…` → `Task fMRI dataset from the OpenfMRI project on classification learning, with single-task and dual-task weather predictio…`
-- `openneuro:ds000030` — UCLA Consortium for Neuropsychiatric Phenomics LA5c Study
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "physiological_signals"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `## UCLA Consortium for Neuropsychiatric Phenomics LA5c Study Preprocessed data described in Gorgolewski KJ, Durnez J and…` → `Imaging dataset from the UCLA Consortium for Neuropsychiatric Phenomics LA5c study, with resting-state and task scans, d…`
-- `openneuro:ds000051` — Cross-language repetition priming
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds051 Description: Cross-lan…` → `Task fMRI dataset from the OpenfMRI project studying cross-language repetition priming, using an abstract-concrete judgm…`
-- `openneuro:ds000052` — Classification learning and reversal
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds052 Description: Classific…` → `Task fMRI dataset from the OpenfMRI project on classification learning and reversal, using weather prediction and revers…`
-- `openneuro:ds000053` — Training of loss aversion modulates neural sensitivity toward potential gains
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Training of loss aversion modulates neural sensitivity toward potential gains ## Aims: We investigated behavioral and …` → `Task fMRI and behavioral dataset on training loss aversion, with baseline, training, and post-test sessions of an adapte…`
-- `openneuro:ds000102` — Flanker task (event-related)
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds102 Description: Flanker t…` → `Functional MRI collected from healthy adults performing a slow event-related Eriksen Flanker task with congruent and inc…`
-- `openneuro:ds000105` — Visual object recognition
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds105 Description: Visual ob…` → `Functional MRI of visual object recognition, used in studies of representations of faces and objects in ventral temporal…`
-- `openneuro:ds000107` — Word and object processing
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds107 Description: Word and …` → `Functional MRI acquired during a one-back task on words and objects, collected for work on consistency and variability i…`
-- `openneuro:ds000109` — Social cognitive tasks (animate movement task, moral judgment task, false belief task)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Social cognitive tasks (animate movement task, moral judgment task, false belief task): MRI, fMRI dataset on OpenNeuro (…` → `Social cognition study using an animate movement task, a moral judgment task and a false belief task, including a theory…`
-- `openneuro:ds000110` — Incidental encoding task (Posner Cueing Paradigm)
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds110 Description: Incidenta…` → `Functional MRI during an incidental encoding task using a Posner cueing paradigm with object versus greeble judgments, c…`
-- `openneuro:ds000113` — Forrest Gump
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Note: This dataset is the combination of four related datasets that were originally hosted on OpenfMRI.org: ds000113, ds…` → `High-field functional MRI recorded during prolonged stimulation with an auditory feature film, plus anatomical, diffusio…`
-- `openneuro:ds000115` — Working memory in healthy and schizophrenic individuals
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `1. grab original data from xnat and setup using setup_all_subs.py 2. set up new directories using reformat_data.py 3. se…` → `Functional and anatomical MRI collected while healthy individuals and individuals with schizophrenia performed letter 0-…`
-- `openneuro:ds000116` — Auditory and Visual Oddball EEG-fMRI
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `**The EEG component of this dataset is available as part of R1.0.0 at https://legacy.openfmri.org/dataset/ds000116/** Da…` → `Simultaneous EEG and fMRI recorded during separate auditory and visual oddball tasks with button responses to target sti…`
-- `openneuro:ds000119` — Maturational Changes in Anterior Cingulate and Frontoparietal Recruitment Support the Development of Error Processing and Inhibitory Control (Antistate)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the data from paper: Velanova, K., M. E. Wheeler, and B. Luna. 'Maturational Changes in Anterior C…` → `Imaging and eye-tracking data from visually guided saccade and antisaccade tasks, used to study maturational changes in …`
-- `openneuro:ds000120` — Developmental changes in brain function underlying the influence of reward processing on inhibitory control (Slot Reward)
-  - `/modalities`: `["MRI", "fMRI", "behavioral"]` → `["MRI", "fMRI", "eye_tracking", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Slot Reward ## Citations Padmanabhan, Aarthi, Charles F. Geier, Sarah J. Ordaz, Theresa Teslovich, and Beatriz Luna. “…` → `Imaging and behavioral data from an antisaccade task with rewarded, neutral and visually guided saccade trials, examinin…`
-- `openneuro:ds000121` — Immaturities in Reward Processing and Its Influence on Inhibitory Control in Adolescence (Ring Reward)
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "eye_tracking", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000133` — Modafinil alters intrinsic functional connectivity of the right posterior insula: a pharmacological resting state fMRI study
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds000133 Description: Modafi…` → `Pharmacological resting-state functional MRI study examining how modafinil alters intrinsic functional connectivity of t…`
-- `openneuro:ds000138` — Spinal fMRI reveals decreased descending inhibition during secondary mechanical hyperalgesia
-  - `/conditions`: `[]` → `[{"label": "secondary mechanical hyperalgesia", "mesh_id": null}]`
-  - `/domains`: `["neuroscience"]` → `["neurology", "neuroscience"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000140` — Distinct brain systems mediate the effects of nociceptive input and self-regulation on pain
-  - `/conditions`: `[]` → `[{"label": "heat pain", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000144` — Preschool Anxiety Disorders
-  - `/conditions`: `[{"label": "anxiety disorders", "mesh_id": "D001008"}]` → `[{"label": "anxiety disorders", "mesh_id": "D001008"}, {"label": "Preschool Anxiety Disorders", "mesh_id": null}]`
-  - `/domains`: `["neurology", "psychiatry", "neuroscience"]` → `["neurology", "psychiatry", "neuroscience", "pediatrics"]`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/domains`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `### Comments added by Openfmri Curators ### =========================================== General Comments ---------------…` → `Functional and anatomical brain imaging in preschool children with anxiety disorders, using an emotional faces task. Som…`
-- `openneuro:ds000149` — Scene Perception
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000157` — Block design food and nonfood picture viewing task
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds000157 Description: Thirty…` → `Block-design imaging study in which female subjects passively viewed blocks of food and nonfood images, with interleaved…`
-- `openneuro:ds000158` — The human Voice Areas: spatial organisation and inter-individual variability in temporal and extra-temporal cortices
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `### Comments added by Openfmri Curators ### =========================================== Defacing -------- Performed by s…` → `Passive listening imaging dataset mapping human voice areas and their spatial organisation and inter-individual variabil…`
-- `openneuro:ds000168` — Offline Processing in Associative Learning
-  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}]` → `[{"label": "healthy controls", "mesh_id": null}, {"label": "healthy volunteers", "mesh_id": "D064368"}]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Offline Processing in Associative Learning This is structural and functional MRI data from 35 healthy volunteers that ac…` → `Structural and functional MRI from healthy volunteers who encoded paired associates, then did a distractor task before b…`
-- `openneuro:ds000170` — Learning and memory: motor skill consolidation and intermanual transfer
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds000170 Description: Please…` → `OpenfMRI dataset on motor skill consolidation and intermanual transfer, with conditions crossing trained and untrained h…`
-- `openneuro:ds000171` — Neural Processing of Emotional Musical and Nonmusical Stimuli in Depression
-  - `/conditions`: `[{"label": "anxiety disorders", "mesh_id": "D001008"}, {"label": "depressive disorder, major", "mesh_id": null}]` → `[{"label": "anxiety disorders", "mesh_id": "D001008"}, {"label": "depressive disorder, major", "mesh_id": null}, {"label…`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The present dataset uses functional MRI and an validated emotional music and nonmusical auditory paradigm (Lepping, et a…` → `Functional MRI while participants with depression and never-depressed controls listened to positive and negative emotion…`
-- `openneuro:ds000172` — Physiological Contribution in Spontaneous Oscillations: An Approximate Quality - Assurance Index for Resting-State fMRI Signals
-  - `/population`: `null` → `resting-state human dataset (n=12, age: 26.4 ± 2.1 y, females/males: 6/6)`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds000172 Description: Physio…` → `Resting-state fMRI acquired in humans and in a spherical water phantom at four image resolutions, used to validate a pro…`
-- `openneuro:ds000174` — T1-weighted structural MRI study of cannabis users at baseline and 3 years follow up
-  - `/conditions`: `[{"label": "alcoholism", "mesh_id": "D000437"}]` → `[{"label": "alcoholism", "mesh_id": "D000437"}, {"label": "cannabis use", "mesh_id": null}, {"label": "alcohol use", "me…`
-  - `/domains`: `["neuroscience"]` → `["psychiatry", "neuroscience"]`
-  - `/modalities`: `["MRI"]` → `["MRI", "survey"]`
-  - `/population`: `null` → `cannabis users at baseline and 3 years follow up`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - … and 3 more
-- `openneuro:ds000200` — Pre-adolescents Exposure to Manganese
-  - `/conditions`: `[]` → `[{"label": "Manganese exposure", "mesh_id": null}]`
-  - `/countries`: `[]` → `["IT"]`
-  - `/domains`: `["neuroscience"]` → `["neuroscience", "pediatrics", "public_health"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - … and 1 more
-- `openneuro:ds000201` — The Stockholm Sleepy Brain Study: Effects of Sleep Deprivation on Cognitive and Emotional Processing in Young and Old
-  - `/conditions`: `[]` → `[{"label": "sleep deprivation", "mesh_id": "D012892"}]`
-  - `/countries`: `[]` → `["SE"]`
-  - `/modalities`: `["MRI", "fMRI", "dMRI", "EMG"]` → `["MRI", "fMRI", "dMRI", "EMG", "survey"]`
-  - `/population`: `null` → `young and old participants studied in a randomized cross-over sleep deprivation design`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - … and 3 more
-- `openneuro:ds000202` — The heterogeneity in retrieved relations between the personality trait 'Harm avoidance' and gray matter volumes due to variations in the VBM and ROI labeling processing settings
-  - `/countries`: `[]` → `["BE"]`
-  - `/modalities`: `["MRI"]` → `["MRI", "survey"]`
-  - `/population`: `null` → `95 healthy female volunteers (age: 18-30 years)`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - … and 1 more
-- `openneuro:ds000203` — Visual imagery and false memory for pictures
-  - `/conditions`: `[]` → `[{"label": "healthy participants", "mesh_id": null}]`
-  - `/population`: `null` → `healthy participants`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org). Accession #: ds000203 Description: Visual…` → `Functional MRI dataset from a visual imagery and false memory for pictures task in healthy participants, released throug…`
-- `openneuro:ds000205` — Affective Videos
-  - `/countries`: `[]` → `["US"]`
-  - `/population`: `null` → `Participants who viewed affect-eliciting audiovisual clips`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Data acquisition methods have been described in detail in Kim et al. (2016, PLoS ONE), but we outline them here and prov…` → `Task fMRI dataset in which participants passively viewed affect-eliciting audiovisual clips spanning four quadrants of v…`
-- `openneuro:ds000206` — DWI Traveling Human Phantom Study
-  - `/population`: `null` → `five healthy controls imaged at eight imaging centers`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This Datasets is from a Traveling Human Phantom (THP) dataset that was collected for a multi-site neuroimaging reliabili…` → `Traveling Human Phantom dataset for a multi-site neuroimaging reliability study: repeated multi-modal MR scans of health…`
-- `openneuro:ds000208` — Brain connectivity predicts placebo response across chronic pain clinical trials
-  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}, {"label": "osteoarthritis", "mesh_id": "D010003"}]` → `[{"label": "healthy controls", "mesh_id": null}, {"label": "osteoarthritis", "mesh_id": "D010003"}, {"label": "Osteoarth…`
-  - `/population`: `null` → `Healthy controls and osteoarthritis patients from two placebo-controlled treatment studies, scanned before treatment`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `In this dataset you will find the following T1 and resting state scans for; -20 Healthy controls. -17 Osteoarthritis (OA…` → `T1 and resting-state scans from healthy controls and osteoarthritis patients enrolled in placebo-controlled chronic pain…`
-- `openneuro:ds000210` — Multi-echo fMRI replication sample of autobiographical memory, prospection and theory of mind reasoning tasks
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `A multi-echo replication sample of autobiographical memory, prospection and theory of mind reasoning tasks published in …` → `Multi-echo fMRI replication sample covering autobiographical memory, prospection, and theory of mind reasoning tasks, wi…`
-- `openneuro:ds000212` — Moral judgments of intentional and accidental moral violations across Harm and Purity domains
-  - `/conditions`: `[{"label": "autism spectrum disorder", "mesh_id": "D000067877"}]` → `[{"label": "autism spectrum disorder", "mesh_id": "D000067877"}, {"label": "Autism Spectrum Disorder (ASD)", "mesh_id": …`
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - … and 1 more
-- `openneuro:ds000214` — EUPD Cyberball
-  - `/conditions`: `[]` → `[{"label": "borderline personality disorder", "mesh_id": "D001883"}, {"label": "controls", "mesh_id": null}]`
-  - `/countries`: `[]` → `["GB"]`
-  - `/domains`: `["neuroscience", "obstetrics_gynecology"]` → `["psychiatry", "neuroscience", "obstetrics_gynecology"]`
-  - `/modalities`: `["MRI", "fMRI", "survey"]` → `["MRI", "fMRI", "behavioral", "survey"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `rules` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - … and 3 more
+- `openneuro:ds000117` — Multisubject, multimodal face processing
+  - `/authors`: `[{"name": "Wakeman, DG", "orcid": null}, {"name": "Henson, RN", "orcid": null}]` → `[{"name": "Wakeman, DG", "orcid": null}, {"name": "Apšvalka, D", "orcid": null}, {"name": "Henson, RN", "orcid": null}]`
+  - `/conditions`: `[]` → `[{"label": "healthy controls", "mesh_id": null}]`
+  - `/keywords`: `["TODO: full task name for faceprocessing", "faceprocessing", "facerecognition"]` → `["facerecognition", "noise"]`
+  - `/modalities`: `["MRI", "fMRI", "dMRI", "EEG", "MEG", "behavioral"]` → `["MRI", "fMRI", "EEG", "MEG"]`
+  - `/provenance/enrichment/fields/conditions`: `null` → `rules`
+  - `/provenance/raw_hash`: `sha256:1d5a4917ac3d82f4518c88546e2bdaedc67f2bfc35bba7f8dee7f79187e2d89b` → `sha256:2d503e6b2b64a23f51f2c41a6a980ba32c307df666117ef7a79dc7d4278a096a`
+  - `/size_bytes`: `94108833435` → `90138922894`
+  - `/summary`: `This dataset was obtained from the OpenNeuro project (https://www.openneuro.org). Accession #: ds000117 The same dataset…` → `Description =========== Multi-subject, multi-modal (sMRI+fMRI+MEG+EEG) neuroimaging dataset on face processing. 16 young…`
+  - `/version`: `1.1.0` → `2.0.0`
 - `openneuro:ds000216` — Multiband Multi-Echo Imaging of Simultaneous Oxygenation and Flow Timeseries for Resting State Connectivity
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains resting state data collected using a multiband, multiecho simultaneous pseudocontinous ASL (pCASL)…` → `Sequence-development dataset of resting-state scans acquired with a combined multiband multi-echo pseudo-continuous ASL …`
-- `openneuro:ds000218` — Flavour Pleasantness (Oral Nutritional Supplements)
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000219` — Flavour Pleasantness (Regular Products)
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Data acquisition methods have been described in detail in Dalenberg et al. (2017, Plos One) ————————————————————————————…` → `Flavour pleasantness study using regular commercial drink and dairy products, with stimulus descriptions and composition…`
-- `openneuro:ds000220` — Cost Analysis TBI
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http:www.openfmri.org). Accession #: ds00220 Description: The evolu…` → `Longitudinal resting-state imaging accompanying a study of cost-efficiency in neural networks during recovery from traum…`
-- `openneuro:ds000221` — MPI-Leipzig_Mind-Brain-Body
-  - `/countries`: `[]` → `["DE"]`
-  - `/population`: `null` → `318 participants, all with at least a quantitative T1-weighted image and a 15-minute eyes-open resting-state session; su…`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The MPI-Leipzig Mind-Brain-Body dataset contains MRI and behavioral data from 318 participants. Datasets for all partici…` → `MRI and behavioral data from participants in two protocols: LEMON, focused on structural imaging with T1, T2, diffusion,…`
-- `openneuro:ds000222` — Sequential Inference VBM
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `��Sequential Inference VBM dataset. These data comprise behaviour from 79 subjects on a probabilistic reversal task toge…` → `Voxel-based morphometry dataset pairing T1-weighted structural images with behaviour on a probabilistic reversal task, f…`
-- `openneuro:ds000223` — Magnitude Effect
-  - `/countries`: `[]` → `["US"]`
-  - `/population`: `null` → `19 participants, scanned across two sites (sub-01 through sub-06 at site 1, sub-07 through sub-19 at site 2)`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description: Magnitude Effect Temporal Discounting Experiment Please cite the following references if you use these data…` → `Brain imaging dataset from a temporal discounting experiment on the magnitude effect in intertemporal choice. Data were …`
-- `openneuro:ds000224` — The Midnight Scan Club (MSC) dataset
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the Midnight Scanning Club (MSC) data, a dataset focused on the precise characterization of ten in…` → `Deep-phenotyping dataset of ten individuals, each scanned in twelve two-hour sessions covering structural, angiographic,…`
-- `openneuro:ds000228` — MRI data of 3-12 year old children and adults during viewing of a short animated film
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Experiment Details Participants watched Disney Pixar’s “Partly Cloudy” while lying in the scanner. There was no task; pa…` → `Brain imaging collected while children and adults passively watched a short animated film with no task. Event annotation…`
-- `openneuro:ds000229` — Integration of sweet taste and metabolism determines carbohydrate reward - study 1
-  - `/countries`: `[]` → `["US"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Data acquisition methods have been described in detail in Veldhuizen et al. (under revision) xxx and de Araujo, I. E., L…` → `Flavor-nutrient conditioning study of how sweet taste and metabolism shape carbohydrate reward. Healthy adults rated and…`
-- `openneuro:ds000231` — Integration of sweet taste and metabolism determines carbohydrate reward-study 3
-  - `/conditions`: `[]` → `[{"label": "healthy", "mesh_id": null}]`
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "physiological_signals"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - … and 1 more
+  - `/dataset_doi`: `null` → `10.18112/openneuro.ds000216`
+  - `/provenance/raw_hash`: `sha256:05bbdeb5bec9efa39f47d8ce8221ea6993a6f67fb8783b338ea29223508e47b2` → `sha256:5165b2a4b7e1bda60c25b584e240ecf397dd315dbf54d6b74e1df8d151070755`
+  - `/size_bytes`: `2117533500` → `2119113050`
+  - `/version`: `00001` → `1.0.0`
 - `openneuro:ds000232` — Adjudicating between face-coding models with individual-face fMRI responses
-  - `/conditions`: `[]` → `[{"label": "healthy human volunteers", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This is a human fMRI dataset that investigates coding of individual faces in the visual cortex of healthy human voluntee…` → `Human imaging dataset investigating how individual faces are coded in visual cortex, paired with behavioral similarity j…`
-- `openneuro:ds000233` — Neural responses to naturalistic clips of behaving animals in two different task contexts
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Source data (sourcedata/) may contain sensitive information and therefore not distributed publicly. The 40 video clip st…` → `Brain imaging responses to naturalistic video clips of behaving animals under two task contexts, behavioral and taxonomi…`
-- `openneuro:ds000234` — Whole-brain background-suppressed pCASL MRI with 1D-accelerated 3D RARE Stack-Of-Spirals Readout- Dataset 1
-  - `/modalities`: `["MRI"]` → `["MRI", "fMRI"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description of the ASL sequence A sequence with pseudo-continuous labeling, background suppression and 3D RARE Stack-Of-…` → `Arterial spin labeling dataset comparing accelerated and non-accelerated versions of a background-suppressed pCASL seque…`
-- `openneuro:ds000235` — Whole-brain background-suppressed pCASL MRI with 1D-accelerated 3D RARE Stack-Of-Spirals Readout- Dataset 2
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description of the ASL sequence A sequence with pseudo-continuous labeling, background suppression and 3D RARE Stack-Of-…` → `Arterial spin labeling MRI acquired at rest in adults with an accelerated 3D RARE stack-of-spirals readout, plus anatomi…`
-- `openneuro:ds000236` — Whole-brain background-suppressed pCASL MRI with 1D-accelerated 3D RARE Stack-Of-Spirals Readout- Dataset 3
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description of the ASL sequence A sequence with pseudo-continuous labeling, background suppression and 3D RARE Stack-Of-…` → `Resting arterial spin labeling perfusion MRI in an older cohort using a single-shot accelerated readout, with anatomical…`
-- `openneuro:ds000238` — Trial timing for multivariate pattern analysis
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `### Comments added by Openfmri Curators ### =========================================== General Comments ---------------…` → `Imaging dataset on trial timing for multivariate pattern analysis, including defaced anatomical images and MRIQC quality…`
-- `openneuro:ds000239` — Maclaren test-retest brain volume dataset
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `s dataset is a re-publishing in BIDS format of a dataset previously published on figshare: Maclaren, Julian; Han, Zhaoyi…` → `Test-retest structural brain imaging dataset of repeated T1-weighted volumes, defaced and republished in BIDS format fro…`
-- `openneuro:ds000240` — Resting State Perfusion in Healthy Aging
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `All subjects underwent an MRI resting-state scan. Subjects were instructed to lie still with their eyes open, without fa…` → `Resting-state arterial spin labeling perfusion imaging in healthy aging, acquired on a 3T scanner with pseudo-continuous…`
-- `openneuro:ds000241` — AK6
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Accession #: ds000241 Description: AK6: Animal Kingdom; 6 Species Dataset for study reported in: Connolly, A. C., J. S. …` → `Brain imaging dataset accompanying a study of how biological classes are represented in the human brain, using stimuli f…`
-- `openneuro:ds000243` — Washington University 120
-  - `/countries`: `[]` → `["US"]`
-  - `/population`: `null` → `120 typical young adults reporting no significant neurological or psychiatric history, right-handed, English first langu…`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `These 120 MRI datasets are being released to the public along as part of the materials for “Temporal interpolation alter…` → `Anatomical and resting-state BOLD scans from typical young adults, released to accompany work on temporal interpolation …`
-- `openneuro:ds000244` — Individual Brain Charting
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Overview ======== Functional Magnetic Resonance Imaging (fMRI) has opened the door to brain mapping of perceptual, motor…` → `Multi-task fMRI collection mapping brain responses for many mental functions in the same twelve participants, plus high-…`
-- `openneuro:ds000246` — MEG-BIDS Brainstorm data sample
-  - `/countries`: `[]` → `["CA"]`
-  - `/modalities`: `["MRI", "MEG"]` → `["MRI", "MEG", "behavioral"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Brainstorm - Auditory Dataset ## License This dataset (MEG and MRI data) was collected by the MEG Unit Lab, McConnell …` → `Auditory oddball MEG and MRI sample from one subject, recorded as tutorial data for the Brainstorm software. Regular and…`
-- `openneuro:ds000247` — MEG-BIDS OMEGA RestingState_sample
-  - `/countries`: `[]` → `["CA"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# OMEGA - Resting State Sample Dataset ## License - This dataset was obtained from **The Open MEG Archive** (OMEGA, http…` → `Resting-state MEG sample from the Open MEG Archive: five subjects recorded with eyes open on a CTF 275 system, including…`
-- `openneuro:ds000248` — ds000248
-  - `/modalities`: `["MRI", "EEG", "MEG"]` → `["MRI", "EEG", "MEG", "behavioral"]`
-  - `/population`: `null` → `One subject`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `MNE-Sample-Data --------------- The MNE software is accompanied by a sample data set. These data were acquired with the …` → `Sample MEG/EEG dataset distributed with the MNE software: checkerboards presented to left and right visual fields inters…`
-- `openneuro:ds000253` — Female action video game players.
-  - `/population`: `null` → `Female action video game players; 20 subjects`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds000254` — Multiband Multi-Echo Simultaneous ASL/BOLD for task-induced functional MRI
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains resting state data collected using a multiband, multiecho simultaneous pseudocontinous ASL (pCASL)…` → `Imaging dataset acquired with a multiband, multi-echo simultaneous pseudo-continuous ASL and BOLD sequence. Each subject…`
-- `openneuro:ds000255` — Visual image reconstruction
-  - `/population`: `null` → `Two human subjects viewing contrast-based flickering patch images (random image viewing and figure image viewing runs).`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Visual image reconstruction Original paper: Miyawaki Y, Uchida H, Yamashita O, Sato M, Morito Y, Tanabe HC, Sadato N &…` → `fMRI data from two subjects viewing contrast-based images of 12 x 12 flickering patches, in random and figure image view…`
-- `openneuro:ds000256` — Behavioral interventions for reducing head motion during MRI scans in children
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `A major limitation to structural and functional MRI (fMRI) scans is their susceptibility to head motion artifacts. Even …` → `Children underwent fMRI scans while viewing a fixation cross or a cartoon movie, with and without real-time visual feedb…`
-- `openneuro:ds000258` — Multi-echo Cambridge
-  - `/population`: `null` → `89 subject datasets, collected from consenting neurotypical subjects with standard inclusion/exclusion criteria (English…`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `## Subjects There are 89 subject datasets, collected from consenting neurotypical subjects with standard inclusion/exclu…` → `Resting-state multi-echo BOLD data and T1-weighted anatomical images from 89 neurotypical subjects, acquired eyes open o…`
-- `openneuro:ds001021` — NKI-sample
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "behavioral", "genomics"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The enhanced Nathan Kline Institute-Rockland Sample (NKI-RS) is an ongoing, institutionally centered endeavor aimed at c…` → `Enhanced Nathan Kline Institute-Rockland Sample: an ongoing community lifespan cohort combining resting-state and task s…`
-- `openneuro:ds001110` — Sherlock_Merlin
-  - `/modalities`: `["MRI", "fMRI", "eye_tracking"]` → `["MRI", "fMRI", "eye_tracking", "behavioral"]`
-  - `/population`: `null` → `18 participants who watched Sherlock movie and listened to the audio recording of Merlin movie, 18 participants who watc…`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This directory includes the data of 18 particpants who watched Sherlock movie and listened to the audio recording of Mer…` → `Participants watched one movie (Sherlock or Merlin) and listened to an audio recall of the other, with one participant w…`
-- `openneuro:ds001132` — Sherlock
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/population`: `null` → `Sixteen subjects`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001145` — Twilight Zone Movie Watching Dataset
-  - `/population`: `null` → `24 subjects`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Task: 24 subjects watched a complete 25-minute black-and-white television episode (the Twilight Zone, https://en.wikiped…` → `Functional and anatomical MRI acquired while subjects watched a complete black-and-white television episode with no inst…`
-- `openneuro:ds001168` — A high resolution 7-Tesla resting-state fMRI test-retest dataset with cognitive and physiological measures
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "physiological_signals", "behavioral"]`
-  - `/population`: `null` → `22 participants scanned during two sessions spaced one week apart`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Here we present a test-retest dataset of functional magnetic resonance imaging (fMRI) data acquired at rest. 22 particip…` → `High-resolution 7-Tesla resting-state fMRI test-retest data from two sessions one week apart, with whole-brain and prefr…`
-- `openneuro:ds001226` — BTC_preop
-  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}, {"label": "meningioma", …` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}, {"label": "meningioma", …`
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "behavioral", "survey"]`
-  - `/population`: `null` → `11 glioma patients, 14 meningioma patients and 11 control subjects`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
+  - `/dataset_doi`: `null` → `10.18112/openneuro.ds000232`
+  - `/provenance/raw_hash`: `sha256:2e11bed153133f3adfbec3228e91f66e34b36b0275c00a0cf2d9dea4ef938ad5` → `sha256:a5c7b51304027eafc27f7f4cfb59c070679765cbf19c818347d2ae30ebd2879d`
+  - `/size_bytes`: `29461746381` → `29461746571`
+  - `/version`: `00001` → `1.0.0`
+- `openneuro:ds002979` — narrative listening
+  - `/authors`: `[{"name": "Ruiqing Zhang", "orcid": null}]` → `[{"name": "Ruiqing Zhang", "orcid": null}, {"name": "Jing Wang", "orcid": null}, {"name": "Hui Lin", "orcid": null}, {"n…`
+  - `/keywords`: `["narrative", "t1w", "bold", "fieldmap"]` → `["narrative"]`
+  - `/modalities`: `[]` → `["MRI", "fMRI"]`
+  - `/provenance/raw_hash`: `sha256:a048973694528668ef9da047fbf4d73c6350af3fe6d09a570d022e1a8d30e56e` → `sha256:e6e907711e2d4c249d00c7d9d24c0c9a40413055260fc88854b1a62cecf3a6cb`
+  - `/sample_size`: `1` → `45`
+  - `/size_bytes`: `909115425` → `35810489742`
+  - `/summary`: `narrative listening: dataset on OpenNeuro (1 participants).` → `narrative listening: MRI, fMRI dataset on OpenNeuro (45 participants).`
+  - `/version`: `1.0.0` → `1.0.2`
+- `openneuro:ds003126` — Reading-related functional activity in children with isolated spelling deficits and dyslexia
+  - `/papers`: `[]` → `[{"doi": "10.1080/23273798.2020.1859569", "relation": "describes", "title": null}]`
+  - `/provenance/raw_hash`: `sha256:c8dac8a22a4b06fc294cda0f51e4a938ca992a50623ac1357b1a37cd03eb1190` → `sha256:ea68a204c569c5af0da36c48c0303feb0115ddf743801f9e5f9b917857e1b870`
+  - `/size_bytes`: `4121773284` → `4122121592`
+  - `/version`: `1.3.1` → `1.4.0`
+- `openneuro:ds003612` — The impact of handedness on the neural correlates during kinesthetic motor imagery: a FMRI study
+  - `/keywords/0`: `imagery` → `execution`
+  - `/keywords/1`: `execution` → `imagery`
+  - `/modalities`: `["MRI", "fMRI", "survey"]` → `["MRI", "fMRI"]`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:b1ddfede8e38253452296bd1ca3941f0858f3500c486879f1e2de5e02c0af5e5` → `sha256:15a633e43047c05b6f825a9615d23713667c47ad8694599c1afcc7334f839a21`
+  - `/size_bytes`: `34014436120` → `34448248162`
+  - … and 2 more
+- `openneuro:ds003645` — Face processing MEEG dataset with HED annotation
+  - `/authors`: `[{"name": "Daniel G. Wakeman", "orcid": null}, {"name": "Richard N Henson", "orcid": null}, {"name": "Dung Truong (curat…` → `[{"name": "Daniel G. Wakeman", "orcid": null}, {"name": "Richard N Henson", "orcid": null}, {"name": "Seyed Yahya Shiraz…`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:b98dfc8e12fdcecc29bf261f59c11ae327604f7280915962705ee23d22bc12d3` → `sha256:c8721608dcef2a200924c672226749f17b5e1b7a13f8e33800ba142273494107`
+  - `/sample_size`: `18` → `19`
+  - `/size_bytes`: `114157254734` → `109206509535`
+  - `/summary`: `MEG and EEG recorded simultaneously with structural MRI during a face perception task using famous, unfamiliar, and scra…` → `**Introduction:** This dataset consists of the MEEG (sMRI+MEG+EEG) portion of the multi-subject, multi-modal face proces…`
   - … and 1 more
-- `openneuro:ds001228` — Decoding intentions of self and others
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Please cite the following reference if you use these data: Gilbert, S.J., & Fung, H. (2018). Decoding intentions of self…` → `Functional MRI from a collaborative two-player task used to decode intentions of self and others. Event files mark trial…`
-- `openneuro:ds001229` — Neural Evidence of the Strategic Choice Between Working Memory and Episodic Memory in Prospective Remembering.
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Citation: Lewis-Peacock, J. A., Cohen, J. D., & Norman, K. A. (2016). Neural Evidence of the Strategic Choice Between Wo…` → `Task fMRI study of prospective memory. Participants monitored for a face or scene target while performing an ongoing wor…`
-- `openneuro:ds001232` — Competition between items in working memory leads to forgetting
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Citation: Lewis-Peacock, J. A., & Norman, K. A. (2014). Competition between items in working memory leads to forgetting.…` → `Task fMRI study of working memory. In Phase 1 subjects remembered a single face or scene image; in Phase 2 they remember…`
-- `openneuro:ds001233` — singleFingerRSA
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/population`: `null` → `Neurotypical adult participants (n=18), English speaking, right handed, no history of neurological or psychiatric illnes…`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001235` — Human-Object Interaction
-  - `/population`: `null` → `12 subjects`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001241` — OLVSL_ Object-location visual statistical learning
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained from the OpenfMRI project (http://www.openfmri.org) Description: Object-location incidental le…` → `fMRI dataset on object-location incidental visual statistical learning, corresponding to a published experiment. Some ru…`
-- `openneuro:ds001242` — Examining effects of arousal on responses to salient and non-salient stimuli in younger and older adults
-  - `/population`: `null` → `Younger and older adults; a participants file indicates each participant's age group and sex`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `These functional, ECG, pupil, locus coeruleus, and structural MRI data have been published in: Lee, Greening, Ueno, Clew…` → `Study of how arousal affects neural responses to salient and non-salient stimuli in younger and older adults, combining …`
-- `openneuro:ds001246` — Generic Object Decoding (fMRI on ImageNet)
-  - `/population`: `null` → `Subjects who completed image presentation and imagery experiments`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Generic Object Decoding (fMRI on ImageNet) ## Original paper Horikawa, T. & Kamitani, Y. (2017) Generic decoding of se…` → `fMRI recorded while subjects viewed object images from ImageNet or imagined images from previously seen categories, used…`
-- `openneuro:ds001293` — Multi-resolution 7T fMRI data on the representation of visual orientation
-  - `/population`: `null` → `7 participants`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001299` — NumberlineMarking
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description of columns in event files (see the associated publication for more details): - onset: Onset of all events on…` → `Functional MRI and behavioral data from a number line marking experiment. Each trial has an encoding phase and a marking…`
-- `openneuro:ds001306` — negative_template
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `A "target template", specifying target features, is thought to benefit visual search performance. Setting up a "negative…` → `Functional MRI study of visual search in which colour cues signalled the target colour, a distractor colour, or neither.…`
-- `openneuro:ds001338` — ParanoiaStory
-  - `/conditions`: `[]` → `[{"label": "paranoia", "mesh_id": null}]`
-  - `/domains`: `["neurology", "neuroscience"]` → `["neurology", "psychiatry", "neuroscience"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains raw fMRI data for 22 healthy participants listening to an original audio narrative designed to eli…` → `Raw functional MRI data from 22 healthy participants listening to an audio narrative built to elicit variation in suspic…`
-- `openneuro:ds001344` — phfMRI_Control_Tasks
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `April 2018, Jessica-Lily Harvey, Lysia Demetriou, John McGonigle, Matthew B. Wall **************************************…` → `Functional MRI control tasks testing basic sensory and cognitive functions. Two variants include visual, auditory and mo…`
-- `openneuro:ds001345` — Decoding of multisensory semantics and memories in low-level visual cortex
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Decoding of multisensory semantics and memories in low-level visual cortex ## Abstract Ample evidence indicates that r…` → `Functional MRI study of encoding and later retrieval of semantically congruent audio-visual objects during a continuous …`
-- `openneuro:ds001353` — Information Filtering in Electronic Networks of Practice: An fMRI Investigation of Expectation [Dis]confirmation
-  - `/name`: `Information Filtering in Electronic Networks of Practice: An fMRI Investigation of Expectation [Dis]confirmation` → `Information Filtering in Electronic Networks of Practice: An fMRI Investigation of Expectation [Dis]confirmation`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Online forums sponsored by electronic networks of practice (ENPs) have become an important platform for technology-media…` → `Functional MRI study of how people filter and evaluate information on a mock online forum, pairing positive or negative …`
-- `openneuro:ds001371` — Rule learning in adolescents at clinical high risk for psychosis shows altered patterns of activation
-  - `/conditions`: `[]` → `[{"label": "clinical high risk for psychosis", "mesh_id": null}, {"label": "control", "mesh_id": null}]`
-  - `/domains`: `["neuroscience"]` → `["psychiatry", "neuroscience"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `24 control and 22 CHR adolescents underwent rapid, high-resolution fMRI while performing a paradigm which required them …` → `Task fMRI in adolescents at clinical high risk for psychosis and in controls, applying novel or practiced task rules to …`
-- `openneuro:ds001378` — SCA2 Diffusion Tensor Imaging
-  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}]` → `[{"label": "healthy controls", "mesh_id": null}, {"label": "SCA2", "mesh_id": null}]`
+- `openneuro:ds003745` — Social Reward Processing and Decision Making in Younger and Older Adults
   - `/domains`: `["neuroscience"]` → `["neurology", "neuroscience"]`
-  - `/population`: `null` → `Nine SCA2 patients and 16 age-matched healthy controls, examined twice on the same 1.5T MRI scanner`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
+  - `/keywords/0`: `sharedreward` → `trust`
+  - `/keywords/1`: `trust` → `sharedreward`
+  - `/name`: `An fMRI Dataset on Social Reward Processing and Decision Making in Younger and Older Adults` → `Social Reward Processing and Decision Making in Younger and Older Adults`
+  - `/papers`: `[{"doi": "10.1101/2021.07.29.454071", "relation": "describes", "title": null}, {"doi": "10.1016/j.neuroimage.2022.119267…` → `[{"doi": "10.1101/2021.07.29.454071", "relation": "describes", "title": null}, {"doi": "10.1038/s41597-024-02931-y", "re…`
+  - `/provenance/enrichment/fields/domains`: `null` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `rules` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 5 more
+- `openneuro:ds003990` — Fast Event-Related Mapping of Population Fingertip Tuning Properties in Human Sensorimotor Cortex at 7T
+  - `/countries`: `["GB"]` → `[]`
+  - `/name`: `fastVsSlowERtactile7T` → `Fast Event-Related Mapping of Population Fingertip Tuning Properties in Human Sensorimotor Cortex at 7T`
+  - `/papers`: `[]` → `[{"doi": "10.1523/eneuro.0069-22.2022", "relation": "describes", "title": null}]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:45834a9eeff1ddd590ff57ac4829bab64848f528a4728d3c962e85800f55a2f0` → `sha256:ab88f2234af1c0cf8a5658a25ea277fbab48f0c88fb8405fa1701a303d670aa8`
+  - `/size_bytes`: `7762331246` → `7762332253`
+  - … and 2 more
+- `openneuro:ds004073` — Comparing language lateralisation using fMRI and fTCD
+  - `/countries`: `["GB"]` → `[]`
+  - `/keywords/1`: `SC` → `WC`
+  - `/keywords/2`: `PD` → `SC`
+  - `/keywords/4`: `WC` → `PD`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:e06984e3042745770965df4d16489c65ab32662e22c4e54d227fe7cbd5f93984` → `sha256:5f54ebd8eb1ce96643b28e588fccd197ea5921c08e21dfc46f562742f8171b6a`
+  - … and 3 more
+- `openneuro:ds004086` — Triple Dissociation Revisited
+  - `/countries`: `["US"]` → `[]`
+  - `/population`: `Human` → `Human; ages 18–43`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:14d322fc351bf34b4629071010d262493c8d5a6fd1c26f89e89c189b865e1847` → `sha256:760917e3d860cb1fa8f81959bcc9641c70366904b0a3b6be7f0c1086c2dec4e2`
+  - `/size_bytes`: `9324759152` → `9323931980`
+  - `/summary`: `Recognition memory fMRI replication study: participants judged old and new words while scanned, with analyses focused on…` → `# README ## DETAILS FOR ACCESSING DATA ### CONTACT PERSON (Corresponding Author) C. Brock Kirwan 3401 Grays Ferry Ave, P…`
   - … and 1 more
-- `openneuro:ds001379` — Loci case study
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset was obtained in three sessions over two days with a single subject (PM), a competitive memory champion who …` → `Single-subject case study of a competitive memory champion using the method of loci, scanned across three sessions over …`
-- `openneuro:ds001399` — multibandACQtests
-  - `/countries`: `[]` → `["US"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Introduction This dataset has files from two different instances of task fMRI sequence testing. The first was in 2018 …` → `Task fMRI sequence testing from two sessions on the same 3T scanner and head coil. Participants ran a cued task-switchin…`
-- `openneuro:ds001408` — rsfMRI_single_session_EEG_NF
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Dataset: rsfMRI before and after one session EEG NF vs Sham NF Data from the study published in: Dobrushina, O.R., Vla…` → `Resting-state functional MRI collected immediately before and after a single session of real or sham infra-low frequency…`
-- `openneuro:ds001415` — Audio Cartography
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The Audio Cartography project investigated the influence of temporal arrangement on the interpretation of information fr…` → `Functional MRI study of how temporal arrangement affects interpretation of auditory maps. Participants trained on three …`
-- `openneuro:ds001417` — CAT snacks functional plasticity
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset include 36 healthy right-handed participants which completed the stages of the cue-approach training (CAT) …` → `Healthy adults completed the cue-approach training paradigm with snack-food items. Data include auction ratings, passive…`
-- `openneuro:ds001419` — thoughtExperiment
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Thought experiment: decoding cognitive processes from the fMRI data of one individual Martin Wegrzyn, Joana Aust, Lari…` → `Single-subject functional MRI study using mental imagery tasks covering language production, motor function, visuo-spati…`
-- `openneuro:ds001420` — [11C]DASB PET Cimbi database example
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset consists of test and retest measurements from two individuals using [11C]DASB to measure serotonin transpor…` → `Test and retest PET measurements using the tracer [11C]DASB to quantify serotonin transporter binding. No arterial measu…`
-- `openneuro:ds001421` — [11C]SB207145 PET Cimbi database example
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset consists of test and retest measurements from one individual using [11C]SB207145 to measure 5-HT4R availabi…` → `Test and retest PET measurements using the tracer [11C]SB207145 to quantify 5-HT4 receptor availability. No arterial mea…`
-- `openneuro:ds001430` — Neural Overlap in Item Representations Across Episodes Impairs Context Memory
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Behavioral data Column information: Onset Duration Block Trial: Trial (within a block) Task: task (1:artist, 2:function;…` → `Memory experiment with encoding, item repetition, and source memory test phases plus a task localizer. Trial-level behav…`
-- `openneuro:ds001439` — A role for the medial temporal lobe subsystem in guiding prosociality: the effect of episodic processes on willingness to help others
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The fMRI data for Experiment 2 (TMS) is also available on OpenNeuro on a separate page: Dataset DOI: 10.18112/openneuro.…` → `Task fMRI study of the medial temporal lobe subsystem in guiding prosociality and willingness to help others. A related …`
-- `openneuro:ds001454` — Human hippocampal replay during rest prioritizes weakly learned information and predicts memory performance
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `24 participants learned the features of 15 novel “satellite” objects organized into three classes. Each satellite has a …` → `Participants learned features of novel satellite objects grouped into three categories, then rested during scanning. The…`
-- `openneuro:ds001486` — Brain Correlates of Math Development
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `## Known Issues ## * 133 bold scans contain a different number of volumes due to an adjustment in the number occuring af…` → `Task fMRI on brain correlates of math development, acquired at two sessions with single-digit multiplication and subtrac…`
-- `openneuro:ds001497` — Long-term Memory (LTM) for famous Faces, Places, and common Objects
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Long-term Memory (LTM) for famous Faces, Places, and common Objects Data were initially published by Jarrod A. Lewis-P…` → `Reanalyzed and BIDS-converted fMRI data from a stimulus judgment task probing long-term memory for famous faces, famous …`
-- `openneuro:ds001499` — BOLD5000
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `BOLD5000: Brains, Objects, Landscapes Dataset For details please refer to BOLD5000.org and our paper on arXiv (http://ar…` → `BOLD5000: fMRI responses to 5000 scene images viewed in slow event-related sessions by four participants, plus scene loc…`
-- `openneuro:ds001506` — Deep Image Reconstruction
-  - `/population`: `null` → `Three subjects ('sub-01', 'sub-02', and 'sub-03')`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Deep Image Reconstruction ## Original paper Shen, Horikawa, Majima, and Kamitani (2019) Deep image reconstruction from…` → `fMRI dataset from three subjects viewing natural images, geometric shapes and letters, plus imagery sessions, with funct…`
-- `openneuro:ds001510` — Schematic narrative perception and recall (intact)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the intact-story data from: C. Baldassano, U. Hasson, K. Norman. "Representation of real-world eve…` → `Intact-story imaging data on narrative perception and recall, used to study event schema representations during narrativ…`
-- `openneuro:ds001517` — Associative Prediction of Visual Shape in the Hippocampus
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset consists of fMRI data from 24 participants that were exposed to an experiment consisting of auditory cues a…` → `fMRI dataset in which auditory cues predicted abstract visual shapes across six functional runs, including invalid and o…`
-- `openneuro:ds001521` — Lingering representations of stimuli influence recall organization
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the data from: Chan, S. C., Applegate, M. C., Morton, N. W., Polyn, S. M., & Norman, K. A. "Linger…` → `Imaging data from a study of how lingering stimulus representations influence recall organization, including localizer a…`
-- `openneuro:ds001525` — Syllable level speech sequencing
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The Neuroanatomy of Speech Sequencing at the Syllable Level This dataset contains materials from the syllable level spee…` → `Imaging materials from a speech sequencing study contrasting covert repetition of syllable sequences versus individual s…`
-- `openneuro:ds001534` — Calorie-labeled food cues
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001541` — Mouse_opto_DRN
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Optogenetics functional MRI targeting the dorsal raphe nucleus in the mouse brain. ePet-Cre mice expressing either ChR2-…` → `Optogenetic functional MRI of the mouse dorsal raphe nucleus. ePet-Cre mice expressing ChR2-YFP or YFP in DRN 5-HT neuro…`
-- `openneuro:ds001545` — Learning Naturalistic Temporal Structure in the Posterior Medial Network
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Participants watched three different clips from the movie "The Grand Budapest Hotel", six times each. One clip was "inta…` → `Movie-watching study of naturalistic temporal structure learning. Participants viewed three clips from a film six times …`
-- `openneuro:ds001553` — 100 runs at 3T
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Three subjects were scanned on a General Electric 3T MRI scanner. All subjects underwent 100 functional runs , which con…` → `Three healthy subjects each completed 100 functional runs at 3T, alternating blocks of flickering checkerboard stimulati…`
-- `openneuro:ds001555` — Large Single-Subject Functional MRI Datasets at 7T
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Overview ## Subjects Three subjects with no known history of neurological disorders (2 females; age=25±2.5 years) comp…` → `Three subjects each completed 100 functional runs at 7T with identical block structure, performing one of three visual s…`
-- `openneuro:ds001563` — CMRR Workshop
-  - `/countries`: `[]` → `["NL", "US"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# CMRR Layer fMRI Hands on tutorial This dataset consists of one mani participant from one session. There are other case…` → `Educational layer fMRI dataset from one participant in a single session, acquired as high-resolution EPI on 7T scanners,…`
-- `openneuro:ds001576` — Refresh my memory: Episodic memory reinstatements intrude on working memory maintenance
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Refresh my memory: Episodic memory reinstatements intrude on working memory maintenance: MRI, fMRI dataset on OpenNeuro …` → `Functional MRI dataset for a study of episodic memory reinstatements intruding on working memory maintenance, acquired w…`
-- `openneuro:ds001590` — Feature Discrimination
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Please cite the following references if you use these data: Ballard, I.B, Wagner, S.M., McClure, S.M. Hippocampal Patter…` → `Feature discrimination imaging dataset supporting a study of hippocampal pattern separation in reinforcement learning. A…`
-- `openneuro:ds001591` — Mouse_rest_KCLtraining
-  - `/countries`: `[]` → `["SG"]`
-  - `/population`: `null` → `Two male mice (30-34 g, 15-20 weeks old)`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Dataset acquired during a training session organised by Singapore Bioimaging Consortium for King's College London BRAIN …` → `Resting-state fMRI and anatomical imaging of two anesthetized, mechanically ventilated male mice at 11.75T, acquired dur…`
-- `openneuro:ds001597` — multiFingerRSA
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/population`: `null` → `Participants (n=20) ... consenting neurotypical subjects with standard inclusion/exclusion criteria (English speaking, r…`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
+- `openneuro:ds004323` — Atari-style video game learning fMRI
+  - `/provenance/raw_hash`: `sha256:531dd6af39c7e01c86ca7db325aa0e002b4a533ff793056b4001299292430d2e` → `sha256:b8199cf0f5525dc6a7677a79f25c82373d7c4bdf70f657b8e88c5a072365e2ce`
+  - `/size_bytes`: `121078255880` → `121078256322`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds004362` — EEG Motor Movement/Imagery Dataset
+  - `/provenance/raw_hash`: `sha256:bca365bc62f0fa7758f2d277996a6b01c61b834535054f122785e03b1b1eb685` → `sha256:d3f1aff01fd71d0124760eb00a2e069c3ba9a37fd803a1f217158d897e7797bb`
+  - `/size_bytes`: `8347280653` → `8344174804`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds004469` — Temporal Lobe Epilepsy - UNAM
+  - `/provenance/raw_hash`: `sha256:58494f53459d0b35409951493c17f4fdc024eafaea20929b18f5110acd9be537` → `sha256:d77e3b017515e30bcb89c5a73a33a0fcc7edb9001cf9efa3fd000df381da0132`
+  - `/size_bytes`: `7697392840` → `7697557389`
+  - `/version`: `1.1.4` → `1.2.0`
+- `openneuro:ds004507` — Spinal Cord Head Positions
+  - `/provenance/raw_hash`: `sha256:8554f4d0eb5d894f77567530e6890d4636683768939faedc09181b9fd3268cbd` → `sha256:87a2049d1631b15ebd75564e5e626f815b9d4bbf1ae3c6985b491403bc00ff90`
+  - `/size_bytes`: `388605994` → `388606059`
+  - `/version`: `1.1.2` → `1.1.3`
+- `openneuro:ds004869` — Positron emission tomography (PET) quantification in healthy humans of cyclooxygenase-2 (COX-2), a potential biomarker of neuroinflammation
+  - `/provenance/raw_hash`: `sha256:626156a5d8799a1af430e2fbe6741fe003cca65d2e593a5297285117ea51f79a` → `sha256:c64ffc4eee6d6ee257159060138c451ca48fac2fc0da4e6f54ce949edac54619`
+  - `/size_bytes`: `8369362722` → `8369362106`
+  - `/version`: `1.4.0` → `1.4.1`
+- `openneuro:ds004920` — An fMRI dataset of social and nonsocial reward processing in young adults
+  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}, {"label": "mood disorder symptoms", "mesh_id": null}, {"label": "substa…` → `[{"label": "healthy controls", "mesh_id": null}]`
+  - `/domains`: `["psychiatry", "neuroscience"]` → `["neuroscience"]`
+  - `/keywords/0`: `doors` → `sharedreward`
+  - `/keywords/1`: `mid` → `doors`
+  - `/keywords/2`: `sharedreward` → `mid`
+  - `/papers`: `[{"doi": "10.20900/jpbs.20200024", "relation": "describes", "title": null}, {"doi": "10.1101/2023.01.17.524305", "relati…` → `[{"doi": "10.20900/jpbs.20200024", "relation": "describes", "title": null}, {"doi": "10.1016/j.biopsycho.2024.108857", "…`
+  - `/population`: `Human; Healthy / Control; ages 18–26` → `Human; Healthy / Control; ages 18.18517834–26.28105528`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - … and 7 more
+- `openneuro:ds005127` — AMRI 16-N-0031 sleep1
+  - `/countries`: `["US"]` → `[]`
+  - `/keywords/0`: `sleep20160519T0005` → `sleep20170411T2255`
+  - `/keywords/1`: `rest20160519T0706` → `sleep20170411T2325`
+  - `/keywords/2`: `rest20160518T2312` → `sleep20170412T0010`
+  - `/keywords/3`: `sleep20160519T0035` → `sleep20170412T0045`
+  - `/keywords/4`: `wpt20160518T2309` → `sleep20170412T0215`
+  - `/keywords/5`: `sleep20160518T2336` → `sleep20170412T0350`
+  - `/keywords/6`: `sleep20160518T2322` → `sleep20170412T0555`
+  - `/keywords/7`: `wpt20160518T2306` → `sleep20170412T0613`
+  - `/keywords/8`: `sleep20160519T0136` → `wpt20170411T2246`
+  - … and 362 more
+- `openneuro:ds005189` — Search Superiority Recollection Familiarity
+  - `/provenance/raw_hash`: `sha256:8fbf4918b3b553cdeae2ad5f62d4dd625c28598eba022b3d91593017ffdcee56` → `sha256:fb592446fdaa64c05f932d3aad53cbd73e1688f14a4ebb241f1a1d2cbbd0a117`
+  - `/size_bytes`: `17255876906` → `17955488405`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds005341` — PREDYS
+  - `/conditions`: `[{"label": "dyslexia", "mesh_id": "D004410"}]` → `[]`
+  - `/keywords/0`: `StatisticalLearning` → `WordReading`
+  - `/keywords/1`: `WordReading` → `StatisticalLearning`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:d841cf8d4a616a96b983d62d8c9f194a62d7a914c352c65675185f7c63cb83f7` → `sha256:fe0a55e694c3929201a83f0a5b46143b1757097548e87c29e022e5408d4267d9`
+  - `/size_bytes`: `130131630297` → `130131630897`
+  - `/summary`: `Dataset description === This is the dataset that accompanies the following publication in Preparation Title : "Neural Ne…` → `VERSION 2 Dataset description === This is the dataset that accompanies the following publication: Gavard, E., Trardi, Y.…`
   - … and 1 more
-- `openneuro:ds001614` — Perceptual decisions result from the continuous accumulation of memory and sensory evidence
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Perceptual decisions result from the continuous accumulation of memory and sensory evidence: dataset on OpenNeuro (31 pa…` → `Brain imaging dataset on perceptual decisions arising from accumulation of memory and sensory evidence, with response tr…`
-- `openneuro:ds001618` — Shared and differential default-mode related patterns of activity in an autobiographical, a self-referential and an attentional task
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Shared and differential default-mode related patterns of activity in an autobiographical, a self-referential and an atte…` → `Functional brain imaging dataset comparing default-mode related activity across an autobiographical memory task, a self/…`
-- `openneuro:ds001621` — Neural representations of events arise from temporal community structure
-  - `/population`: `null` → `20 participants`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset corresponds to the fMRI portion of Experiment 3 from Schapiro, A.C., Rogers, T.T., Cordova, N.I., Turk-Brow…` → `Functional imaging data from Experiment 3 of a study on how event representations arise from temporal community structur…`
-- `openneuro:ds001634` — Visual working memory: Study one Task fMRI and Behavioural response
-  - `/countries`: `[]` → `["CA"]`
-  - `/population`: `null` → `Nineteen right-handed healthy adults (6 female, mean age 22.368, range 18-28 years of age)`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Subjects and MRI protocol ------------------------------------- Nineteen right-handed healthy adults (6 female, mean age…` → `Task functional imaging and behavioural responses from a visual working memory study. Participants encoded and maintaine…`
-- `openneuro:ds001635` — Visual working memory: Study two Task fMRI and Behavioural response
-  - `/countries`: `[]` → `["CA"]`
-  - `/population`: `null` → `Sixteen right-handed healthy adults (11 female, mean age 23.938, range 19-41 years of age)`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Subjects and MRI protocol ------------------------------------- Sixteen right-handed healthy adults (11 female, mean age…` → `Second visual working memory study with task functional imaging and behavioural responses. Participants encoded number o…`
-- `openneuro:ds001705` — NRM2018 PET Grand Challenge Dataset
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `== Introdution == For many years PET centres around the world have developed and optimised their own analysis pipelines,…` → `Simulated dynamic PET neuroreceptor scans released for the NRM2018 PET Grand Challenge, with each subject scanned at bas…`
-- `openneuro:ds001715` — Dissociable neural mechanisms track evidence accumulation for selection of attention versus action
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Dissociable neural mechanisms track evidence accumulation for selection of attention versus action: MRI, fMRI dataset on…` → `Functional MRI data collected during a decision-making task, studying neural mechanisms that track evidence accumulation…`
-- `openneuro:ds001722` — A role for the medial temporal lobe subsystem in guiding prosociality: the effect of episodic processes on willingness to help others (Experiment 2)
-  - `/population`: `null` → `19 subjects on the theory of mind (ToM) localizer task`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains data from 19 subjects on the theory of mind (ToM) localizer task ( (Saxe & Kanwisher, 2003). This …` → `Functional MRI data from a theory of mind localizer task, used to localize the right temporoparietal junction in each su…`
-- `openneuro:ds001734` — NARPS
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Raw and preprocessed fMRI data of two versions of the mixed gambles task, from the Neuroimaging Analysis Replication and…` → `Raw and preprocessed fMRI, anatomical scans, and behavioral data from two versions of the mixed gambles task, collected …`
-- `openneuro:ds001740` — Brain activity during reciprocal social interaction investigated using conversational robots as control condition
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Brain activity during reciprocal social interaction investigated using conversational robots as control condition: MRI, …` → `Functional and structural MRI study of brain activity during reciprocal social interaction, using conversational robots …`
-- `openneuro:ds001743` — Unilateral Glaucoma 3T dMRI
-  - `/conditions`: `[]` → `[{"label": "Unilateral Glaucoma", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001745` — A neural signature of contextually mediated intentional forgetting
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `A neural signature of contextually mediated intentional forgetting: MRI, fMRI dataset on OpenNeuro (24 participants).` → `Functional MRI study of a neural signature of contextually mediated intentional forgetting, with image localizer, study-…`
-- `openneuro:ds001747` — Exploring the Resting State Neural Activity of Monolinguals and Late and Early Bilinguals
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "survey"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Exploring the Resting State Neural Activity of Monolinguals and Late and Early Bilinguals ABSTRACT Individuals who speak…` → `Structural and resting-state functional MRI of the default mode network in young healthy adults grouped as early bilingu…`
-- `openneuro:ds001748` — Differentiation of functional networks during long-term memory retrieval in children and adolescents
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `fMRI data of long-term memory retrieval in children (aged 10-12), adolescents (aged 14-16), and young adults (aged 20-35…` → `Functional MRI during autobiographical, episodic, and semantic long-term memory retrieval in children, adolescents, and …`
-- `openneuro:ds001751` — Context-dependent cognitive control \| Flanker task
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Context-dependent cognitive control \| Flanker task: MRI, fMRI dataset on OpenNeuro (20 participants).` → `Functional MRI study of context-dependent cognitive control using a flanker task.`
-- `openneuro:ds001761` — Reconstructing Faces from fMRI Patterns using Deep Generative Neural Networks.
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Reconstructing Faces from fMRI Patterns using Deep Generative Neural Networks Data folder related to the paper: ["Reco…` → `Multi-session (f)MRI dataset in which participants viewed face stimuli, released with the paper on reconstructing faces …`
-- `openneuro:ds001762` — Dorsal anterior cingulate and ventromedial prefrontal cortex have inverse roles in both foraging and economic choice
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Dorsal anterior cingulate and ventromedial prefrontal cortex have inverse roles in both foraging and economic choice: MR…` → `Functional MRI during a foraging task, examining inverse roles of dorsal anterior cingulate and ventromedial prefrontal …`
-- `openneuro:ds001769` — studyforrest_movie_denoised
-  - `/population`: `null` → `A made-up subject 'sub-phantom' was created only to pass data structure validation for uploading; derived from the study…`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `A manually denoised audio-visual movie watching fMRI dataset for the studyforrest project ==================== Note: Thi…` → `Manually denoised version of the studyforrest movie-watching fMRI data, released as a standalone BIDS derivative of the …`
-- `openneuro:ds001771` — InterTVA. A multimodal MRI dataset for the study of inter-individual differences in voice perception and identification.
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The InterTVA dataset has been acquired with two main objectives. First, from a neuroscientific perspective, it aims at s…` → `Multimodal MRI dataset acquired to study inter-individual differences in voice perception and identification, and to ben…`
-- `openneuro:ds001775` — Neural Differentiation Tracks Improved Recall of Competing Memories Following Interleaved Study and Retrieval Practice
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Neural Differentiation Tracks Improved Recall of Competing Memories Following Interleaved Study and Retrieval Practice: …` → `Neuroimaging dataset on neural differentiation and recall of competing memories following interleaved study and retrieva…`
-- `openneuro:ds001784` — Effects of ON/OFF deep brain stimulation on cognitive control in treatment-resistant depression (EEG)
-  - `/conditions`: `[]` → `[{"label": "treatment-resistant depression", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Effects of ON/OFF deep brain stimulation on cognitive control in treatment-resistant depression (EEG) Please cite the fo…` → `EEG recorded with deep brain stimulation ON and OFF in treatment-resistant depression, during a modified Multi-Source In…`
-- `openneuro:ds001785` — Evidence accumulation relates to perceptual consciousness and monitoring
-  - `/countries`: `[]` → `["CH"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the EEG used in the paper: Evidence accumulation relates to perceptual consciousness and monitorin…` → `EEG recorded during a tactile detection task studying how evidence accumulation relates to perceptual consciousness and …`
-- `openneuro:ds001787` — EEG meditation study
-  - `/modalities`: `["EEG"]` → `["EEG", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001796` — Bilingualism and the brain
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Dataset title: "Bilingualism and the brain". Dataset used for examining neurological effects of different individual lan…` → `Multimodal MRI dataset examining neurological effects of individual language differences in bilingual adults, with struc…`
-- `openneuro:ds001810` — EEG study of the attentional blink; before, during, and after transcranial Direct Current Stimulation (tDCS)
-  - `/modalities`: `["EEG"]` → `["EEG", "behavioral"]`
-  - `/population`: `null` → `Participants who performed an attentional blink task across two lab visits; complete data for 40 participants, some did …`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Overview -------- AB_tDCS-EEG: EEG data from participants who performed an attentional blink (AB) task before, during an…` → `EEG recorded while participants performed an attentional blink task before, during and after anodal or cathodal transcra…`
-- `openneuro:ds001814` — Neuroanatomical correlates of approach-avoidance conflict (fMRI)
-  - `/modalities`: `["fMRI"]` → `["fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description: Neuroanatomical correlates of approach-avoidance conflict (fMRI) Please cite the following reference if you…` → `Functional MRI during a modified Aversion-Reward Conflict task in which participants chose between a safe small reward a…`
-- `openneuro:ds001818` — CAT Faces MRI experiment
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001838` — Handedness and Symbolic Number Representation
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001839` — Spinal stimulation stepping and standing dataset
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `[]` → `["behavioral"]`
-  - `/population`: `null` → `healthy individuals with no history of neurological disease or injury`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
+- `openneuro:ds005371` — Test-retest reliability of multi-metabolite edited MRS at 3T using PRESS and sLASER
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:aa0e46376ac720ca4948b14cebcc6c1a5fd5ffc14d36e4e069087abc702d0800` → `sha256:0c700ee3b6c22e96b2e0a21a61328a5b365ddd113a12a2c86f32e60d6cde6c34`
+  - `/size_bytes`: `454074711` → `454074797`
+  - `/summary`: `Test-retest dataset of HERMES- and HERCULES-edited single-voxel MRS acquired with PRESS and sLASER localization at 3T in…` → `# Test-retest reliability of multi-metabolite edited MRS at 3T using PRESS and sLASER Contact: Mark Mikkelsen, Ph.D. ([m…`
+  - `/version`: `2.3.1` → `2.3.3`
+- `openneuro:ds005529` — DP-pCASL data (CBF, ATT, BBB kw) from 186 cognitively normal participants (8-92 years).
+  - `/provenance/raw_hash`: `sha256:ae02670c6f2604e065a6622a426bbf6bb1afacce02edeaadd7d712d0f2b14d8a` → `sha256:67ebe6bf6a0eb81148dad1c5c4f2af86c1ba23c08838a44a64d057db7359ba6f`
+- `openneuro:ds005555` — The Bitbrain Open Access Sleep (BOAS) dataset
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:756502a8e253c7aa55e455fc3a91eac2e391ed7207f373f036428887b3dc9fbe` → `sha256:f9865df3d491a9f310902cde468ffb4c62f082425c496cf7df4debec0fd6c68f`
+  - `/size_bytes`: `35921406226` → `35921406441`
+  - `/summary`: `Sleep recordings from 128 nights acquired simultaneously with a clinical polysomnography system and a wearable forehead …` → `# README The **Bitbrain Open Access Sleep (BOAS)** dataset. ## Overview This project aimed at bridging the gap between g…`
+  - `/version`: `1.1.1` → `1.1.3`
+- `openneuro:ds005574` — The "Podcast" ECoG dataset
+  - `/provenance/raw_hash`: `sha256:52d0de75cba437c0443a6bfae976fc41f5c58f52d3dcaf6b692e7fbf6903d1f3` → `sha256:b606dc402417a12d902e423af2b9d611fa553acd03f95d9bf6ded7faa8ef7073`
+  - `/size_bytes`: `3483284760` → `6054000188`
+  - `/version`: `1.0.2` → `1.0.3`
+- `openneuro:ds005616` — whole-spine
+  - `/authors/3/name`: `Julien Cohen-Adad` → `Virginie Callot`
+  - `/authors/4/name`: `Virginie Callot` → `Charles Pageot`
+  - `/authors/5/name`: `Eva Alonso-Ortiz` → `Nilser Laines-Medina`
+  - `/authors/6/name`: `Charles Pageot` → `Eva Alonso-Ortiz`
+  - `/authors/7/name`: `Nilser Laines-Medina` → `Jan Valošek`
+  - `/authors/8/name`: `Jan Valošek` → `Julien Cohen-Adad`
+  - `/provenance/raw_hash`: `sha256:04d90ec0f2d173d75e77734c2cca9abcdef68577fe53bb8de38788ebb56bb2b4` → `sha256:7b4caff2cb4fe5c6eeb323d50951ed1e075e2d79c1857b7de481978583a41752`
+  - `/size_bytes`: `2700004206` → `2700004327`
+  - `/version`: `1.1.4` → `1.1.7`
+- `openneuro:ds005713` — A large-scale dataset of pre- and post-surgical MRI data in patients with chronic trigeminal neuralgia
+  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}, {"label": "Trigeminal neuralgia", "mesh_id": "D014277"}, {"label": "hea…` → `[{"label": "healthy controls", "mesh_id": null}]`
+  - `/countries`: `["RU"]` → `[]`
+  - `/domains`: `["neurology", "neuroscience", "surgery"]` → `["neuroscience", "surgery"]`
+  - `/modalities`: `["MRI", "fMRI", "dMRI", "survey", "clinical_tabular"]` → `["MRI", "fMRI", "dMRI", "survey"]`
+  - `/papers`: `[]` → `[{"doi": "10.1038/s41597-025-06311-y", "relation": "describes", "title": null}]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - … and 8 more
+- `openneuro:ds005810` — NOD-MEG
+  - `/provenance/raw_hash`: `sha256:1f01e3147f2b556955867b61f8138a4d8d8960f49a259c383b5392aa7c222dba` → `sha256:0a0368ea79db18f0b83e43a7003ee684308154fc621ae8e2786265ae6c8d6e2e`
+  - `/size_bytes`: `191777285350` → `191776772139`
+  - `/version`: `2.0.0` → `2.0.1`
+- `openneuro:ds005906` — Test-retest reliability of resting-state functional MRI during DBS for Parkinson’s disease
+  - `/countries`: `["US"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:c9bab91d6c53be6d1dcde348e88244d8095045dd7ba72dc95ab26eabbf449c26` → `sha256:226cfddff271d3e392ded23bc8188d3c8f03dbc41d945583dcc614bb4a681535`
+  - `/size_bytes`: `1516217848` → `1516218008`
+  - `/summary`: `Test-retest resting-state fMRI and T1-weighted imaging from Parkinson's disease patients receiving deep brain stimulatio…` → `**Last Updated: November 19th 2026** ### Summary This dataset repository contains de-identified fMRI and T1-weighted ima…`
+  - `/version`: `1.0.8` → `1.0.10`
+- `openneuro:ds005978` — FRISGO
+  - `/provenance/raw_hash`: `sha256:4f0ba58d82101eddada83a938327be431437c3410df2bbabdb56093ba2095782` → `sha256:26785e5c7de1745dc8f63810ab0f13591fde9284c4351b0d99d60f9657af2459`
+  - `/size_bytes`: `6505551` → `6506872`
+  - `/version`: `1.0.2` → `1.0.3`
+- `openneuro:ds006033` — Synchronous EEG and fMRI dataset on inner speech
+  - `/provenance/raw_hash`: `sha256:c14813b12d6f9fcb947521a7b99a9e475d0a83566531646861f7a7ded897f618` → `sha256:ef5d30b576a2ef5156ac88ed12e7ccef6b4549f26f7aeb1a9cbc5a61c0a90ce6`
+  - `/size_bytes`: `16449271220` → `16449273834`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds006036` — A complementary dataset of open-eyes EEG recordings in a photo-stimulation setting from: Alzheimer's disease, Frontotemporal dementia and Healthy subjects
+  - `/provenance/raw_hash`: `sha256:8b6ac0223d1c7fa00e2360308e9f28bc4ea224e972efcd4e6721cdebcde7ffda` → `sha256:bf27a10dff94b08849fc5f0d1a00b00528921f41abedb19a071636e13d98bfb0`
+  - `/size_bytes`: `1125336677` → `1091746699`
+  - `/version`: `1.0.6` → `1.1.0`
+- `openneuro:ds006110` — PsiConnect
+  - `/keywords/0`: `music` → `rest`
+  - `/keywords/1`: `rest` → `music`
+  - `/modalities`: `["MRI", "fMRI", "dMRI", "EEG", "behavioral", "survey"]` → `["MRI", "fMRI", "EEG", "behavioral"]`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:4832dd9e32fe653939422365e8c3e2146fad709e3eb225bc3dcb4a047f0f4c06` → `sha256:ddddc376d60ccdd0f519f476043d37ade5a8a8980314ec0c8acb3fbe6f7dddd6`
+  - `/size_bytes`: `250121490210` → `250112031363`
+  - … and 2 more
+- `openneuro:ds006156` — Executive Functioning-Related Neural Processes in Emerging Adults with Type 1 Diabetes: A Functional Magnetic Resonance Imaging Study
+  - `/provenance/raw_hash`: `sha256:2040fcb06f5628d0dd486ebb75996a76ce4b0e1464ef69d49eca4324c4f8a7ef` → `sha256:9d31b06350811f96afb19c239e5b92f7d30efc156b82251ecd7f639cbdc45c23`
+  - `/size_bytes`: `5877104600` → `6137011197`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds006179` — An Efficient Multifunction fMRI Localizer for High-Level Visual, Auditory, and Cognitive Regions in Humans
+  - `/keywords/0`: `TODO: full task name for eploc` → `TODO: full task name for ebavwfa`
+  - `/keywords/2`: `TODO: full task name for lang` → `TODO: full task name for spwm`
+  - `/keywords/3`: `TODO: full task name for foss` → `TODO: full task name for lang`
+  - `/keywords/4`: `TODO: full task name for effloc` → `TODO: full task name for foss`
+  - `/keywords/5`: `TODO: full task name for spwm` → `TODO: full task name for eploc`
+  - `/keywords/6`: `TODO: full task name for ebavwfa` → `TODO: full task name for effloc`
+  - `/keywords/7`: `foss` → `effloc`
+  - `/keywords/8`: `spwm` → `foss`
+  - `/keywords/9`: `effloc` → `lang`
+  - `/keywords/10`: `lang` → `speech`
+  - … and 11 more
+- `openneuro:ds006206` — ds006206
+  - `/authors`: `[{"name": "Shuxian Qu", "orcid": null}, {"name": "Jiaen Liu", "orcid": null}, {"name": "Peter van Gelderen", "orcid": nu…` → `[]`
+  - `/dataset_doi`: `10.18112/openneuro.ds006206` → `null`
+  - `/license`: `CC0-1.0` → `null`
+  - `/name`: `Motion-robust resting-state BOLD functional MRI in healthy adults at 10.5 Tesla` → `ds006206`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:f58270a68e9475f55b67a19cc679ed78177990c013aea3f1c4844227b8fd0264` → `sha256:c74967bcf9a0a6c4dfcad33d8bb01332d01ac01ba0bbc379725c86083f120af0`
+  - `/summary`: `Unprocessed and preprocessed resting-state BOLD functional MRI from five healthy adults scanned at 10.5 T, using motion-…` → `DESCRIPTION Here we share the unprocessed and preprocessed BOLD functional MRI (fMRI) data from the paper: Advancing who…`
+- `openneuro:ds006233` — Picture naming
+  - `/provenance/raw_hash`: `sha256:242e9251188426c1374bddfa082519f12c3377a0770c8147bf9e4c27751efa22` → `sha256:e6b68f5770543df4b7a66e01ead259112cb7b3d5262e5d6251a306ecdce52b58`
+  - `/size_bytes`: `18579703387` → `18579837154`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds006234` — Auditory naming
+  - `/provenance/raw_hash`: `sha256:2e9c4068b5c8287445011e48291c4cde12dd3f5709d7905eb2accdcd0668a2d7` → `sha256:9da6ad07ac907f29320b71939f9944ff5381afd2d80932e4a4ea9297621dd133`
+  - `/size_bytes`: `47167316634` → `47167460876`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds006239` — A fMRI neuroimaging dataset of word reading with semantic and phonological localizers in children and adolescents
+  - `/keywords/0`: `Speech Reading Localizer` → `Visual word Rhyming Task`
+  - `/keywords/1`: `Visual word Rhyming Task` → `Visual Word Meaning Task`
+  - `/keywords/2`: `Signed Language Localizer` → `Picture Meaning Localizer`
+  - `/keywords/3`: `Picture Meaning Localizer` → `Picture Rhyming Localizer`
+  - `/keywords/4`: `Picture Rhyming Localizer` → `Signed Language Localizer`
+  - `/keywords/5`: `Visual Word Meaning Task` → `Speech Reading Localizer`
+  - `/keywords/6`: `LocalSem` → `LocalEng`
+  - `/keywords/7`: `LocalASL` → `LocalSR0`
+  - `/keywords/8`: `LocalSR0` → `LocalSem`
+  - `/keywords/9`: `ReadMean` → `LocalASL`
+  - … and 12 more
+- `openneuro:ds006394` — Electrophysiological markers of surprise-induced failures of visual and auditory awareness
+  - `/keywords/0`: `SiB` → `SiD`
+  - `/keywords/1`: `SiD` → `SiB`
+  - `/provenance/raw_hash`: `sha256:f9eab1337860ac55330255249d6630b0c66f8c6726e168efd3f289cc2709fb51` → `sha256:afd9fe7b6e04cdaf9d530195b85f8810658169c81416c2a33285163d6276ff60`
+  - `/size_bytes`: `560818153` → `560818367`
+  - `/version`: `1.0.3` → `1.0.5`
+- `openneuro:ds006444` — The Impact and Reliability of Tissue Segmentation on In Vivo Magnetic Resonance Spectroscopy Metabolite Quantification
+  - `/provenance/raw_hash`: `sha256:938cc1a151c40ba973716d1c341a7f4cf3ed8631aed920c06a2fc4e33daff04e` → `sha256:3a4ddf1d841c3d1512cde5c8c7e04069d70802ff603d4cafa838b47ded0b95a6`
+  - `/size_bytes`: `421568336` → `421568414`
+  - `/version`: `1.0.10` → `1.0.12`
+- `openneuro:ds006598` — PAN: Precision targeting of Association Networks
+  - `/keywords/0`: `TheoryofMindFalse` → `LanguageLocalizerAuditory`
+  - `/keywords/2`: `LanguageLocalizerAuditory` → `MSIT`
+  - `/keywords/3`: `EpisodicProjection` → `SpatialWorkingMemory`
+  - `/keywords/4`: `AuditoryVisualAttention` → `TheoryofMindFalse`
+  - `/keywords/5`: `AuditoryVisualWorkingMemory` → `EpisodicProjection`
+  - `/keywords/6`: `TheoryofMindPain` → `LanguageLocalizerVisual`
+  - `/keywords/8`: `SpatialWorkingMemory` → `AuditoryVisualWorkingMemory`
+  - `/keywords/9`: `LanguageLocalizerVisual` → `AuditoryVisualAttention`
+  - `/keywords/10`: `VerbalWorkingMemory` → `TheoryofMindPain`
+  - `/keywords/11`: `MSIT` → `VerbalWorkingMemory`
+  - … and 10 more
+- `openneuro:ds006683` — RT Disengagement
+  - `/provenance/raw_hash`: `sha256:a7b7cbad18d2b24381a18b8263542cccbba1430151dd50f17a4a93e1943515c1` → `sha256:b9f60a8d961485d6202bd688a1ec949e15061fb392fa6744f6f1fee831856bd4`
+  - `/size_bytes`: `125824971185` → `125824972946`
+  - `/version`: `1.0.3` → `1.0.4`
+- `openneuro:ds006815` — Deep Extensive Imaging of Person in Pain (DEIPP) dataset
+  - `/conditions`: `[{"label": "Chronic Pain", "mesh_id": "D059350"}]` → `[]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:1c82991db4d9b331f88ec13c2c4aac34fd2944ebd42b50b516c11e3bdbedff34` → `sha256:0694f8f6d61407e094dd61ff9d296b74886318929c3b722c8cbf57731ea5b51b`
+  - `/size_bytes`: `92274028570` → `92274010916`
+  - `/summary`: `Raw MRI data from individuals with fibromyalgia, including rating and rest runs, collected for a study on personalized b…` → `## Deep Extensive Imaging of Person in Pain (DEIPP) dataset This dataset contains the raw MRI data for the following ref…`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds006871` — Assessing molecular, cellular and transcriptomic bases of laminar perfusion and cytoarchitecture coupling in the human cortex
+  - `/provenance/raw_hash`: `sha256:3b821d0666ac5999505c56936c5f3f8e76cdef996ceb01e6affebb49727d4bce` → `sha256:9f3b42e52e97567edf43817c1f74d0af8fde677dd04f4ad129992d1eb3fb4a23`
+  - `/size_bytes`: `91199397` → `91199315`
+  - `/summary`: `raw data for analyzing CBF-CSI similarity index (CCSI) study using 7T MRI and Bigbrain cite this paper: Assessing molecu…` → `raw data for analyzing CBF-CSI similarity index (CCSI) study using 7T MRI and Bigbrain cite this paper: Guo, F., Zhao, C…`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds006897` — No effect of rhythmic visual stimulation on experimental pain perception
+  - `/countries`: `["CA"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:988f4452d583d7db77984f5c938ff34db5e80e625bc1fa0a89a008b58b6998d4` → `sha256:8496d71377941d2cc2acab138bfb54f431c6c18420d1d183af7f06319b646387`
+  - `/size_bytes`: `26082802841` → `26082802849`
+  - `/summary`: `EEG recordings from participants in a study investigating whether rhythmic visual stimulation affects experimental pain …` → `# No effect of rhythmic visual stimulation on experimental pain perception This dataset contains EEG recordings from 41 …`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds006910` — Auditory Naming EC
+  - `/provenance/raw_hash`: `sha256:ba0c5794c49081084562891fc55a65638e3a4ece41216c930ef21e39e28cecee` → `sha256:7981c1e1230a2d885375bb425670363419e1046259327157c7623bdfaf29d918`
+  - `/size_bytes`: `47891802796` → `47891681899`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds006914` — Visual Naming EC
+  - `/provenance/raw_hash`: `sha256:f059d3adf2be1fae8fca9de6373eadc811a770e25ee2d83e1a086200dd2aa535` → `sha256:8ccde1bc20f03fb2f4a049d9b867d69503f3a61eb0346b5d8b4f3260b9c2d6c3`
+  - `/size_bytes`: `18843484223` → `18843374031`
+  - `/version`: `1.0.3` → `1.0.4`
+- `openneuro:ds006952` — PSYCH-REST
+  - `/keywords/0`: `restaurativa` → `Stresed state (post video)`
+  - `/keywords/1`: `Stresed state (post video)` → `video`
+  - `/keywords/2`: `tres` → `Basal state`
+  - `/keywords/3`: `uno` → `Post-video state`
+  - `/keywords/4`: `dos` → `restaurativa`
+  - `/keywords/5`: `video` → `uno`
+  - `/keywords/6`: `Post-video state` → `tres`
+  - `/keywords/7`: `Basal state` → `dos`
+  - `/provenance/raw_hash`: `sha256:353049e1ad7a9c8ff2269ec920a0c2acb763db1e0aa4baf5dd4f5a1424ee5512` → `sha256:69c81d96bf64737e49b4582015de0688dcfe93dbb38fd139deaa0fd5f008636b`
+  - `/size_bytes`: `6312972043` → `6312972113`
   - … and 1 more
-- `openneuro:ds001847` — A Probability Distribution over Latent Causes, in the Orbitofrontal Cortex
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001875` — TheVirtualBrain Macaque MRI
-  - `/population`: `null` → `9 macaques`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the raw MRI data used to build and validate the macaque connectome in TheVirtualBrain (thevirtualb…` → `Raw macaque MRI data including T1, diffusion and resting-state fMRI scans, used to build and validate the macaque connec…`
-- `openneuro:ds001882` — Social Decision-Making Intertemporal Choice Task Dataset
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This task requires participants to make choices either for themselves or for other individuals in the study between a la…` → `Imaging dataset from an intertemporal choice task in which participants chose between a larger amount of money later and…`
-- `openneuro:ds001883` — Social Decision-Making Risky Choice Task Dataset
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds001890` — Mouse_rest_3xTG
-  - `/population`: `null` → `a cohort of triple transgenic mice for Alzheimer's disease-like pathology, 3xTGAD, and a cohort of controls`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Resting state fMRI data acquired on a cohort of triple transgenic mice for Alzheimer's disease-like pathology, 3xTGAD, a…` → `Resting-state fMRI in triple transgenic mice modelling Alzheimer's disease-like pathology and in controls, scanned at tw…`
-- `openneuro:ds001894` — Longitudinal Brain Correlates of Multisensory Lexical Processing in Children
-  - `/population`: `null` → `Children`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `#Known Issues BIDS validator warns that some stimuli files are not included in events.tsv. This is due to listing stimul…` → `Longitudinal brain imaging dataset on multisensory lexical processing in children, using audio-audio, audio-visual and v…`
-- `openneuro:ds001907` — ANT: Healthy aging and Parkinson's disease
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This project contains 46 healthy aging (n = 25, RC41\*) participants and participants with Parkinson's disease (n = 21, …` → `Imaging dataset with ANT task, anatomical, resting and DTI scans from healthy aging participants and participants with P…`
-- `openneuro:ds001912` — S-cone_MotionInDepth_fMRI
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description of columns in the event files, both for MT/MST functional localisers (task-MTMST) and motion in depth (MID) …` → `Functional MRI dataset with event files for MT/MST functional localisers and motion-in-depth scans, covering achromatic …`
-- `openneuro:ds001921` — Anterior cingulate engagement in a foraging context reflects choice difficulty, not foraging value
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Anterior cingulate engagement in a foraging context reflects choice difficulty, not foraging value: MRI, fMRI dataset on…` → `Functional MRI dataset from a forage-engage decision task, examining whether anterior cingulate engagement reflects choi…`
-- `openneuro:ds001927` — The physiological effects of non-invasive brain stimulation fundamentally differ across the human cortex
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `### Data Twenty-three healthy participants underwent three counterbalanced rTMS-fMRI sessions on different days, where a…` → `Resting-state functional MRI recorded before and after low-frequency rTMS applied to prefrontal, occipital and temporo-p…`
-- `openneuro:ds001928` — Functional Connectivity of Music-Induced Analgesia in Fibromyalgia
-  - `/conditions`: `[{"label": "healthy controls", "mesh_id": null}]` → `[{"label": "healthy controls", "mesh_id": null}, {"label": "fibromyalgia", "mesh_id": "D005356"}]`
-  - `/countries`: `[]` → `["MX"]`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `To study the analgesic effects of music in chronic pain we recruited 20 fibromyalgia (FM) patients and 20 matched health…` → `Resting-state functional MRI acquired before and after music or pink noise exposure in fibromyalgia patients and matched…`
-- `openneuro:ds001942` — Auditory localization with 7T fMRI
-  - `/countries`: `[]` → `["NL"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `In vivo 7T MRI dataset probing the auditory system (cortical and subcortical) collected at Maastricht University by Faru…` → `In vivo 7T MRI dataset probing cortical and subcortical auditory system, with anatomical, diffusion-weighted, resting-st…`
-- `openneuro:ds001945` — MouseLemurAtlas_MRIraw
-  - `/population`: `null` → `34 animals (mouse lemur)`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the raw MRI data used to build and validate the mouse lemur template and atlas (available through …` → `Raw T2-weighted fast spin echo brain MRI from mouse lemurs, used to build and validate a population-based template and a…`
-- `openneuro:ds001946` — Hippocampal-neocortical interactions sharpen over time for predictive actions
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset includes structural and functional MRI data collected from 24 participants, and is described in more detail…` → `Structural and functional MRI from 24 participants on a 3T Siemens Skyra, with partial-volume functional runs covering h…`
-- `openneuro:ds001971` — Audiocue walking study
-  - `/modalities`: `["EEG"]` → `["EEG", "behavioral"]`
-  - `/population`: `null` → `18 subjects walking on a treadmill`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This mobile brain body imaging (MoBI) gait adaptation experiment contains 18 subjects. Participants were walking on a tr…` → `Mobile brain body imaging gait adaptation experiment with 18 subjects walking on a treadmill, stepping in time to an aud…`
-- `openneuro:ds001978` — Image segmentation Based on Relative Motion and Relative Disparity Cues (central letter task)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Anatomical data associated with this data set is available at: http://openneuro.org/datasets/ds001972 This is Experiment…` → `Functional imaging experiment on image segmentation from relative motion and relative disparity cues, using a central le…`
-- `openneuro:ds001981` — Temporal stability of fMRI in medetomidine-anesthetized rats
-  - `/countries`: `[]` → `["DE"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains un-processed MRI data from **24 female adult Wistar rats**, acquired at the Functional Imaging Lab…` → `Unprocessed anatomical and BOLD fMRI scans from 24 female adult Wistar rats anesthetized with medetomidine for up to six…`
-- `openneuro:ds001984` — Image segmentation Based on Relative Motion and Relative Disparity Cues (passive fixation)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Anatomical data associated with this data set is available at: http://openneuro.org/datasets/ds001972 This is Experiment…` → `Functional imaging experiment on image segmentation from relative motion and relative disparity cues under passive fixat…`
-- `openneuro:ds002000` — reinstatement_fidelity
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Data relating "Alpha/beta power decreases track the fidelity of stimulus-specific information" In this dataset, the raw …` → `Combined MRI and EEG data accompanying a study relating alpha/beta power decreases to the fidelity of stimulus-specific …`
-- `openneuro:ds002011` — Locus coeruleus activity strengthens prioritized memories under arousal
-  - `/modalities`: `["MRI", "fMRI", "behavioral"]` → `["MRI", "fMRI", "eye_tracking", "behavioral"]`
-  - `/population`: `null` → `22 participants; a participants file indicates each participant's age group and sex`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `These pupil, behavioral, functional and structural MRI data have been published in: Clewett, D. V., Huang, R., Velasco, …` → `Pupil, behavioral, functional and structural MRI data from an Overlap monetary encoding incentive task and a PPA localiz…`
-- `openneuro:ds002013` — StimDisc
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Visual Receptive Field Mapping Experiment ========================================= This BIDS data set encompasses the d…` → `BIDS dataset for a visual receptive field mapping experiment, including SPM conversion and preprocessing jobs, region of…`
-- `openneuro:ds002014` — Language Production fMRI
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Description: Language production task Release history: 7/2019: initial release This dataset is made available under the …` → `Functional MRI dataset from a language production task involving semantic fluency, released under a public domain dedica…`
-- `openneuro:ds002016` — BigBrainMRICoreg
-  - `/countries`: `[]` → `["CA", "DE"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset includes co-registration of the BigBrain dataset to the MNI PD25 atlas and the ICBM152 2009b atlases. The d…` → `Co-registration of the BigBrain dataset to the MNI PD25 and ICBM152 atlases, with deformed BigBrain atlases, MRI templat…`
-- `openneuro:ds002034` — Real-time EEG feedback on alpha power lateralization leads to behavioral improvements in a covert attention task
-  - `/countries`: `[]` → `["CH"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds002040` — BIDS_PARKINSON
+- `openneuro:ds006971` — Shoulder abduction motor-task fMRI in healthy participants
+  - `/authors`: `[{"name": "Neha A Reddy", "orcid": null}, {"name": "Michelle C Medina", "orcid": null}, {"name": "Molly G Bright", "orci…` → `[{"name": "Neha A Reddy", "orcid": null}, {"name": "Michelle C Medina", "orcid": null}, {"name": "Julius PA Dewald", "or…`
   - `/domains`: `["neuroscience"]` → `["neurology", "neuroscience"]`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds002041` — Mesolimbic dopamine D2 receptors and neural representations of subjective value
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains the data of 25 healthy young adults who completed a delay discounting task during fMRI scanning an…` → `Twenty-five healthy young adults completed a delay discounting task during fMRI and, on a separate visit, a PET scan wit…`
-- `openneuro:ds002076` — Layer-dependent activity in human prefrontal cortex during working memory
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The bids file format requires us to specify scan type in the file name, but the specification isn't entirely accurate he…` → `Human prefrontal cortex imaging during working memory, examining layer-dependent activity. Functional directories contai…`
-- `openneuro:ds002080` — BTC_postop
-  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}, {"label": "healthy contr…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}, {"label": "healthy contr…`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Brain Tumor Connectomics Data Post-operative data of 7 glioma patients, 12 meningioma patients (1 [sub-PAT11] with bad d…` → `Post-operative brain imaging of glioma and meningioma patients plus control subjects, following an earlier pre-surgical …`
-- `openneuro:ds002087` — Datasets with and without deliberate head movements for detection and imputation of dropout in diffusion MRI
-  - `/population`: `null` → `1 participant`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This is the diffusion MRI data acquired with and without deliberate head movements and used to investigate the correctio…` → `Diffusion MRI acquired with and without deliberate head movements, plus additional b=0 scans with reverse phase encoding…`
-- `openneuro:ds002105` — Multi-Domain Task Battery (MDTB)
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This dataset contains cerebellar fMRI data from the Multi-Domain Task Battery (MDTB). Description: 26 unique cognitive t…` → `Cerebellar functional imaging from a multi-domain task battery of 26 cognitive tasks and 47 task conditions across 4 sca…`
-- `openneuro:ds002116` — Development of Symbolic Number Processing
-  - `/domains`: `["neuroscience"]` → `["neuroscience", "pediatrics"]`
-  - `/provenance/enrichment/fields/domains`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds002134` — Mouse_opto_3xTG
-  - `/conditions`: `[{"label": "alzheimer disease", "mesh_id": "D000544"}]` → `[{"label": "alzheimer disease", "mesh_id": "D000544"}, {"label": "Alzheimer's disease-like pathology", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Optogenetics fMRI data acquired on a cohort of triple transgenic mice for Alzheimer's disease-like pathology, 3xTGAD, an…` → `Optogenetic functional imaging in triple transgenic 3xTGAD mice and controls, scanned at 3 and 6 months of age, to inves…`
-- `openneuro:ds002156` — Multi-echo masking test dataset
-  - `/conditions`: `[]` → `[{"label": "adolescent depression", "mesh_id": null}]`
-  - `/population`: `null` → `One participant, scanned as part of a longitudinal study of adolescent depression`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This is one run of multi-echo resting state data and accompanying defaced anatomical scans shared to help debug masking …` → `One run of multi-echo resting-state data with defaced anatomical scans from a single participant, shared to help debug m…`
-- `openneuro:ds002168` — Pattern Separation beyond the Hippocampus: A High-Resolution Whole-Brain Investigation of Mnemonic Discrimination in Healthy Adults
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Abstract Episodic memory depends on the computational process of pattern separation in order to establish distinct memor…` → `Whole-brain high-resolution functional MRI from 48 healthy young adults completing a mnemonic discrimination task, exami…`
-- `openneuro:ds002179` — 7 Tesla MRI of the ex vivo human brain at 100 micron resolution
-  - `/population`: `null` → `One ex vivo human brain specimen, donated by a 58-year-old woman with no history of neurological disease who died of non…`
-  - `/provenance/enrichment/fields/population`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Abstract: We present an ultra-high resolution MRI dataset of an ex vivohuman brain specimen. The brain specimen was dona…` → `Ultra-high resolution 7 Tesla MRI of a single ex vivo human brain specimen at 100 micron isotropic resolution, distribut…`
-- `openneuro:ds002181` — CRYPTO and PROVIDE EEG Baseline Data
-  - `/conditions`: `[]` → `[{"label": "stunting", "mesh_id": null}]`
-  - `/countries`: `[]` → `["BD"]`
-  - `/domains`: `["neurology", "neuroscience", "pediatrics"]` → `["neurology", "neuroscience", "pediatrics", "public_health"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/domains`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
+  - `/keywords`: `["shoulder abduction low, medium, high MVT"]` → `["shoulder abduction low, medium, high MVT", "shoulder abduction medium MVT", "hand grasp"]`
+  - `/provenance/enrichment/fields/domains`: `null` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:b8c447a3ff94bfa1998ba0e7e1dc52b3a0cb893188e4ddbfbc67669b7e6894d2` → `sha256:a374847e13fbdfc4245c79e2bf788692ba028cdab29981892d5436621b095c18`
+  - `/sample_size`: `6` → `7`
+  - … and 3 more
+- `openneuro:ds006979` — Examining Perceptual Grouping on Stages of Processing in Visual Working Memory: An ERP Study
+  - `/keywords`: `["visualworkingmemorytask", "rest", "test"]` → `["visualworkingmemorytask"]`
+  - `/papers/0/doi`: `10.17605/osf.io/rzs96` → `10.17605/osf.io/8zs96`
+  - `/population`: `Human; Healthy / Control` → `Human; Healthy / Control; ages 18–33`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:2d44430f309dd0b79944f0fa285d17210c14a8bad70997ac81d50ea5366fdda8` → `sha256:f3f65e165db79b48c51e2cf797cc9a2c35d8a4ae3cd70b113f11e36e9bedf78e`
+  - `/size_bytes`: `41389026706` → `39358177970`
+  - `/summary`: `Electrophysiological ERP dataset from subjects performing a bilateral change-detection task, examining how perceptual gr…` → `# BIDS-EEG Dataset: Examining Perceptual Grouping on Stages of Processing in Visual Working Memory: An ERP Study **Autho…`
   - … and 1 more
-- `openneuro:ds002185` — Human Olfaction Without Apparent Olfactory Bulbs
-  - `/conditions`: `[]` → `[{"label": "Without Apparent Olfactory Bulbs", "mesh_id": null}]`
-  - `/modalities`: `["MRI", "fMRI", "dMRI"]` → `["MRI", "fMRI", "dMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Functional MRI paradigm and analysis: In each of two functional runs, 10 stimuli per valence were delivered, culminating…` → `Olfactory functional MRI study in people without apparent olfactory bulbs. Two runs delivered pleasant and unpleasant od…`
-- `openneuro:ds002207` — CEREBRuM: a 3T MRI segmentation tool
-  - `/countries`: `[]` → `["GB"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `The dataset is composed by 7 subjects, scanned at the Centre for Cognitive Neuroimaging (CCNi) at the Institute of Neuro…` → `Testing dataset of 3T brain MRI from healthy subjects scanned in Glasgow, distributed with defaced anatomical images plu…`
-- `openneuro:ds002218` — Auditory and Visual Rhythm Omission EEG
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `This EEG dataset was recorded as part of a study of the predictive mechanisms of rhythm perception by using an omission …` → `EEG recordings from participants who separately listened to auditory rhythms and watched visual flashing rhythms contain…`
-- `openneuro:ds002232` — Caltech rsfMRI Dataset
-  - `/conditions`: `[]` → `[{"label": "single cerebral hemisphere", "mesh_id": null}]`
-  - `/provenance/enrichment/fields/conditions`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Caltech dataset for "Intrinsic functional connectivity of the brain in adults with a single cerebral hemisphere" by Dori…` → `Resting-state functional MRI dataset collected at Caltech, supporting a study of intrinsic functional connectivity of th…`
-- `openneuro:ds002241` — Relating visual production and recognition of objects in human visual cortex
-  - `/countries`: `[]` → `["US"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `## Participants Based on initial piloting, we developed a target sample size of 36 participants, across whom all conditi…` → `Imaging study relating drawing production and object recognition in human visual cortex. Participants repeatedly practic…`
-- `openneuro:ds002242` — Correcting False Memories: The Effect of Mnemonic Generalization on Original Memory Traces
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Correcting False Memories: The Effect of Mnemonic Generalization on Original Memory Traces ABSTRACT False memories are a…` → `Functional MRI study of false memory correction in healthy young adults. A mnemonic discrimination task induced memory e…`
-- `openneuro:ds002250` — When my wrongs are worse than yours: behavioral and neural asymmetries in first-person and third-person perspectives of accidents
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `OpenNeuro curator note: This dataset was previously accessible at ds002222.` → `Imaging and behavioral dataset on moral judgment and decision making, comparing first-person and third-person perspectiv…`
-- `openneuro:ds002270` — Viewing_food_cues
-  - `/modalities`: `["MRI", "fMRI"]` → `["MRI", "fMRI", "behavioral"]`
-  - `/provenance/enrichment/fields/modalities`: `null` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `Dataset description =================== This dataset allows to explore how spatial resolution influences activations eli…` → `Functional imaging dataset exploring how spatial resolution influences activation elicited by appetizing food pictures. …`
-- `openneuro:ds002274` — Hands on analysis tutorial
-  - `/countries`: `[]` → `["NL", "US"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-- `openneuro:ds002278` — Dense Investigation of Variability of Affect (DIVA)
-  - `/countries`: `[]` → `["US"]`
-  - `/modalities`: `["MRI", "fMRI", "dMRI", "survey"]` → `["MRI", "fMRI", "dMRI", "physiological_signals", "behavioral", "survey"]`
-  - `/provenance/enrichment/fields/countries`: `null` → `llm`
-  - `/provenance/enrichment/fields/modalities`: `rules` → `llm`
-  - `/provenance/enrichment/fields/summary`: `null` → `llm`
-  - `/provenance/enrichment/method`: `rules` → `rules+llm`
-  - `/provenance/enrichment/model`: `null` → `opus`
-  - `/provenance/enrichment/prompt_version`: `null` → `v1`
-  - `/summary`: `# Dense Investigation of Variability of Affect Dense Investigation of Variability of Affect (DIVA) was a pilot study acq…` → `Deeply sampled pilot study of variability of affect, with imaging, physiological, and in-scanner task data from a small …`
-- … and 1318 more
+- `openneuro:ds007012` — FOODEEG: An open dataset of human electroencephalographic and behavioural responses to food images
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:8eaa972a46f5ae2c8b63648112b496f7af55543bea7e7b03dacc342aa78e9af4` → `sha256:60780482fa91979746969d5626d3dc20b21b329bccb49bea02ee211131abd781`
+  - `/size_bytes`: `31615879571` → `31615879385`
+  - `/summary`: `EEG and behavioural responses to food images over two sessions: a food categorisation task with EEG, then go/no-go and p…` → `# FOODEEG: An open dataset of human electroencephalographic and behavioural responses to food images ## Overview The FOO…`
+  - `/version`: `1.1.0` → `1.1.1`
+- `openneuro:ds007045` — Real-world Multi-Institutional Glioblastoma MRI Dataset with Standardized Preprocessing, Expert-Validated Segmentation, and MGMT Promoter Profiling
+  - `/population`: `Human; ages 29–86` → `Human; ages 29–89`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:0abb8e7aad82ed4b37caa085f1b0bdf8bd5809bc4e08593f657bba9a09429ac0` → `sha256:e25dc1518edc1093a2dd8b21850e57751a457035f66d16350af38c446555c07d`
+  - `/sample_size`: `337` → `363`
+  - `/size_bytes`: `17746585558` → `19121941744`
+  - `/summary`: `Multi-center preoperative brain MRI from adults with primary glioblastoma, including T1-weighted pre- and post-contrast,…` → `This dataset includes raw and processed MRI data from a multi-center study of primary glioblastoma, collected across eig…`
+  - `/version`: `1.0.1` → `2.0.1`
+- `openneuro:ds007058` — Read EEG
+  - `/provenance/raw_hash`: `sha256:3828a42a3feb5200dc3bcea0d719d9d9f3241a5059cf0ff19c8294fe9d5c3d8b` → `sha256:321e0c6af35cabfaa400a956817be5673886811a0e1fd9e05a0998fb7dcd0b66`
+  - `/size_bytes`: `6741730728` → `6741730777`
+  - `/version`: `1.1.1` → `1.2.0`
+- `openneuro:ds007067` — spine_fMRI_7T
+  - `/provenance/raw_hash`: `sha256:c2a0416378d2bdb04aeecff04d23909044703e0175441e036c3eee6f23b22f24` → `sha256:c4b424b5c5bc1dde3da2cf40279595a310e9e84a96c4ce37fccb9f3bdd3764ef`
+  - `/sample_size`: `15` → `14`
+  - `/size_bytes`: `4507036169` → `4077175669`
+  - `/summary`: `spine_fMRI_7T: MRI, fMRI dataset on OpenNeuro (15 participants).` → `spine_fMRI_7T: MRI, fMRI dataset on OpenNeuro (14 participants).`
+  - `/version`: `3.1.0` → `4.0.0`
+- `openneuro:ds007111` — NEUROLINGUA: A Neuroimaging Database Tailored to Unraveling the Complexity of Multilingual Comprehension.
+  - `/provenance/raw_hash`: `sha256:6a578ef8357b36f56339753868d1b1961e0db43886eb4039b89221e087ec303e` → `sha256:0360f996ea5275615cc53a6544ff2ad6de8823245776b4bfd917c781cd0d666f`
+  - `/size_bytes`: `252351606145` → `252351606594`
+  - `/version`: `1.1.1` → `1.1.2`
+- `openneuro:ds007182` — PRISMA: Precision Functional Imaging in Autism
+  - `/authors`: `[{"name": "Joe Bathelt", "orcid": null}, {"name": "Steven Scholte", "orcid": null}, {"name": "Hilde Geurts", "orcid": nu…` → `[{"name": "Nadža Džinalija", "orcid": null}, {"name": "Hilde Geurts", "orcid": null}, {"name": "Steven Scholte", "orcid"…`
+  - `/keywords`: `[]` → `["interviews", "farmers", "rest", "firstdates", "fomo", "poland", "royals"]`
+  - `/modalities`: `["fMRI", "dMRI", "physiological_signals", "behavioral"]` → `["MRI", "fMRI", "dMRI"]`
+  - `/name`: `PRIMAS: Precision Functional Imaging in Autism` → `PRISMA: Precision Functional Imaging in Autism`
+  - `/population`: `Human; Autism` → `Human; Autism; ages 18.8–30.8`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:a90e949f321d1b574007170ba8623646e214cbbc675646588a2d1a00107dcfb5` → `sha256:de0e2117c07e5b9044cdfde5347394d5da4a0eb5cb1e6d34ecadd68f1de0c6ce`
+  - … and 4 more
+- `openneuro:ds007216` — A multi-session simultaneous EEG-fMRI dataset with online experience sampling
+  - `/conditions`: `[{"label": "healthy individuals", "mesh_id": null}]` → `[]`
+  - `/keywords/0`: `ExperienceSampling` → `GradCPT`
+  - `/keywords/1`: `GradCPT` → `ExperienceSampling`
+  - `/modalities`: `["MRI", "fMRI", "EEG", "ECG", "behavioral", "survey"]` → `["MRI", "fMRI", "EEG", "ECG", "behavioral"]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - … and 4 more
+- `openneuro:ds007272` — SemReps-8K
+  - `/countries`: `["FR"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:f57b5edb91f6285652404ea73f43bfe537e83071e888ad778c90019ef8e4b072` → `sha256:36b1d98b275e2da9ae6fddacb8f801018b9a846fac56e54dbc261face1089160`
+  - `/size_bytes`: `35060830795` → `35060831090`
+  - `/summary`: `Functional MRI dataset of subjects viewing images of naturalistic scenes and captions of such images, plus mental imager…` → `# SemReps-8K This dataset contains fMRI recordings of 6 subjects viewing more than 8,000 stimuli in the form of images o…`
+  - `/version`: `1.0.0` → `1.0.1`
+- `openneuro:ds007276` — Language Task Battery
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:b7a4de9b82eda919a638f4f175165dc61c26ce6eeeb8251b61f9414c95d410ef` → `sha256:09bbe86a05c1006bbae8849321768f4c373cad52a3dac4c4d75046c9e0b6bc1a`
+  - `/size_bytes`: `70335170216` → `70340506430`
+  - `/summary`: `Language task battery dataset with functional MRI collected across many tasks and conditions presented in every imaging …` → `Language Task Battery (LTB) dataset: -fMRI data for 17 subjects, 8 of which had resting state data as well. Task data: -…`
+  - `/version`: `1.2.0` → `1.3.0`
+- `openneuro:ds007283` — ds007283
+  - `/dataset_doi`: `10.18112/openneuro.ds007283` → `null`
+  - `/license`: `CC0-1.0` → `null`
+  - `/name`: `NYU-NEI Dataset` → `ds007283`
+  - `/provenance/raw_hash`: `sha256:3216e702b0ccc901620df0680aed7da54f57e2cab68e9c7e9d625362e8553637` → `sha256:c0bcd55c7eb31fc4587299de9bdec9c58889daf296ce6b323caa6a20cb80daf6`
+- `openneuro:ds007286` — YaleNeuroConnect
+  - `/keywords/1`: `SST` → `rest`
+  - `/keywords/2`: `movies` → `nBack`
+  - `/keywords/3`: `eyes` → `movies`
+  - `/keywords/5`: `nBack` → `eyes`
+  - `/keywords/6`: `rest` → `SST`
+  - `/population`: `410 diagnostically and demographically diverse participants` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 6 more
+- `openneuro:ds007354` — A 5.0T Ultra-High-Field fMRI Dataset for Naturalistic Visual Scene Processing
+  - `/keywords/1`: `s7` → `s8`
+  - `/keywords/2`: `s5` → `s7`
+  - `/keywords/3`: `s4` → `s2`
+  - `/keywords/5`: `s9` → `rest`
+  - `/keywords/6`: `s10` → `s1`
+  - `/keywords/7`: `s8` → `s5`
+  - `/keywords/8`: `s1` → `s4`
+  - `/keywords/9`: `rest` → `s10`
+  - `/keywords/10`: `s2` → `s11`
+  - `/keywords/11`: `s11` → `s9`
+  - … and 9 more
+- `openneuro:ds007446` — Late Unbalanced Bilinguals Dataset: Structural and Functional MRI data with functional localizers
+  - `/keywords/0`: `MDLocalizer` → `AliceLocalizer`
+  - `/keywords/1`: `AliceLocalizer` → `MDLocalizer`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:110e33afb6097915628f4117226ecf6f4b3814354d3c93e629a6a982f9daaf36` → `sha256:ff672c5e0efea085963209e8c755c77b6a6dae9eee99a9e2c33d987be5de0fc0`
+  - `/sample_size`: `119` → `118`
+  - `/size_bytes`: `32273157942` → `32182144564`
+  - `/summary`: `Structural and functional MRI dataset of late unbalanced Polish-English bilinguals. Includes anatomical T1 scans plus fu…` → `# Late Unbalanced Bilinguals Dataset This dataset contains structural and functional MRI data along with two functional …`
+  - … and 1 more
+- `openneuro:ds007463` — Very-High-Density Diffuse Optical Tomography System Validation Dataset
+  - `/keywords/0`: `AC001` → `HW003`
+  - `/keywords/1`: `GV002` → `MOT002`
+  - `/keywords/2`: `HW002` → `AC002`
+  - `/keywords/3`: `HW001` → `GV002`
+  - `/keywords/4`: `MOT002` → `HW001`
+  - `/keywords/5`: `MOT001` → `GV001`
+  - `/keywords/6`: `HW1` → `MOT001`
+  - `/keywords/7`: `HW2` → `AC001`
+  - `/keywords/8`: `AC1` → `MOV004`
+  - `/keywords/9`: `MOV002` → `MOV003`
+  - … and 19 more
+- `openneuro:ds007501` — Imaging of Adolescent Emotion Processing
+  - `/countries`: `["US"]` → `[]`
+  - `/modalities`: `["MRI", "fMRI"]` → `[]`
+  - `/population`: `154 adolescent girls (101 of 154 subjects currently available)` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - … and 2 more
+- `openneuro:ds007522` — Precision Aging Network: Closing the Gap Between Cognitive Healthspan and Human Lifespan
+  - `/conditions`: `[{"label": "dementia", "mesh_id": "D003704"}, {"label": "age-related cognitive impairment", "mesh_id": null}]` → `[]`
+  - `/countries`: `["US"]` → `[]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:2e0f9a860c6c0e0384c617405bd3cd180f06f9d90b09878a19b497ddd2bc1f91` → `sha256:4a48b354775bcdb46aea8f8f506c7662c800f96240c6a1ad38070a399d5bac00`
+  - `/sample_size`: `969` → `1143`
+  - … and 3 more
+- `openneuro:ds007537` — A multimodal dataset of EEG, eye-tracking, and physiological signals during smartphone interaction
+  - `/provenance/raw_hash`: `sha256:8778cb692ad19ea10641c8c0d9669d87eaccac45dee9a1ebfbbd68f22456cd57` → `sha256:7e68c420415e5c6062e1f102dafe1cb1c3e14d7ccf24a93d92d39c32e79a55c1`
+  - `/size_bytes`: `8323780081` → `8323780127`
+  - `/version`: `2.0.1` → `2.0.2`
+- `openneuro:ds007591` — Delineating neural contributions to EEG-based speech decoding
+  - `/keywords/0`: `overt` → `minimallyovert`
+  - `/keywords/2`: `minimallyovert` → `overt`
+  - `/modalities`: `["EEG", "EMG", "physiological_signals"]` → `["EEG", "EMG"]`
+  - `/population`: `Participants produced one of 5 color words under three speech conditions` → `ages 20–70`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - … and 5 more
+- `openneuro:ds007605` — EPOC
+  - `/countries`: `["DE"]` → `[]`
+  - `/domains`: `["neurology", "neuroscience", "infectious_disease"]` → `["neuroscience", "infectious_disease"]`
+  - `/modalities`: `["EEG", "behavioral", "survey"]` → `["EEG"]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - … and 4 more
+- `openneuro:ds007626` — Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory
+  - `/modalities`: `["MRI", "fMRI", "behavioral"]` → `["MRI", "fMRI"]`
+  - `/papers`: `[]` → `[{"doi": "10.1162/jocn.a.2592", "relation": "describes", "title": null}]`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:872fcb90d7c12cb3aba615bdd005602eae5606080d74ccbb5bfb9f0dd3d88cf2` → `sha256:e163335033aea1afb530d420e8a4ab3b2a2197a09172a65e8f58af2949d5c795`
+  - `/size_bytes`: `50737459810` → `50737727563`
+  - `/summary`: `High-resolution fMRI tracking hippocampal subfield reactivation during a post-encoding delay, while participants encode …` → `# Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory ## Overview This dataset accompanies…`
+  - … and 1 more
+- `openneuro:ds007655` — MorseEEG-ATP
+  - `/conditions`: `[{"label": "healthy adult participants", "mesh_id": null}]` → `[]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:08867da4b1abadea93115103abcda148a7574200d7f6a0f97199847e4c8c83ea` → `sha256:56e755c0e4d5b666c567cd36b616bfb1cddf52a6bc3e804d88f66b32d62beade`
+  - `/size_bytes`: `10931959183` → `10931978031`
+  - `/summary`: `Multitask electroencephalography and behavioral dataset for studying auditory temporal processing and temporal pattern d…` → `MorseEEG-ATP: An EEG dataset for structured auditory sequence processing with Morse code sound =========================…`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds007693` — Ultraprocessed foods elicit distinct metabolic and neural responses when compared to non-ultraprocessed foods
+  - `/papers/0/doi`: `10.64898/2026.04.10.26350599` → `10.1038/s42255-026-01619-4`
+  - `/provenance/raw_hash`: `sha256:13026159651162b7c6c678848fc37736038242218f9e55e794c56d2e3c86c5e0` → `sha256:037189b47bf61a28c86cbf9cb46091aff12fdabb99a9145fac8710b9bce90252`
+- `openneuro:ds007753` — BCCWJ-EEG
+  - `/provenance/raw_hash`: `sha256:4b20728517c4d0e6928d2c9b94853e44609d1c6a4be4995618d45cdb52dd80b0` → `sha256:227f1f7f0ec7b126ac1c93615b807d57e92bc9970f0842b38a5eedc841a8abde`
+  - `/size_bytes`: `23355195950` → `23355200741`
+  - `/version`: `1.1.1` → `2.0.0`
+- `openneuro:ds007783` — fMRI Dataset for Studying Propofol Anesthesia Mechanisms with Awake Baseline in Mice
+  - `/authors/0/name`: `Ye Bo` → `Ye Yunshuang`
+  - `/conditions`: `[{"label": "Anesthesia", "mesh_id": "D000758"}]` → `[]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:1d083eb09b400d397e269f70c9d22a56ecd8815b40b5efa023e47f6d1970f3e6` → `sha256:b0e80b583641d64b978903e4995e453d725d7dd0ba43ab92b1f52e40521a2f19`
+  - `/size_bytes`: `2963820093` → `2963821501`
+  - `/summary`: `Resting-state functional MRI and T2-weighted anatomical images from mice during propofol-induced sleep with an awake bas…` → `# fMRI Dataset for Studying Propofol Anesthesia Mechanisms with Awake Baseline in Mice ## Dataset Overview This dataset …`
+  - … and 1 more
+- `openneuro:ds007816` — Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography
+  - `/countries`: `["US"]` → `[]`
+  - `/keywords/0`: `AC003` → `Trn006`
+  - `/keywords/2`: `Val003c2` → `Trn007`
+  - `/keywords/3`: `Val003c3` → `Val002c3`
+  - `/keywords/4`: `HW006` → `HW004`
+  - `/keywords/5`: `Trn009` → `Trn005`
+  - `/keywords/6`: `Trn010` → `Val002c1`
+  - `/keywords/7`: `Trn011` → `Val002c2`
+  - `/keywords/8`: `Trn012` → `AC002`
+  - `/keywords/9`: `Val003c1` → `Trn008`
+  - … and 37 more
+- `openneuro:ds007831` — The Georgetown Reading in Aging Neuroimaging Dataset (GRAND)
+  - `/countries`: `["US"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:da2da4e7c0bf417162666bc79211b19ae32c54f91a2edb314621b7c02068752c` → `sha256:7782a97516e4170c549830df61c346c732f49542550aa4bdb62bb664e322a2d4`
+  - `/sample_size`: `110` → `109`
+  - `/size_bytes`: `37250600238` → `36975285614`
+  - `/summary`: `Normative neuroimaging resource on visual word recognition and oral reading in older adults: raw and processed structura…` → `## The Georgetown Reading in Aging Neuroimaging Dataset (GRAND) The preprint desribing this dataset can be found here: h…`
+  - … and 1 more
+- `openneuro:ds007857` — Michigan Neural Distinctiveness (MiND) Study
+  - `/conditions`: `[{"label": "age-related neural dedifferentiation", "mesh_id": null}]` → `[]`
+  - `/countries`: `["US"]` → `[]`
+  - `/keywords/0`: `visual` → `auditory`
+  - `/keywords/1`: `motor` → `rest`
+  - `/keywords/2`: `rest` → `motor`
+  - `/keywords/3`: `auditory` → `visual`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - … and 7 more
+- `openneuro:ds007870` — Appleseed Audiobook MEG
+  - `/keywords/0`: `Tone` → `Appleseed`
+  - `/keywords/1`: `Appleseed` → `Tone`
+  - `/population`: `12 participants (sub-01 through sub-12) plus an empty-room recording` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:c383fced93dee5d2e5a43720fe3519cd778b8f8e20b116eb9d4c4aaf9f6476cd` → `sha256:746931ac0939b01e8883e7f3c184420ca699d627cdf49f0f1e591210f8eae30e`
+  - `/size_bytes`: `44192080619` → `44192092776`
+  - … and 2 more
+- `openneuro:ds007932` — spine_fMRI_7T_1mm_vs_3mm
+  - `/keywords/0`: `motor` → `rest`
+  - `/keywords/1`: `rest` → `motor`
+  - `/provenance/raw_hash`: `sha256:9c3c45e4f87e0bdbadd345175ffa9d3a9fc65b23f49542da06604555703991ba` → `sha256:27a6e9aa0cc9916828a0af2315c52c4d74013a4470591f8d0f42f7731ecb0006`
+  - `/size_bytes`: `4911028222` → `4911030287`
+  - `/version`: `1.1.0` → `1.4.0`
+- `openneuro:ds008018` — Macaque TOF-MRA dataset
+  - `/countries`: `["CN"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:25ce14620e7b7194e934aa018bfd487ec6a870d025769cd96ab1bb411b38b8fe` → `sha256:e83913a170ac00cfe3f54f2f3302cf9c49cd7552e4308a2dbd4523992383ee57`
+  - `/sample_size`: `58` → `55`
+  - `/size_bytes`: `2041754214` → `1909694101`
+  - `/summary`: `Time-of-flight MR angiography scans of rhesus monkeys, obtained from the Chinese Academy of Sciences Institute of Automa…` → `This dataset was obtained from Chinese Academy of Sciences Institute of Automation. Accession #: Description: This datas…`
+  - … and 1 more
+- `openneuro:ds008022` — Longitudinal functional MRI datasets of finger tapping and whole-body movement before and after upper-limb amputation
+  - `/conditions`: `[{"label": "upper-limb amputation", "mesh_id": null}]` → `[]`
+  - `/keywords`: `["fingers", "bodyloc"]` → `[]`
+  - `/population`: `ages 18–69` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/modalities`: `null` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:b725c7f676b0addbb8e90129f4914f4aea1ad6d10bfb92b8a13fd8c02f02f56e` → `sha256:52fc75af82776dad5eefa1b637c06fa563694240e3ec67b34d0889fe7c4278fa`
+  - … and 4 more
+- `openneuro:ds008034` — MindSentences2025
+  - `/keywords`: `["mentalizing", "emptyroom"]` → `["emptyroom", "mentalizing", "facialgestures"]`
+  - `/provenance/raw_hash`: `sha256:968908e8a84a4ecbf31cd62ab77e26667e9acc06ab5beebd49f0223560024b11` → `sha256:cd06c7d9aeeac06f89a3c9124bcd60ea385664da7c982d221f897cb0bc34025c`
+  - `/size_bytes`: `610693320224` → `686405485498`
+  - `/version`: `1.0.0` → `1.1.0`
+- `openneuro:ds008037` — The neural dynamics of working memory and transcranial magnetic stimulation
+  - `/domains`: `["neuroscience"]` → `["neurology", "neuroscience"]`
+  - `/keywords/0`: `TMS-EEG` → `ort`
+  - `/keywords/1`: `Working memory` → `opn`
+  - `/keywords/2`: `Resting state` → `CLT`
+  - `/keywords/3`: `smt` → `SymbolSearch`
+  - `/keywords/4`: `opn` → `smt`
+  - `/keywords/5`: `sym` → `Symmetry Span`
+  - `/keywords/6`: `SymbolSearch` → `BackwardsDigitSpan`
+  - `/keywords/7`: `CLT` → `Go/No-Go`
+  - `/keywords/8`: `ort` → `StopSignal`
+  - … and 14 more
+- `openneuro:ds008192` — InterGenSynchrony Dataset
+  - `/countries`: `["CH"]` → `[]`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:421b9ea3a9d3991b833fe20d2ed20a15d4a9cb50272159771d84f6c630b92815` → `sha256:ed73f822b89fc79767e242b082f8a0345c21954326cb0498ed2653bc28d20962`
+  - `/summary`: `Longitudinal fNIRS hyperscanning dataset on same-generation and intergenerational relationship development and collabora…` → `# InterGenSynchrony Dataset --- A longitudinal fNIRS hyperscanning dataset of same generation and intergenerational rela…`
+- `openneuro:ds008255` — Odor and Visual Similarity MRI Experiment
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:952d072c45f73627da21a0e8b195b6e93ea6d2c78db60eada5bc9f6587448a19` → `sha256:ca8a02404d8f354ad4dfcf35a0187eefd513e90470cd5090bbad69bccd91c467`
+  - `/size_bytes`: `233396158939` → `233300777998`
+  - `/summary`: `Multi-echo functional MRI from an odor and visual similarity experiment, with anatomical T1-weighted imaging and three f…` → `This dataset contains multi-echo fMRI data from an odor and visual similarity experiment. Each participant underwent ana…`
+  - `/version`: `1.0.1` → `1.0.2`
+- `openneuro:ds008366` — Memory Guided Visual Search (MGVS)
+  - `/keywords/0`: `search` → `retinotopy`
+  - `/keywords/1`: `retinotopy` → `search`
+  - `/papers`: `[]` → `[{"doi": "10.1038/s41467-026-77400-8", "relation": "describes", "title": null}, {"doi": "10.17605/osf.io/c948a", "relati…`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:1f183dd184ba664954f066e944e6a2f942f054473d4734e518870896d2c6fb83` → `sha256:78d479e2fcf137dcf54edcfc40536b4bafcca8a2b49ffbf030b4161e9dba57d8`
+  - `/size_bytes`: `68221262011` → `68221262609`
+  - `/summary`: `fMRI, eye-tracking and behavioral data from a memory-guided visual search study. Participants learned scene-location ass…` → `# Memory-guided visual search (MGVS) See dataset_description.json for authors, funding, and citation information. ## Ove…`
+  - … and 1 more
+- `openneuro:ds008453` — Synchronized by unpersuasive pitches? Shared neural dynamics forecast crowdfunding outcomes
+  - `/name`: `Cross-Video Neural Synchronization Forecasts Real-World Crowdfunding Outcomes` → `Synchronized by unpersuasive pitches? Shared neural dynamics forecast crowdfunding outcomes`
+  - `/population`: `Participants scanned while viewing videos; subject sub-16 excluded before BIDS organization` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:60dd90626c42e6b128dedde3041ef1599aa34cd435139497fdbca63f0ae5ceeb` → `sha256:4c4977e0102c530580324ecd51a974fa605214cf4594043a900721de08f178a4`
+  - `/size_bytes`: `23619782649` → `23619782759`
+  - `/summary`: `Raw BIDS neuroimaging and behavioral dataset on neural synchronization across videos and crowdfunding outcomes. Behavior…` → `Raw BIDS dataset rebuilt from local MRI NIfTI and PsychoPy behavioral Excel files. Subject sub-16 was excluded before BI…`
+  - … and 1 more
+- `openneuro:ds008460` — Frequency Cortical Magnification Auditory Cortex 7T
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:8a2cf73513b045a6c4bffaa39b699164cddf7b1a9ffbdc9cc0be315373a66735` → `sha256:94dac22b40ee74e260b182f59e9c337e32c48bbf02879369ae98e9f0cfbc0c86`
+  - `/size_bytes`: `8173186947` → `8173187097`
+  - `/summary`: `Ultra-high-field 7 Tesla functional MRI of human primary auditory cortex, combining a frequency-specific adaptation para…` → `# Frequency Cortical Magnification in Human Auditory Cortex at 7 Tesla ## Overview This dataset contains ultra-high-fiel…`
+  - `/version`: `1.1.0` → `1.1.1`
+- `openneuro:ds008462` — Elena Resting-State MEG Pilot Dataset
+  - `/authors`: `[{"name": "Elena Hayday", "orcid": null}, {"name": "Sara Inati", "orcid": null}, {"name": "Antonio Ivano Triggiani", "or…` → `[{"name": "Elena Hayday", "orcid": null}, {"name": "Sara Inati", "orcid": null}, {"name": "Antonio Ivano Triggiani", "or…`
+  - `/conditions`: `[{"label": "epilepsy", "mesh_id": "D004827"}, {"label": "Drug-resistant Epilepsy", "mesh_id": null}]` → `[{"label": "epilepsy", "mesh_id": "D004827"}]`
+  - `/population`: `Human; Drug-resistant Epilepsy; ages 4–54` → `Human; Drug-resistant Epilepsy`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:8557ca9f11de3b457b442e30804e65f0ad6e069a9599a1a672bdc44f9f3c737f` → `sha256:8cc4753106609a0e95591a3552471157cdd4c9be959e4de34b9a255be49f6410`
+  - `/size_bytes`: `26780781537` → `26780784971`
+  - … and 2 more
+- `openneuro:ds008496` — EEG RKI
+  - `/authors`: `[]` → `[{"name": "Achmad Imam Kistijantoro", "orcid": null}, {"name": "Lianna G. H. Margareta", "orcid": null}, {"name": "Haura…`
+  - `/name`: `Brain Connectivity Based on EEG of Student Learning Processes Using Gen-AI` → `EEG RKI`
+  - `/population`: `15 subjects with age ranging from 20 - 22 years` → `ages 21–23`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:10eb35856b95ef491ccb7507f43f25c84a265cfd6c71be169b6cb8d26a9273a8` → `sha256:177213678655eec24a16ed07a9524f4530f6eb78486414da02c82aa0978e01f3`
+  - `/size_bytes`: `1254245348` → `1254246175`
+  - … and 2 more
+- `openneuro:ds008695` — Multi-b-value longitudinal test-retest diffusion MRI brain dataset
+  - `/provenance/raw_hash`: `sha256:5fc314479ebeb197df5805e858c107cbe54df3dfeaa714d9324b9bf0751bef4f` → `sha256:dae8d1c2031e5aa6d311417c6cb5cd5687d0485f97157f7e8298f088d485fd07`
+  - `/size_bytes`: `8290140621` → `8290140981`
+  - `/version`: `1.0.0` → `1.0.1`
+- `physionet:archehr-qa-bionlp-task-2025` — ArchEHR-QA: A Dataset for Addressing Patient's Information Needs related to Clinical Course of Hospitalization
+  - `/keywords/0`: `question answering` → `clinicians`
+  - `/keywords/1`: `electronic health record` → `question answering`
+  - `/keywords/3`: `clinicians` → `electronic health record`
+  - `/population`: `134 cases from intensive care unit and emergency department settings, with patient-initiated questions drawn from real-w…` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:3834f440562dd3822ffa5513bd6becf8a3fb860b4ed0f5c52e818487403fb37a` → `sha256:b324328d5e0105f064785fc2210d283a7ecf9e34bce2e7d377cdcfa5f2d7d75b`
+  - … and 5 more
+- `physionet:argo` — Annotated dataset of post-ischemic ventricular tachycardia electrograms (ARGO)
+  - `/provenance/raw_hash`: `sha256:d8e8947e5a6a654f4d52c7ec5383446de5bdc14a9b69c2b0b8671b01911a2b8b` → `sha256:85ba9150fa045c95bfbc81b18299e5f076f5dc64078cad6014cc0e521f143c68`
+  - `/size_bytes`: `396786509` → `396803915`
+- `physionet:armd-mgb` — Antibiotic Resistance Microbiology Dataset Mass General Brigham (ARMD-MGB)
+  - `/conditions`: `[{"label": "antimicrobial resistance", "mesh_id": null}]` → `[]`
+  - `/domains`: `["infectious_disease"]` → `[]`
+  - `/keywords/1`: `electronic health records` → `medical informatics`
+  - `/keywords/2`: `medical informatics` → `electronic health records`
+  - `/population`: `Over 225,000 adult patients over 10 years from hospitals in the Mass General Brigham healthcare system, covering over 97…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - … and 10 more
+- `physionet:b2ai-voice` — Bridge2AI-Voice: An ethically-sourced, diverse voice dataset linked to health information
+  - `/conditions`: `[{"label": "dementia", "mesh_id": "D003704"}, {"label": "mood disorders", "mesh_id": "D019964"}, {"label": "cancer", "me…` → `[{"label": "dementia", "mesh_id": "D003704"}]`
+  - `/domains`: `["neurology", "psychiatry", "oncology", "pulmonology", "other"]` → `["neurology", "oncology", "pulmonology"]`
+  - `/keywords/0`: `voice` → `biomarkers`
+  - `/keywords/3`: `biomarkers` → `voice`
+  - `/modalities`: `["physiological_signals", "clinical_tabular", "other"]` → `["physiological_signals"]`
+  - `/population`: `833 participants across five sites in North America, selected based on known conditions which manifest within the voice …` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/domains`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - … and 12 more
+- `physionet:b2ai-voice-pediatric` — Bridge2AI-Voice Pediatric Dataset
+  - `/access_notes`: `Bridge2AI Voice Registered Access Agreement` → `Bridge2AI Voice Registered Access Non-Commercial Agreement`
+  - `/conditions`: `[{"label": "dementia", "mesh_id": "D003704"}, {"label": "mood disorders", "mesh_id": "D019964"}, {"label": "cancer", "me…` → `[{"label": "dementia", "mesh_id": "D003704"}]`
+  - `/domains`: `["neurology", "psychiatry", "oncology", "pediatrics"]` → `["neurology", "oncology", "pediatrics"]`
+  - `/keywords/0`: `voice` → `health`
+  - `/keywords/1`: `health` → `voice`
+  - `/license`: `Bridge2AI Voice Registered Access License` → `Bridge2AI Voice Registered Access License Non-Commercial`
+  - `/modalities`: `["physiological_signals", "survey", "clinical_tabular"]` → `["survey"]`
+  - `/population`: `300 participants aged 2-18` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/domains`: `llm` → `rules`
+  - … and 12 more
+- `physionet:bidsleep-dataset` — A Multi-Night Instantaneous Heart Rate and Accelerometry Dataset with EEG Sleep Stage Labels
+  - `/countries`: `["US"]` → `[]`
+  - `/domains`: `["neurology", "neuroscience"]` → `[]`
+  - `/keywords/0`: `accelerometry` → `apple watch`
+  - `/keywords/1`: `instantaneous heart rate` → `wearable devices`
+  - `/keywords/2`: `wearable devices` → `sleep staging`
+  - `/keywords/3`: `sleep staging` → `accelerometry`
+  - `/keywords/4`: `apple watch` → `instantaneous heart rate`
+  - `/modalities`: `["EEG", "physiological_signals", "wearable"]` → `["EEG", "wearable"]`
+  - `/population`: `47 healthy adult volunteers with no history of sleep disorders, recruited from the local community` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - … and 12 more
+- `physionet:brugada-huca` — Brugada-HUCA: 12-Lead ECG Recordings for the Study of Brugada Syndrome
+  - `/conditions`: `[{"label": "arrhythmia, cardiac", "mesh_id": null}, {"label": "healthy controls", "mesh_id": null}, {"label": "Brugada s…` → `[]`
+  - `/keywords`: `[]` → `["wfdb", "brugada syndrome", "cardiology", "electrocardiogram", "huca", "ecg"]`
+  - `/modalities`: `["ECG"]` → `["ECG", "physiological_signals"]`
+  - `/population`: `363 subjects in total, including 76 patients diagnosed with Brugada syndrome and 287 healthy control subjects` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - … and 8 more
+- `physionet:carmen-i` — CARMEN-I: A resource of anonymized electronic health records in Spanish and Catalan for training and testing NLP tools
+  - `/conditions`: `[{"label": "covid-19", "mesh_id": "D000086382"}, {"label": "kidney failure", "mesh_id": "D007676"}, {"label": "cardiovas…` → `[{"label": "covid-19", "mesh_id": "D000086382"}]`
+  - `/countries`: `["ES"]` → `[]`
+  - `/domains`: `["cardiology", "oncology", "infectious_disease", "nephrology_urology"]` → `["cardiology", "infectious_disease", "nephrology_urology"]`
+  - `/keywords/0`: `de-identification` → `anonymization`
+  - `/keywords/2`: `anonymization` → `de-identification`
+  - `/population`: `2,000 clinical records of COVID-19 patients with comorbidities from Hospital Clínic of Barcelona, March 2020 to March 20…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - … and 10 more
+- `physionet:cgmacros` — CGMacros: a scientific dataset for personalized nutrition and diet monitoring
+  - `/provenance/raw_hash`: `sha256:15c624df2371fb6ec2b8942e212ace6518d293bae1d9fdac5a8adb391e582bc7` → `sha256:5192a8d5f701556fe4bdf713a57c0b030ca8e95bd3be36efc4e44e38d748245d`
+  - `/size_bytes`: `658404462` → `658421868`
+- `physionet:challenge-2021` — Will Two Do? Varying Dimensions in Electrocardiography: The PhysioNet/Computing in Cardiology Challenge 2021
+  - `/conditions`: `[{"label": "cardiac abnormalities", "mesh_id": null}]` → `[]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:a7ea70f0d4cc268727002bad15525392d56aaab9831a36e3d88fe31cc5ed8da5` → `sha256:7e6fdcb20704a19fed4eb4b865f38cf4a1cbdbcbe8538019337e1c8335b90270`
+- `physionet:challenge-2022` — Heart Murmur Detection from Phonocardiogram Recordings: The George B. Moody PhysioNet Challenge 2022
+  - `/conditions`: `[{"label": "covid-19", "mesh_id": "D000086382"}, {"label": "heart failure", "mesh_id": "D006333"}, {"label": "murmurs", …` → `[{"label": "covid-19", "mesh_id": "D000086382"}, {"label": "heart failure", "mesh_id": "D006333"}]`
+  - `/modalities`: `["physiological_signals", "survey"]` → `["survey"]`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:103b4489fd33ecb5085cb34055791b3faf209ae68687971878600171d7dde538` → `sha256:74c29293b2382615410fa2382cb791b1fba5189dfe4894b6c49338a8e0d9bb22`
+  - `/summary`: `Challenge dataset of heart sound (phonocardiogram) recordings taken at multiple auscultation locations, used to detect t…` → `2022 Physionet Challenge is devoted to detecting the presence or absence of murmurs from multiple heart sound recordings…`
+- `physionet:crisdb` — CAST RR Interval Sub-Study Database
+  - `/dataset_doi`: `10.13026/c25p42` → `10.13026/gh3q-1k51`
+  - `/provenance/raw_hash`: `sha256:49f1bc12d13cb83f432c8e8b034d4b7277be974b6f13f4531ed619847266f07e` → `sha256:2459a74d3d3b9cb77ff63369f93ef887cde31d3a00b4149190e832c85fc2a85d`
+- `physionet:ecg-capable-smartwatches` — Electrocardiogram-Capable Smartwatches: Assessing Their Clinical Accuracy and Application
+  - `/access`: `registration` → `open`
+  - `/access_notes`: `PhysioNet Restricted Health Data Use Agreement 1.5.0` → `null`
+  - `/access_tiers/0`: `registration` → `open`
+  - `/conditions`: `[{"label": "AF", "mesh_id": null}]` → `[]`
+  - `/keywords/0`: `ischemia` → `apple watch`
+  - `/keywords/1`: `fitbit sense` → `withings scanwatch`
+  - `/keywords/3`: `samsung galaxy watch` → `fitbit sense`
+  - `/keywords/4`: `st-segment` → `samsung galaxy watch`
+  - `/keywords/5`: `apple watch` → `ischemia`
+  - `/keywords/6`: `withings scanwatch` → `st-segment`
+  - … and 14 more
+- `physionet:eeg-eye-gaze-data` — Electroencephalogram and eye-gaze datasets for robot-assisted surgery performance evaluation
+  - `/provenance/raw_hash`: `sha256:9390ffbf88777561f5b84e675599212ec265a2490cf34b0770fba17ae63981fe` → `sha256:edf18186ff2dee83f02e6a1c63e53876030eddc56e4c33404d1bd061073bbe2d`
+  - `/size_bytes`: `35617115460` → `35617132866`
+- `physionet:eeg-eye-gaze-for-fls-tasks` — Integration of Electroencephalogram and Eye-Gaze Datasets for Performance Evaluation in Fundamentals of Laparoscopic Surgery (FLS) Tasks
+  - `/provenance/raw_hash`: `sha256:e3c361513466b010dd3471727375b1b0cd12f0085b03d01f74d8eb9d41b56b0e` → `sha256:27bf5e94162b27ef7643c6b856cdd2bf239f4911dc9fbbe701600efa77b99aae`
+  - `/size_bytes`: `8330833087` → `8330850493`
+- `physionet:er-reason` — ER-REASON: A Benchmark Dataset for LLM-Based Clinical Reasoning in the Emergency Room
+  - `/provenance/raw_hash`: `sha256:5e38867846becaed1b2a83701de0e2057a5fc625ff4e271e625938f958204b4e` → `sha256:506e8ef55d385d9d7b880547dc8d09a434e225b3fb17ec592cebedd9cdaa4c71`
+  - `/published`: `2025-10-23` → `2026-11-02`
+  - `/size_bytes`: `230862637` → `174887986`
+  - `/url`: `https://physionet.org/content/er-reason/1.0.0/` → `https://physionet.org/content/er-reason/1.1.0/`
+  - `/version`: `1.0.0` → `1.1.0`
+- `physionet:i-care` — I-CARE: International Cardiac Arrest REsearch consortium Database
+  - `/provenance/raw_hash`: `sha256:7648390d54517e9e132fa1125a48e3811d3806d6e6fcb2939a3277ffeb9d2e41` → `sha256:28679463bd05e4b1905ba52de33ef517b3710642d1c7c25fc90c41122322752c`
+  - `/size_bytes`: `1693972610522` → `1693972627928`
+- `physionet:inspire` — INSPIRE, a publicly available research dataset for perioperative medicine
+  - `/provenance/raw_hash`: `sha256:51bce270454821c337e370e8ede21c3d8630bf329cf5e3477e71f340d4e9dd3d` → `sha256:32fa5f67c9e1cf070aa79f0383eab165068d72d1c9262018daa0df3a2756a5eb`
+  - `/size_bytes`: `537999671` → `538003862`
+- `physionet:mcphases` — mcPHASES: A Dataset of Physiological, Hormonal, and Self-reported Events and Symptoms for Menstrual Health Tracking with Wearables
+  - `/access`: `registration` → `credentialed`
+  - `/access_notes`: `PhysioNet Restricted Health Data Use Agreement 1.5.0` → `PhysioNet Credentialed Health Data Use Agreement 1.5.0`
+  - `/access_tiers/0`: `registration` → `credentialed`
+  - `/domains`: `["obstetrics_gynecology", "endocrinology_metabolism"]` → `[]`
+  - `/keywords/0`: `hormones` → `multimodal health`
+  - `/keywords/1`: `menstrual health` → `womens health`
+  - `/keywords/2`: `multimodal health` → `health sensor data`
+  - `/keywords/3`: `wearables` → `menstrual health`
+  - `/keywords/4`: `health sensor data` → `hormones`
+  - `/keywords/5`: `womens health` → `wearables`
+  - … and 16 more
+- `physionet:medval-bench` — MedVAL-Bench: Expert-Annotated Medical Text Validation Benchmark
+  - `/provenance/raw_hash`: `sha256:34ec32f0a0023b70276020228c9329daa7c90e661dc120bac0e5df46fe2dbe66` → `sha256:4b1befea0bd5d6f1215e95126b33a61f8f4571cbe36b777e7a88d822af4dafd0`
+  - `/published`: `2025-11-14` → `2026-11-16`
+  - `/url`: `https://physionet.org/content/medval-bench/1.0.1/` → `https://physionet.org/content/medval-bench/1.0.2/`
+  - `/version`: `1.0.1` → `1.0.2`
+- `physionet:mimic-ext-cxr-qba` — MIMIC-Ext-CXR-QBA: A Structured, Tagged, and Localized Visual Question Answering Dataset with Question-Box-Answer Triplets and Scene Graphs for Chest X-ray Images
+  - `/domains`: `["pulmonology", "other"]` → `[]`
+  - `/keywords/0`: `localization` → `chest x-rays`
+  - `/keywords/1`: `chest x-rays` → `localization`
+  - `/keywords/2`: `scene graphs` → `vqa`
+  - `/keywords/3`: `vqa` → `scene graphs`
+  - `/population`: `Chest X-ray studies derived from MIMIC-CXR; human subjects.` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - … and 7 more
+- `physionet:mimic-iii-ext-ca` — MIMIC-III-Ext-CA: a MIMIC-III Derived Dataset of Cardiac Arrests in Photoplethysmographs
+  - `/conditions`: `[{"label": "cardiac arrest", "mesh_id": null}, {"label": "out-of-hospital cardiac arrest (OHCA)", "mesh_id": null}]` → `[{"label": "cardiac arrest", "mesh_id": null}]`
+  - `/keywords/0`: `cardiac arrest` → `out-of-hospital cardiac arrest`
+  - `/keywords/1`: `out-of-hospital cardiac arrest` → `ppg`
+  - `/keywords/2`: `mimic-iii` → `photoplethysmography`
+  - `/keywords/3`: `photoplethysmography` → `cardiac arrest`
+  - `/keywords/4`: `ppg` → `mimic-iii`
+  - `/population`: `36 annotated cardiac arrest episodes from 31 patients in MIMIC-III.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - … and 8 more
+- `physionet:mimic-iii-ext-verifact-bhc` — MIMIC-III-Ext-VeriFact-BHC: Labeled Propositions From Brief Hospital Course Summaries for Long-form Clinical Text Evaluation
+  - `/domains`: `["other"]` → `[]`
+  - `/keywords/0`: `long-form text` → `clinical informatics`
+  - `/keywords/2`: `artificial intelligence` → `formal logic`
+  - `/keywords/3`: `clinical notes` → `natural language processing`
+  - `/keywords/4`: `text reranking` → `clinical notes`
+  - `/keywords/5`: `brief hospital course` → `text embedding`
+  - `/keywords/6`: `natural language processing` → `electronic health records`
+  - `/keywords/7`: `atomic claim` → `artificial intelligence`
+  - `/keywords/8`: `hybrid retrieval` → `brief hospital course`
+  - `/keywords/9`: `clinical informatics` → `long-form text`
+  - … and 22 more
+- `physionet:mimic-iv-echo` — MIMIC-IV-Echo: Echocardiogram Matched Subset
+  - `/domains`: `["cardiology"]` → `[]`
+  - `/modalities`: `["ultrasound", "EHR", "clinical_tabular"]` → `["ultrasound", "EHR"]`
+  - `/name`: `MIMIC-IV-ECHO: Echocardiogram Matched Subset` → `MIMIC-IV-Echo: Echocardiogram Matched Subset`
+  - `/population`: `91,372 unique patients in the MIMIC-IV Clinical Database with echocardiograms conducted between 2008 and 2022` → `null`
+  - `/provenance/enrichment/fields/domains`: `llm` → `null`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 7 more
+- `physionet:mitdb` — MIT-BIH Arrhythmia Database
+  - `/conditions`: `[{"label": "arrhythmia", "mesh_id": null}]` → `[]`
+  - `/countries`: `["US"]` → `[]`
+  - `/dataset_doi`: `10.13026/c2f305` → `10.13026/dwn9-vt73`
+  - `/population`: `47 subjects studied by the BIH Arrhythmia Laboratory between 1975 and 1979, a mixed population of inpatients and outpati…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 5 more
+- `physionet:nsr2db` — Normal Sinus Rhythm RR Interval Database
+  - `/dataset_doi`: `10.13026/c2s881` → `10.13026/r43m-7x19`
+  - `/provenance/raw_hash`: `sha256:87c3aa7394364b73a9b74fec755e5d5c74b5b54a1470682ef9f68102a9a15a7f` → `sha256:a79930937de94375ce8dc2904813578d685b8c54da0fa544be010c1ece166e15`
+- `physionet:parkinsons-disease-smartwatch` — PADS - Parkinsons Disease Smartwatch dataset
+  - `/provenance/raw_hash`: `sha256:05ce3b62294549763ab7622b47b79c4cd049f6e11075e737c8835aa6278fea9f` → `sha256:ca542904f90b09798d141d48b4afa17722032f23e758c88e0051d63a4efbffa9`
+  - `/size_bytes`: `1517701375` → `1517718781`
+- `physionet:pwave` — MIT-BIH Arrhythmia Database P-Wave Annotations
+  - `/dataset_doi`: `10.13026/c2108f` → `10.13026/6d61-fn14`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:a966de202dc4a6d8dff09b7f411f132c68ff6ba040533346b3df2c31d87a96f3` → `sha256:9b763c309e40b41c3cdc5771647c772a0655b3eac71a51153a96416f20b38bf0`
+  - `/summary`: `Reference P-wave annotations for twelve signals from the MIT-BIH Arrhythmia Database, supporting ECG waveform delineatio…` → `P-wave annotations for twelve signals from the MIT-BIH Arrhythmia Database.`
+- `physionet:rad-eval-x` — Radiology Report Generation Models Evaluation Dataset For Chest X-rays (RadEvalX)
+  - `/provenance/raw_hash`: `sha256:f485c8b30692ff19a701d6dedb6022a3ff24334ab5421325bcbd10e8852cbd09` → `sha256:b8a457b065ea9bbb6a9895f331e5ce008a23fc0fc55e913d570a03151987fb81`
+  - `/size_bytes`: `147328` → `164734`
+- `physionet:slpdb` — MIT-BIH Polysomnographic Database
+  - `/dataset_doi`: `10.13026/c23k5s` → `10.13026/3p18-8q66`
+  - `/provenance/raw_hash`: `sha256:7757de573b3f30382dfad0dae15c77ef03547e051546a1c371d4b812df6dbfe4` → `sha256:1fefa96abb33878fd001b55b3071c55496324d445c64eef87adcda0aba33e58e`
+- `physionet:tn-mammo-breast-density` — TN-Mammo: A Multi-view Mammography Dataset for Breast Density Classification
+  - `/countries`: `["VN"]` → `[]`
+  - `/population`: `676 subjects with paired left and right breast views, from a Vietnamese mammogram dataset` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:0aeeb5d3d636784cf64a1fa23f10cc34646a31d1fa2283204d4fd1f50fde9627` → `sha256:62f243f5db8308952db911820a2e5650a7b7bf84bb64b50dddec7fae9c3f1eb1`
+  - `/published`: `2025-10-04` → `2026-10-30`
+  - … and 4 more
+- `physionet:vtac` — VTaC: A Benchmark Dataset of Ventricular Tachycardia Alarms from ICU Monitors
+  - `/conditions`: `[{"label": "ventricular tachycardia", "mesh_id": null}, {"label": "arrhythmia", "mesh_id": null}]` → `[]`
+  - `/countries`: `["US"]` → `[]`
+  - `/keywords/0`: `machine learning` → `ventricular tachycardia`
+  - `/keywords/1`: `icu false alarms` → `arrhythmia`
+  - `/keywords/2`: `benchmark dataset` → `machine learning`
+  - `/keywords/3`: `ventricular tachycardia` → `icu false alarms`
+  - `/keywords/4`: `arrhythmia` → `benchmark dataset`
+  - `/population`: `Patients monitored in ICUs at three major US hospitals` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - … and 11 more
+- `physionet:wearable-exercise-frailty` — Wearable-based signals during physical exercises from patients with frailty after open-heart surgery
+  - `/provenance/raw_hash`: `sha256:02f73b7cd40f868ab11100c9591a9872c4dbd9203439801a004ca4830c2a9068` → `sha256:1ccdb7fb8d747238362a699e6d6a777e0f6570e46f18b01a1f4addddccff74e4`
+  - `/size_bytes`: `2662242907` → `2662260313`
+- `tcia:4d-lung` — Data from 4D Lung Imaging of NSCLC Patients
+  - `/provenance/raw_hash`: `sha256:0165639bf583845552e862bed00f732b954b66e616e81c8c226b76608c91d16a` → `sha256:3ae131428feb8f4352433142f74426ca8b6ef214d41e021da94d3beb3304cb86`
+- `tcia:a091105` — Sorafenib Tosylate in Treating Patients With Desmoid Tumors or Aggressive Fibromatosis (A091105)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "desmoid tumors", "mesh_id": "D018222"}, {"label"…` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `patients with desmoid tumors or aggressive fibromatosis` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:a82c850cc64901f8e0e6cf19b1be4a22f0f4eda7426c90be451b0393931472fa` → `sha256:7eeac4f34191d548dd7fcfe1117f53b6484dedc23425e199c72dd8377b1cf1ea`
+  - … and 1 more
+- `tcia:aapm-rt-mac` — Data from AAPM RT-MAC Grand Challenge 2019
+  - `/provenance/raw_hash`: `sha256:c2f0e7b9d17f920bb3993ee88117d7c60038e77e060382748f938b49346e2978` → `sha256:51ba34e4b512eac7dff66f2153ae7a11fc7b4d1a47f8d7953251e2c1cb79625e`
+- `tcia:acns0332` — Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed, Previously Untreated, High-Risk Medulloblastoma/PNET (ACNS0332)
+  - `/conditions`: `[{"label": "high-risk medulloblastoma/PNET", "mesh_id": null}]` → `[]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `young patients with newly diagnosed, previously untreated, high-risk medulloblastoma` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:c8805128a7dcce994dfb30ddb35d16a91b691faea5c663184824d6dfa7789cd0` → `sha256:97bec8e183ca7680bd48bc9bda540b24c84f453e6566aa5b9a6395f2452e1f84`
+  - … and 1 more
+- `tcia:acrin-6698` — ACRIN 6698/I-SPY2 Breast DWI: DWI in Assessing Treatment Response in Patients With Breast Cancer Receiving Neoadjuvant Chemotherapy (ACRIN6698)
+  - `/license`: `CC-BY-NC-4.0` → `CC-BY-4.0`
+  - `/name`: `ACRIN 6698/I-SPY2 Breast DWI` → `ACRIN 6698/I-SPY2 Breast DWI: DWI in Assessing Treatment Response in Patients With Breast Cancer Receiving Neoadjuvant C…`
+  - `/population`: `women undergoing NAC for invasive breast cancer` → `null`
+  - `/provenance/enrichment/fields/conditions`: `rules` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:37290a3272faab0a760220eea71a5bd20768f1fd5b1bb4c3744ae86ad96e35fe` → `sha256:7eff0602372ddf2552773a2296f62a723589159273b282bb8be06a1aa4a1b618`
+  - … and 1 more
+- `tcia:acrin-contralateral-breast-mr` — Magnetic Resonance Imaging in Women Recently Diagnosed With Unilateral Breast Cancer (ACRIN-6667)
+  - `/conditions`: `[{"label": "breast neoplasms", "mesh_id": "D001943"}, {"label": "unilateral breast cancer", "mesh_id": null}, {"label": …` → `[{"label": "breast neoplasms", "mesh_id": "D001943"}]`
+  - `/name`: `ACRIN-Contralateral-Breast-MR (ACRIN 6667)` → `Magnetic Resonance Imaging in Women Recently Diagnosed With Unilateral Breast Cancer (ACRIN-6667)`
+  - `/population`: `Women with a recent diagnosis of unilateral breast cancer and no abnormalities on mammographic and clinical examination …` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:22f85169c4d37f68ce9843dac7961b686f8067f35deebee5dd3d626331a11c38` → `sha256:1bb018a88d4ec5d9b3947a8f972418294a0a195ee655c178a2b9ab96dbfdcd03`
+  - … and 1 more
+- `tcia:acrin-dsc-mr-brain` — Bevacizumab and Irinotecan or Temozolomide in Treating Patients With Recurrent or Refractory Glioblastoma Multiforme or Gliosarcoma (ACRIN 6677/RTOG 0625)
+  - `/conditions`: `[{"label": "glioblastoma", "mesh_id": "D005909"}, {"label": "recurrent glioblastoma (GBM)", "mesh_id": null}]` → `[{"label": "glioblastoma", "mesh_id": "D005909"}]`
+  - `/domains`: `["neurology", "oncology"]` → `["oncology"]`
+  - `/name`: `Data from ACRIN-DSC-MR-Brain` → `Bevacizumab and Irinotecan or Temozolomide in Treating Patients With Recurrent or Refractory Glioblastoma Multiforme or …`
+  - `/population`: `Participants in the RTOG 0625/ACRIN 6677 trial with recurrent glioblastoma` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/domains`: `rules` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 3 more
+- `tcia:acrin-flt-breast` — PHASE II STUDY OF FLUORINE-18 3'-DEOXY-3'-FLUOROTHYMIDINE (F-18-FLT) IN INVASIVE BREAST CANCER (ACRIN 6688)
+  - `/name`: `Data from ACRIN-FLT-Breast` → `PHASE II STUDY OF FLUORINE-18 3'-DEOXY-3'-FLUOROTHYMIDINE (F-18-FLT) IN INVASIVE BREAST CANCER (ACRIN 6688)`
+  - `/population`: `Patients with pathologically confirmed breast cancer, candidates for primary systemic (neoadjuvant) therapy, with planne…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `rules` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:1100d691e8ffcb0f07171c72f7a9138b2537f9156e114b7c4039c846a4da4b97` → `sha256:86387bb711886e5b71312e0108904d9e3002082a3385ee347318ce5b09a73aaa`
+  - `/summary`: `PET imaging collection from ACRIN 6688 using [18F]-fluorothymidine to evaluate the relationship between FLT uptake param…` → `ACRIN 6688, a [18F]-fluorothymidine (FLT) imaging study using positron emission tomography (PET), was designed to evalua…`
+- `tcia:acrin-fmiso-brain` — MULTICENTER, PHASE II ASSESSMENT OF TUMOR HYPOXIA IN GLIOBLASTOMA USING 18F-FLUOROMISONIDAZOLE (FMISO) WITH PET AND MRI (ACRIN 6684)
+  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioblastoma", "mesh_id": "D005909"}, {"label": "gliobla…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioblastoma", "mesh_id": "D005909"}]`
+  - `/modalities`: `["MRI", "PET", "pathology", "clinical_tabular"]` → `["MRI"]`
+  - `/name`: `Data from ACRIN-FMISO-Brain` → `MULTICENTER, PHASE II ASSESSMENT OF TUMOR HYPOXIA IN GLIOBLASTOMA USING 18F-FLUOROMISONIDAZOLE (FMISO) WITH PET AND MRI …`
+  - `/population`: `Participants with newly diagnosed glioblastoma multiforme in the ACRIN 6684 multi-center clinical trial` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 3 more
+- `tcia:acrin-hnscc-fdg-pet-ct` — FDG-PET/​CT in Assessing the Tumor and Planning Neck Surgery in Patients With Newly Diagnosed H&N Cancer (ACRIN6685)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "head and neck cancer", "mesh_id": null}]` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}]`
+  - `/name`: `Data from the ACRIN 6685 Trial HNSCC-FDG-PET/CT` → `FDG-PET/​CT in Assessing the Tumor and Planning Neck Surgery in Patients With Newly Diagnosed H&N Cancer (ACRIN6685)`
+  - `/population`: `Head and neck cancer patients with a clinically N0 neck undergoing pathologic sampling of neck lymph nodes.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:097feb910a4c669ca4fb52698e6c850ca4a19a75800f577a748a0962a119486b` → `sha256:a048e194d88b2efd45dcefc123a80f07b9690846e77f32ca858a09871849a820`
+  - … and 2 more
+- `tcia:acrin-nsclc-fdg-pet` — Positron Emission Tomography Pre- and Post-treatment Assessment for Locally Advanced Nonsmall Cell Lung Carcinoma (ACRIN 6668)
+  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "lung neoplasms", "mesh_id": "D008175"}, {"label": "non-s…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "lung neoplasms", "mesh_id": "D008175"}]`
+  - `/modalities`: `["MRI", "PET", "SPECT", "CT", "xray", "radiotherapy"]` → `["MRI", "PET", "SPECT", "CT", "xray"]`
+  - `/name`: `Data from the ACRIN 6668 Trial NSCLC-FDG-PET` → `Positron Emission Tomography Pre- and Post-treatment Assessment for Locally Advanced Nonsmall Cell Lung Carcinoma (ACRIN…`
+  - `/population`: `Patients older than 18 years with AJCC-criteria clinical stage IIB/III non-small cell lung carcinoma planned for definit…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `rules` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 3 more
+- `tcia:adrenal-acc-ki67-seg` — Voxel-level segmentation of pathologically-proven Adrenocortical carcinoma with Ki-67 expression (Adrenal-ACC-Ki67-Seg)
+  - `/provenance/raw_hash`: `sha256:c7e180bb5a97a9d521c78b0991798b9d317be1c4376949f86c34509da1fd87f6` → `sha256:3b7072676a66dadb8ad7672fd02ef51cb245ec9362455ddecf3098dccac5e4b6`
+- `tcia:advanced-mri-breast-lesions` — Standard and Delayed Contrast-Enhanced MRI of Malignant and Benign Breast Lesions with Histological and Clinical Supporting Data (Advanced-MRI-Breast-Lesions)
+  - `/provenance/raw_hash`: `sha256:6ea48d0580ea7cbaa4eb6b12d0a8580c2a88510d7f10563de22311c4289f8a68` → `sha256:8350aa581218a198689a4c6e592d059aa66ee12bd49c6de9ec5ada4c863a5166`
+- `tcia:ahep0731` — Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer (AHEP0731)
+  - `/conditions`: `[{"label": "liver neoplasms", "mesh_id": "D008113"}, {"label": "liver cancer", "mesh_id": null}]` → `[{"label": "liver neoplasms", "mesh_id": "D008113"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Younger patients with newly diagnosed liver cancer.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:1d4228d4ffbc5686df6a408d138f52b6453012a256a210d38928485a3d0e851f` → `sha256:234e3ff33c50f340c0e8b393af1f297441f5298b66959e24fc8747b3159c93a3`
+  - … and 1 more
+- `tcia:ahod0831` — Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma (AHOD0831)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "lymphoma", "mesh_id": "D008223"}, {"label": "Hod…` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "lymphoma", "mesh_id": "D008223"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Young patients with newly diagnosed Hodgkin lymphoma.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:7d853a90b208f7322cbba8ac59930aa58f6dd969a948b8dd2551cb92f6dc1ea1` → `sha256:ab53b365327f812a3574162cfcb63148e94bb699acd8b4ff750660d201c73293`
+  - … and 1 more
+- `tcia:aml-cytomorphology_lmu` — A Single-cell Morphological Dataset of Leukocytes from AML Patients and Non-malignant Controls
+  - `/provenance/raw_hash`: `sha256:dddc58354d671bda87586bbfa3750ee915aecf4bd0926c974513a811ce4bfd63` → `sha256:fd0e00634b2a1ad501ca9594e3341d2970f952bc57b46512be706a37801d2cf1`
+- `tcia:aml-cytomorphology_mll_helmholtz` — A morphological dataset of white blood cells from patients with four different genetic AML entities and non-malignant controls (AML-Cytomorphology_MLL_Helmholtz)
+  - `/provenance/raw_hash`: `sha256:7b0650c59c69f5b5b382eda2f850caf1f912eef6d60c8946e56822d112687bc1` → `sha256:4f97da33fd3cb0b27d6861979acb08635c168a1f506ddd5d5b5aa4f191baaf68`
+- `tcia:anti-pd-1_lung` — Data from Anti-PD-1 Immunotherapy Lung
+  - `/provenance/raw_hash`: `sha256:675a6301bc8844a89940ad0fc0f5d58dd9543f2af2802b5aca13d1e130598c08` → `sha256:12527db27174c92c7629497504068102e82dd3234a42eb5ce8229cec9ba0b7cf`
+- `tcia:anti-pd-1_melanoma` — Anti-PD-1 Immunotherapy Melanoma Dataset
+  - `/provenance/raw_hash`: `sha256:9d2210d7238c4441914e2ce28f5bc08dd41ac84c163f69b3c623bfa95ae0ee7e` → `sha256:b3b41f49f3a5fdcd73c1afbaccaeb6db029d272d805829fe027b07b58242779a`
+- `tcia:arar0331` — Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer (ARAR0331)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "nasopharyngeal cancer", "mesh_id": null}]` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Young patients with newly diagnosed nasopharyngeal cancer.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:f18acbb895e22856191e47929f2e29731f04b7ed9ae52df02fe43e45352980f5` → `sha256:2fa6f92e3b32ec811a6b55318ff4f2ec7033eae82023436c16c2e90b801c9a17`
+  - … and 1 more
+- `tcia:aren0532` — Vincristine, Dactinomycin, and Doxorubicin With or Without Radiation Therapy or Observation Only in Treating Younger Patients Who Are Undergoing Surgery for Newly Diagnosed Stage I, Stage II, or Stage III Wilms' Tumor (AREN0532)
+  - `/conditions`: `[{"label": "Wilms' tumor", "mesh_id": null}]` → `[]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Younger patients undergoing surgery for newly diagnosed stage I, stage II, or stage III Wilms' tumor.` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:7e4d3978964ed9076c3a8b33d1e4a2d85d4ac68b6463cc2573e2a86aeb64c93c` → `sha256:d046103af2c4b181739a5f843e20535c74fede6f96fb2c9d0d8f2fb1ae7ff266`
+  - … and 1 more
+- `tcia:aren0533` — Combination Chemotherapy With or Without Radiation Therapy in Treating Young Patients With Newly Diagnosed Stage III or Stage IV Wilms Tumor (AREN0533)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "Wilms' tumor", "mesh_id": null}]` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Young patients with newly diagnosed stage III or stage IV Favorable Histology Wilms' tumor enrolled in COG trial NCT0037…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:24e74ba578f08d3fab0081837eafcdd1b285170cdcf25adeeb8060b3b8dc218b` → `sha256:6659383817708a44e360c6e267f5840c1fbb564d62dc7974e454b2252288d89b`
+  - … and 1 more
+- `tcia:aren0534` — Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor (AREN0534)
+  - `/conditions`: `[{"label": "Wilms tumor", "mesh_id": "D009396"}, {"label": "bilateral Wilms tumor", "mesh_id": null}]` → `[]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Young patients with Wilms tumor, including children with bilateral Wilms tumor, enrolled in COG trial NCT00945009 (AREN0…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:09b44427faf095540270e101495c1828fde598649ecabda6fa932fb35e1e45e7` → `sha256:e52847bddfa3ad3fee2a26dd7c4e2cc7ef6d3cefff0ea441bed7325bc5c9d02b`
+  - … and 1 more
+- `tcia:aurora-metastatic-breast-multiomics` — Multiomics in primary and metastatic breast tumors from the AURORA US network finds microenvironment and epigenetic drivers of metastasis (AURORA-Metastatic-Breast-Multiomics)
+  - `/provenance/raw_hash`: `sha256:45ee7af622b39c4ca06b17a045d8eab4f478f27a9795b34aeeff2649cf7d1eaf` → `sha256:cdfb526796228dea980f2e7ccf1307cfbf038a399905f37d935826c9e1286821`
+- `tcia:b-mode-and-ceus-liver` — Ultrasound data of a variety of liver masses
+  - `/provenance/raw_hash`: `sha256:a786399cf8d5a2dc746fc576719cb18a3c9b3d033cc89214241304dc99450507` → `sha256:bd8f81f5aa6825f72598d026a5cfb0b9e99224a6fc8bd5305b10ede4aa096032`
+  - `/version`: `1` → `2`
+- `tcia:bcbm-radiogenomics` — MRI Dataset of Metastatic Breast Cancer to the Brain with Expert-reviewed Segmentations and Tumor-derived Radiomic Features (BCBM-RadioGenomics)
+  - `/access`: `registration` → `application`
+  - `/access_tiers/0`: `registration` → `application`
+  - `/conditions`: `[{"label": "breast neoplasms", "mesh_id": "D001943"}, {"label": "metastatic breast cancer to the brain", "mesh_id": null…` → `[{"label": "breast neoplasms", "mesh_id": "D001943"}]`
+  - `/modalities`: `["MRI", "clinical_tabular"]` → `["MRI"]`
+  - `/population`: `165 patients with histologically confirmed metastatic breast cancer to the brain` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `null`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - … and 4 more
+- `tcia:bone-marrow-cytomorphology_mll_helmholtz_fraunhofer` — An Expert-Annotated Dataset of Bone Marrow Cytology in Hematologic Malignancies
+  - `/provenance/raw_hash`: `sha256:76d3cb18e91da0c10fdfb83abacd88a35cb554c3ff0ef663a2e1d982b0a0a187` → `sha256:b63c63822edefaa011534bc7c5a887b7765a8403af21fca1ab74f873d55b12d0`
+- `tcia:brain-mets-lung-mri-path-segs` — MR Imaging and Segmentations with Matched Brain Biopsy Pathology Slides from Patients with Brain Metastases from Primary Lung Cancer (Brain-Mets-Lung-MRI-Path-Segs)
+  - `/provenance/raw_hash`: `sha256:cd807ecc7817bb7125410f4b19e305ff3ad402bcc7f932ef973c901bcd2e4e39` → `sha256:5fadb2327d560175b3766efadfa2ad13d7d65113bee1b0c76b9db33af95611b0`
+- `tcia:brain-tr-gammaknife` — Brain Tumor Recurrence Prediction after Gamma Knife Radiotherapy from MRI and Related DICOM-RT: An Open Annotated Dataset and Baseline Algorithm (Brain-TR-GammaKnife)
+  - `/provenance/raw_hash`: `sha256:55a69bf5273450ffd3ff55b25cc29a280689675a325b6e408fe6aab881b2a5ae` → `sha256:d75f6f56f65f7297ab2015540c5384824849663c1756d13d1ec36375b2af3961`
+- `tcia:brain-tumor-progression` — Data from Brain-Tumor-Progression
+  - `/provenance/raw_hash`: `sha256:1b74bfedacd40847d3f324fddc6fd64428c4a842965c60d0941e5041be3e8a33` → `sha256:6d91c8dbed9b0f9c62b58e7c9d6cae9e523397e20a3911f184d4abb2d4b9ab17`
+- `tcia:brats-africa` — Expanding the Brain Tumor Segmentation (BraTS) data to include African Populations
+  - `/access`: `registration` → `application`
+  - `/access_tiers/0`: `registration` → `application`
+  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}, {"label": "other neoplas…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "glioma", "mesh_id": "D005910"}]`
+  - `/countries`: `["NG"]` → `[]`
+  - `/population`: `95 patients diagnosed with glioma and 51 patients diagnosed with other neoplasms of the brain, scanned pre-operatively a…` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - … and 4 more
+- `tcia:brats-peds` — The Brain Tumor Segmentation in Pediatric Magnetic Resonance Imaging (BraTS-PEDs)
+  - `/provenance/raw_hash`: `sha256:0b046afaaa4efb2b37db6401b9aa0aa5138ef238daeea06e2a98244376b52a70` → `sha256:89735fe29b015cdf50da576cabeaf4e94c0dd8f137891309e031cd251f7360b4`
+- `tcia:breast-cancer-screening-dbt` — Breast Cancer Screening - Digital Breast Tomosynthesis (BCS-DBT)
+  - `/provenance/raw_hash`: `sha256:ec6c5cede99f794ec0ea29a786685e139c8e89dee134f18801cc418b7b34472c` → `sha256:3df7a8485c8b783817193d64a19d161b7d187d1f678ecd5ef4d4a313d3de9fa0`
+- `tcia:breast-diagnosis` — Data From BREAST-DIAGNOSIS
+  - `/provenance/raw_hash`: `sha256:a7769e367ee4c67e737fa0af8390bbc85775f541d72cd0b813f60be10b0f8571` → `sha256:3624685e5d0a9d0b4f7c6eafc1349ccd9aeb677361dd5f82d7f9bbc87d67151f`
+  - `/version`: `1` → `2`
+- `tcia:breast-lesions-usg` — A Curated Benchmark Dataset for Ultrasound Based Breast Lesion Analysis (Breast-Lesions-USG)
+  - `/provenance/raw_hash`: `sha256:e1d3b29139d9a572e522597eb0f6377cd910492378d46e776dc58631b6ad6eec` → `sha256:ee6bb485fae442e0d57d85d7c6da56074a03b01ffc4659bdf3079ff1597f7904`
+  - `/version`: `2` → `1`
+- `tcia:breast-mri-nact-pilot` — Single site breast DCE-MRI data and segmentations from patients undergoing neoadjuvant chemotherapy
+  - `/provenance/raw_hash`: `sha256:e7fdcf243acee058e03a75d0f4a1097dd9e02769490adefff356854e637652c0` → `sha256:6df02dc971173b98c3e8cf753dbd8e0f154839244afbb5563a6161386532974f`
+  - `/version`: `2` → `3`
+- `tcia:burdenko-gbm-progression` — Burdenko's Glioblastoma Progression Dataset (Burdenko-GBM-Progression)
+  - `/provenance/raw_hash`: `sha256:cc4506437d9646ea6fd567513e9735f6287b24d32abe5295dbe21dab1ec3c5b7` → `sha256:cb2b293909113c26c027c37005be2b9951e37444231f89cc8d7acc69f4e383f4`
+- `tcia:c-nmc-2019` — ALL Challenge dataset of ISBI 2019 (C-NMC 2019)
+  - `/provenance/raw_hash`: `sha256:45c16f6bb5c08ad8f74efa0817034ba270365c9b9f42e3da29c91e69354fa4cc` → `sha256:5f3654178f0893ae79f365b27af5e9559a608372285e2b29f7cdf278784f48a7`
+- `tcia:c4kc-kits` — C4KC KiTS Challenge Kidney Tumor Segmentation Dataset (C4KC-KiTS)
+  - `/conditions`: `[{"label": "kidney neoplasms", "mesh_id": "D007680"}, {"label": "kidney tumor", "mesh_id": null}]` → `[{"label": "kidney neoplasms", "mesh_id": "D007680"}]`
+  - `/modalities`: `["CT", "clinical_tabular"]` → `["CT"]`
+  - `/name`: `C4KC KiTS Challenge Kidney Tumor Segmentation Dataset` → `C4KC KiTS Challenge Kidney Tumor Segmentation Dataset (C4KC-KiTS)`
+  - `/population`: `300 patients who underwent nephrectomy for kidney tumors at the center between 2010 and 2018; 210 selected at random as …` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/modalities`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 3 more
+- `tcia:calgb50303` — Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma (CALGB50303)
+  - `/conditions`: `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "lymphoma", "mesh_id": "D008223"}, {"label": "dif…` → `[{"label": "head and neck neoplasms", "mesh_id": "D006258"}, {"label": "lymphoma", "mesh_id": "D008223"}]`
+  - `/license`: `NCTN Data Archive License` → `NIH Controlled Data Access Policy`
+  - `/population`: `Patients with diffuse large B-cell non-Hodgkin's lymphoma enrolled in clinical trial NCT00118209 (CALGB 50303).` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:d4d3716400ed28ae597399875f5cf11c0400ad9b1565bd13a527b34b7bbc7faa` → `sha256:5b331a0df25d895e51518e403edca0565ddeb611ade18c528cd5a22e43a465e3`
+  - … and 1 more
+- `tcia:capsule-endoscopy-sb-net` — Diagnostic Utility of Small Bowel Capsule Endoscopy in Small Bowel Neuroendocrine Tumors: Imaging and Correlation with Surgical Resection (Capsule-Endoscopy-SB-NET)
+  - `/provenance/raw_hash`: `sha256:3e63cc578abd6515bbddde79679efafeae010ede1202bc97351245068d2d7b25` → `sha256:4407b7d725a02ba34eacc28c47d8edd9ec78ef84fed60566c7db2c69163ab0b8`
+- `tcia:catch` — CAnine CuTaneous Cancer Histology Dataset
+  - `/provenance/raw_hash`: `sha256:0abdfcea6be30930af599af420291f31c2fc128c66e8ae90bd9a3b82b9c29911` → `sha256:65544e13df8fb92e856c35e7dc219363c7440f32d6e0eba5010291534232efdd`
+- `tcia:cbis-ddsm` — Curated Breast Imaging Subset of Digital Database for Screening Mammography (CBIS-DDSM)
+  - `/provenance/raw_hash`: `sha256:590c82146e46fc41398001994c1c2ce3becb94eee3b92ab811a1b0b6f651e908` → `sha256:f7ed0aaac294f7c8d0ac26852e666453009f87234b26a479cc8edec712cf7fbf`
+- `tcia:cc-radiomics-phantom` — Data From Credence Cartridge Radiomics Phantom CT Scans
+  - `/provenance/raw_hash`: `sha256:7f4a5a4b86bd82f887fc8d6316faeddd0f48fbd79fcc86cdab2b3c2e9938d6cc` → `sha256:65dd05372410694300692cb406f1112228cf93dfe5d3bd23e17318ff7740e444`
+- `tcia:cc-radiomics-phantom-2` — Credence Cartridge Radiomics Phantom CT Scans with Controlled Scanning Approach
+  - `/provenance/raw_hash`: `sha256:432fb0859b69f72894a371a0bdb2a2255133bb07c3c7b64978471c3592b7bb5f` → `sha256:5e4d77cab05ab0a63aee919e4c08588cf2f289e9ba3d6aa6bbb9949d04e88743`
+- `tcia:cc-radiomics-phantom-3` — Data from CT Phantom Scans for Head, Chest, and Controlled Protocols on 100 Scanners (CC-Radiomics-Phantom-3)
+  - `/provenance/raw_hash`: `sha256:d4355657f8aba28e0ab5fc3ef34b2beed05346854949b2c1cd7f595502f9bec5` → `sha256:c15f11718c3fe78e78b5d9762da74d8bb7fe30d7c81851e784c0af34f6b70cf0`
+- `tcia:cc-tumor-heterogeneity` — Cervical Cancer - Tumor Heterogeneity: Serial Functional and Molecular Imaging Across the Radiation Therapy Course in Advanced Cervical Cancer (CC-Tumor-Heterogeneity)
+  - `/provenance/raw_hash`: `sha256:4d20db2cc061247a11afb4d48fa8f7827988441a6eba536ea94f2ed2488bc048` → `sha256:bcd80274a3ffad314119a37e87054c8e7a911cf9419fbb930da6c37072802198`
+  - `/version`: `1` → `2`
+- `tcia:cdd-cesm` — Categorized Digital Database for Low energy and Subtracted Contrast Enhanced Spectral Mammography images
+  - `/provenance/raw_hash`: `sha256:0041053b715b044d055501634f2740eb5f20970d3e67c4aaa187d06cdb4d728a` → `sha256:7cb0f94cd1a46f749a5defc2117c773382c5f96148786bada1e3a023a5164691`
+- `tcia:cfb-gbm` — Pre and post treatment MRI and radiotherapy plans of patients with glioblastoma: the CFB-GBM cohort (CFB-GBM)
+  - `/provenance/raw_hash`: `sha256:82e7e170008e45c182d4748bec4e8fe8b97e5a9d9f746c77edd7c5459cd72ec9` → `sha256:af38ee7a82bec18002ec0a5814a0081bd430b26085ebb58d7697245d9796c297`
+  - `/version`: `3` → `4`
+- `tcia:cmb-aml` — Cancer Moonshot Biobank - Acute Myeloid Leukemia (CMB-AML)
+  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "leukemia", "mesh_id": "D007938"}, {"label": "Acute Myelo…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "leukemia", "mesh_id": "D007938"}]`
+  - `/countries`: `["US"]` → `[]`
+  - `/name`: `Cancer Moonshoot Biobank - Acute Myeloid Leukemia (CMB-AML)` → `Cancer Moonshot Biobank - Acute Myeloid Leukemia (CMB-AML)`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - `/provenance/enrichment/prompt_version`: `v1` → `null`
+  - `/provenance/raw_hash`: `sha256:8c96ce174771b118cbd7d7b39733e7bc9681096ac0a057dd2c6050dc89817d4e` → `sha256:df050b193401ce9ee42cfdb77ff83dfc977add23476251993fb88e66630d9ff0`
+  - … and 1 more
+- `tcia:cmb-brca` — Cancer Moonshot Biobank - Invasive Breast Carcinoma Cancer Collection (CMB-BRCA)
+  - `/provenance/raw_hash`: `sha256:0e844f78b257c73538ae1a85eb4a271045dfe81373c1111a06fd63d97975647d` → `sha256:abddae7453c91ef6e355cbd631f3fc8baaecec2affe78fb1a4b6d9b808fcd8ee`
+- `tcia:cmb-crc` — Cancer Moonshot Biobank - Colorectal Cancer Collection (CMB-CRC)
+  - `/provenance/raw_hash`: `sha256:add284251188ecfaf2c1599cc4c5a669663a16c65a2e1c5a2b0ff5edf3516bad` → `sha256:c49b3b5e03644afc74e23d9bba8c16c081a57338505876f01f2c17d66ed9f81e`
+- `tcia:cmb-gec` — Cancer Moonshot Biobank - Gastroesophageal Cancer Collection (CMB-GEC)
+  - `/provenance/raw_hash`: `sha256:268fe99b035a4e7c39530a3c72fdd2900e986a7710d6f70b209e0a72b9f4bd22` → `sha256:616c597a781927d3de29f8339e8f972d7d8b612d36a4c40d835aa9fcc12250e2`
+- `tcia:cmb-lca` — Cancer Moonshot Biobank - Lung Cancer Collection (CMB-LCA)
+  - `/provenance/raw_hash`: `sha256:ca2f029a058a4636c53ad8883b67ef8b40b09430cc00b1a4d5e87a780c78071b` → `sha256:82eb994d6a5d54315b8398d2920962a4e72d7dec94c8ad5b0a51f973cdae9d1f`
+- `tcia:cmb-mel` — Cancer Moonshot Biobank - Melanoma Collection (CMB-MEL)
+  - `/provenance/raw_hash`: `sha256:62567987167f6c71c2ec4fd4f68138dd6c685d8017f2c38aa56d8b3c95264d61` → `sha256:b339787ab39e604e5a08af20776da3dd1d912ec31ee5f9b0dc2452563a150add`
+- `tcia:cmb-mml` — Cancer Moonshot Biobank - Multiple Myeloma Collection (CMB-MML)
+  - `/provenance/raw_hash`: `sha256:3a3f293a5175964938605799332076e9d3462e831e88511e2782b9e2fdb80b6f` → `sha256:f135b911e37d88d5b0a765d74737f8468cdc7ebc2779a7ffb9cdbe4d7cad9b9c`
+- `tcia:cmb-ov` — Cancer Moonshot Biobank - Ovarian Carcinoma Cancer Collection (CMB-OV)
+  - `/provenance/raw_hash`: `sha256:25406f727da0fbf127394816f5a8999cc7d9f5d81cb30ec792c417723046962c` → `sha256:0c7b497db6c9ff49ce915a1aa1e172818d1f57af3236577e3653f113fcc02336`
+- `tcia:cmb-pca` — Cancer Moonshot Biobank - Prostate Cancer Collection (CMB-PCA)
+  - `/provenance/raw_hash`: `sha256:bac36c369d3b634810958134b31044cc3cc2389c13f47d08b5c353814586f8a5` → `sha256:10ebe0eee8e195d42bae5aa0a5f187110c5f40593edb98744d59da382074d414`
+- `tcia:cmmd` — The Chinese Mammography Database (CMMD): An online mammography database with biopsy confirmed types for machine diagnosis of breast
+  - `/provenance/raw_hash`: `sha256:2f362be73b0ce57383902a000a4da58ed1812ba7b099183f31f00ef99fae79ca` → `sha256:59023371dc6ea22c6d1c7754ba5aedd494ca87a6b26258616c11cdfa38ceb776`
+- `tcia:codex-imaging-of-hcc` — Highly multiplexed spatially resolved immune cell atlas of hepatocellular carcinoma (CODEX imaging of HCC)
+  - `/provenance/raw_hash`: `sha256:a5ddcea9b54bb5160b6e03544e08235cfeaddd0140f6a9d0c14b2b65123fd7b8` → `sha256:f7f938da261daa6a8f8880aeaa29a2ba9b682b1f9acb5cbe6ae3a0177ab372ed`
+- `tcia:colorectal-liver-metastases` — Preoperative CT and Survival Data for Patients Undergoing Resection of Colorectal Liver Metastases (Colorectal-Liver-Metastases)
+  - `/provenance/raw_hash`: `sha256:8a377e2ca434bb27443eae178ab9bde5bba33449a1a8f92f91b226a8048f193e` → `sha256:2060ecd84334ae27a644cb8ec8066ef9df2c1a19717cc41bdab8d35d878a6a78`
+- `tcia:covid-19-ar` — Chest Imaging with Clinical and Genomic Correlates Representing a Rural COVID-19 Positive Population
+  - `/provenance/raw_hash`: `sha256:d111f0978af8f45f9b0e4eb984e7dd1e5f00e948c4009a39b7fc20904880ffa4` → `sha256:cf9e976466a4a544791b3b5d2b80c9b7e0a305d7d56a8c1a9382653fa9f51ab9`
+- `tcia:covid-19-ny-sbu` — Stony Brook University COVID-19 Positive Cases
+  - `/provenance/raw_hash`: `sha256:09c4e6413f86f73154e037d10cdea3951a76a1443ceb00636d1147cebec7f35f` → `sha256:be0623ad568b6fdf6d8588fcbd55b2b2c5e0a63adbfd7fd87feb072aec7ad998`
+- `tcia:cptac-aml` — The Clinical Proteomic Tumor Analysis Consortium Acute Myeloid Leukemia Collection (CPTAC-AML)
+  - `/provenance/raw_hash`: `sha256:5cab0a8866d7e0bac49c811564481781089d099dfe53b9833f50064d26a54bb8` → `sha256:c221e84e168e99270258db7581279f873c6e9ad6e26f2ffb6e0b9d239e82a668`
+- `tcia:cptac-brca` — The Clinical Proteomic Tumor Analysis Consortium Breast Invasive Carcinoma Collection (CPTAC-BRCA)
+  - `/provenance/raw_hash`: `sha256:b5d32e8e5ee67223cc2013285b3a11f7a82877f32c5b804601720cc38b125924` → `sha256:f79213e8aaa04e8698167789145aaff7c6ddd182ef62f175b6ae75da881111fb`
+- `tcia:cptac-ccrcc` — The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection (CPTAC-CCRCC)
+  - `/provenance/raw_hash`: `sha256:b3dde6b696efdedf51ef8f4d193c36f2a222e5f54ac0a4a28c895be2c3190592` → `sha256:69401d01c2c80330b65009edf41d46a4828be91f90727d0665ea87cbdcdfef14`
+- `tcia:cptac-cm` — The Clinical Proteomic Tumor Analysis Consortium Cutaneous Melanoma Collection (CPTAC-CM)
+  - `/conditions`: `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "melanoma", "mesh_id": "D008545"}, {"label": "Cutaneous M…` → `[{"label": "brain neoplasms", "mesh_id": "D001932"}, {"label": "melanoma", "mesh_id": "D008545"}]`
+  - `/countries`: `["US"]` → `[]`
+  - `/keywords`: `["abdomen", "brain", "chest", "chestabdomen", "chestabdpelvis", "pelvis", "wholebody"]` → `["abdomen", "abdomenpelvis", "brain", "chest", "chestabdomen", "chestabdpelvis", "head", "neck", "neckchestabdome", "nec…`
+  - `/population`: `Subjects from the CPTAC Cutaneous Melanoma cohort` → `null`
+  - `/provenance/enrichment/fields/conditions`: `llm` → `rules`
+  - `/provenance/enrichment/fields/countries`: `llm` → `null`
+  - `/provenance/enrichment/fields/population`: `llm` → `null`
+  - `/provenance/enrichment/fields/summary`: `llm` → `null`
+  - `/provenance/enrichment/method`: `rules+llm` → `rules`
+  - `/provenance/enrichment/model`: `opus` → `null`
+  - … and 5 more
+- `tcia:cptac-coad` — The Clinical Proteomic Tumor Analysis Consortium Colon Adenocarcinoma Collection (CPTAC-COAD)
+  - `/provenance/raw_hash`: `sha256:119b3490c20d607181e6b97ad5c21cbb77acd5e4d89222b4d0f7f2a45d4edb63` → `sha256:59d89644d6c73bbf704a6b191a9add3c6e13dacfb05beae29056e52ea810b686`
+- `tcia:cptac-gbm` — The Clinical Proteomic Tumor Analysis Consortium Glioblastoma Multiforme Collection (CPTAC-GBM)
+  - `/provenance/raw_hash`: `sha256:93441f2a473ff694a57da29d96e3ab127f87f48fd3981a5015d32c436c6719e9` → `sha256:e90b4228b91fb48073725544c506379dc05bb5f18363103ca29dc61e677a141e`
+  - `/version`: `16` → `17`
+- `tcia:cptac-hnscc` — The Clinical Proteomic Tumor Analysis Consortium Head and Neck Squamous Cell Carcinoma Collection (CPTAC-HNSCC)
+  - `/provenance/raw_hash`: `sha256:9c96bf1b4bacd614c3244d8feda29416609c8e5117365d712a9a4fce4dec281a` → `sha256:fea5d018e5d246f16093e283dca629a828cdfb3aa143dd47323738fa0159d99e`
+- `tcia:cptac-lscc` — The Clinical Proteomic Tumor Analysis Consortium Lung Squamous Cell Carcinoma Collection (CPTAC-LSCC)
+  - `/provenance/raw_hash`: `sha256:9cfb81bf2cef39ae0ab92b6848a461f7c28390a3d5cfac85d160044831ab9b14` → `sha256:026f548aa21c9fd044c091bd6f2a1197806da515c48b2a5de2c40d2cffc333fb`
+- `tcia:cptac-luad` — The Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma Collection (CPTAC-LUAD)
+  - `/provenance/raw_hash`: `sha256:f0296995615e1a0e2fd4f4a0f2d4283c0fd119da0eb52451537642003a53d650` → `sha256:c8baf22c526ad4501a4e03ab633fa8f04844f30b3088d2117385dd578577e704`
+- `tcia:cptac-ov` — The Clinical Proteomic Tumor Analysis Consortium Ovarian Serous Cystadenocarcinoma Collection (CPTAC-OV)
+  - `/provenance/raw_hash`: `sha256:28f4223a5abefc5b770aa8a1248fead2f6948f02e617dd552f203e2e788ea5ad` → `sha256:9ee22ad37687a7e6e19f0e6134c6e5cc5258cfeb1ea86b74d03afd9dde110c1e`
+  - `/version`: `3` → `1`
+- `tcia:cptac-pda` — The Clinical Proteomic Tumor Analysis Consortium Pancreatic Ductal Adenocarcinoma Collection (CPTAC-PDA)
+  - `/provenance/raw_hash`: `sha256:09adc4a883f26fc6547556a863490cf42eb2b0f52925cbe2eb834fd99d8b27df` → `sha256:b9c4bb7e6e29467e8698520e83f4d419908325751c16be80897e78729577e4ee`
+- `tcia:cptac-sar` — The Clinical Proteomic Tumor Analysis Consortium Sarcomas Collection (CPTAC-SAR)
+  - `/provenance/raw_hash`: `sha256:af332a708b0d2ac92db871ac8e3e70d2a84c4b8277c61f5affe67a943575a3cb` → `sha256:faf10d819a0779b780b1d9afbdffebaee3d981bb6d7386862cd2f09e471d3d51`
+- `tcia:cptac-stad` — The Clinical Proteomic Tumor Analysis Consortium Stomach Adenocarcinoma Collection (CPTAC-STAD)
+  - `/provenance/raw_hash`: `sha256:8cea301144c490f2307c7f300828e270216dae9070160e342369ad3a9f9bd974` → `sha256:3d13f198db09db9a1da88bde36df06bea9b6ba23b962e4e82af4f19af7817fb9`
+- … and 161 more
 
 ## Enrichment
 
-- backend: `claude_cli`
-- model: `opus`
-- calls: 4
-- cache_hits: 2626
-- guard_drops: 2084
-- failures: 0
-- record_errors: 0
+- backend: `none`
+- model: `none`
+- calls: 34
+- cache_hits: 2530
+- guard_drops: 2013
+- failures: 34
+- record_errors: 34
 
-## Validation warnings: 107
+## Validation warnings: 141

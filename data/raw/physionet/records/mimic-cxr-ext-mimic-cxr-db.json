@@ -1,0 +1,39 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-cxr-ext-mimic-cxr-db",
+  "payload": {
+    "abstract": "<p>MIMIC-CXR-DB is a relational clinical database comprising 146,333 chest radiographs linked to hospital admissions, designed to support research at the intersection of electronic health records (EHRs) and chest radiography. The database integrates hospital admissions data, demographic characteristics, diagnoses, laboratory measurements, radiology metadata, radiographic findings, and discharge documentation. It is derived primarily from MIMIC-IV and MIMIC-CXR-JPG, enabling admission-level and imaging-based multimodal analyses. Radiographic findings are derived from chest X-ray reports in the MIMIC-CXR-JPG dataset and include standardized indicators of common thoracic conditions such as atelectasis, cardiomegaly, consolidation, edema, pneumonia, pneumothorax, and pleural abnormalities, alongside detailed DICOM-derived imaging metadata. Laboratory data are normalized using dictionary tables to enable consistent interpretation of test results across admissions. Clinical findings from free-text radiology and discharge reports are extracted as triples using Named Entity Recognition and Ontology-Based Entity Linking and represented in two dedicated tables to improve the discoverability of clinical insights. All data are de-identified and derived from the MIMIC ecosystem under established privacy and data-access requirements. By providing admission-level linkage between clinical variables and imaging studies, MIMIC-CXR-DB enables reproducible research in clinical epidemiology, radiology, and machine learning, particularly for the development and evaluation of models that combine electronic health records with medical imaging.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 72763359,
+    "core_doi": "10.13026/pmv9-jd43",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 493247493,
+    "public_project_uuid": "c327d705-6321-437b-bcb4-ca517af00831",
+    "publish_date": "2026-10-01",
+    "resource_type": "Database",
+    "short_description": "MIMIC-CXR-DB is a de-identified database linking EHR data with chest X-ray metadata and structured clinical findings. It supports multimodal research by integrating imaging, laboratory, diagnostic, and ontology-linked information.",
+    "slug": "mimic-cxr-ext-mimic-cxr-db",
+    "source_url": "https://physionet.org/content/mimic-cxr-ext-mimic-cxr-db/1.0/",
+    "title": "MIMIC-CXR-Ext-MIMIC-CXR-DB: Linking MIMIC-IV Chest Radiographs with Rich and Harmonized Clinical Context",
+    "topics": [
+      "clinical findings",
+      "mimic-iv",
+      "multimodal research",
+      "ehr integration",
+      "chest x-ray imaging",
+      "ontology-based linking"
+    ],
+    "version": "1.0",
+    "version_doi": "10.13026/gy0s-e371"
+  },
+  "source": "physionet"
+}

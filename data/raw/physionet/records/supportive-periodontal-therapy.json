@@ -1,0 +1,49 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "supportive-periodontal-therapy",
+  "payload": {
+    "abstract": "<p>This dataset contains longitudinal clinical data from 883 patients who received supportive periodontal therapy (SPT) at the Medi School of Dental Hygiene, Bern, Switzerland, 1985-2011. It covers 11,842 SPT visits, each recording the teeth present, the sites bleeding on probing, the sites in each residual probing depth (PPD) category, and the time since the preceding visit. Patient-level variables comprise age, sex, smoking status, medical history, disease severity at the initial examination, and findings before and after active therapy.</p>\n<p>The data were collected during routine care and assembled to address questions maintenance protocols answer only loosely, beginning with how long the interval between visits should be. They supported analyses of patient compliance with scheduled visits and of bleeding on probing in relation to smoking status, and the derivation and validation of an algorithm, now in clinical use, that computes the interval to the next visit from a patient's residual probing depth profile.</p>\n<p>Probing depths were recorded at six sites per tooth and bleeding on probing at four. Sites of 0 to 3 mm were not recorded and depths of 8 mm or more were not distinguished from 7 mm. Because intervals were assigned from bleeding scores and disease severity rather than at random, comparisons of interval length with outcome are confounded by indication. Every manual edit made during data preparation is documented visit by visit in a separate file, and scripts in R and Python reproduce the algorithm and the published stability thresholds from these files.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 471952,
+    "core_doi": "10.13026/a9x5-j285",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International Public License"
+    },
+    "main_storage_size": 2793823,
+    "public_project_uuid": "9fd6de5a-d85d-4f49-81e7-e10eb0d6dab3",
+    "publish_date": "2026-10-05",
+    "resource_type": "Database",
+    "short_description": "Longitudinal clinical data from 883 patients over 11,842 supportive periodontal therapy visits, Bern, Switzerland, 1985-2011, with the residual probing depth algorithm that computes the interval to the next visit.",
+    "slug": "supportive-periodontal-therapy",
+    "source_url": "https://physionet.org/content/supportive-periodontal-therapy/1.0.0/",
+    "title": "Supportive Periodontal Therapy Clinical Examination Data",
+    "topics": [
+      "patient compliance",
+      "recall interval",
+      "retrospective cohort",
+      "electronic health records",
+      "dental hygiene",
+      "prediction algorithm",
+      "smoking",
+      "periodontal maintenance",
+      "switzerland",
+      "periodontology",
+      "bleeding on probing",
+      "supportive periodontal therapy",
+      "probing depth",
+      "clinical decision support",
+      "periodontitis",
+      "oral health",
+      "tooth loss",
+      "longitudinal study"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/cn9b-2632"
+  },
+  "source": "physionet"
+}

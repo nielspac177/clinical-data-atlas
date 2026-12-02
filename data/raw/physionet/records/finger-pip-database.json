@@ -1,0 +1,30 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "finger-pip-database",
+  "payload": {
+    "abstract": "<p>A new dataset comprising signals from non-invasive biomedical sensors is used to compare the temporal performance of these sensors,including a novel hybrid sensor combining a force-sensing resistor (FSR) and a piezoelectric (PZT) sensor,as well as a photoplethysmography (PPG) sensor, and an electrocardiogram (ECG) sensor.The availability of such a dataset provides a repository for future researchers to study and develop multi-source biomedical models. The data recorded contains ECG, PPG, FSR, and PZT signals for each participant sampled at 10 kHz, which are typically between 1.5 and 12.5 minutes. Approach: The three sets of signals from 24 participants are recorded and processed. Results: The PZT sensor has a lower bandwidth than the FSR sensor but responds more quickly to changes in finger blood volume.The PPG reacts the slowest to blood volume changes in the finger, but is the least susceptible to noise among the three sensors. Significance: While the temporal attributes from the three sensors differ, these differences can be quantified and compensated using fixed phases,typically in a multi-source blood-estimation mode.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 3993492213,
+    "core_doi": "10.13026/ehmy-z007",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Open Data Commons Attribution License v1.0"
+    },
+    "main_storage_size": 4120364710,
+    "public_project_uuid": "ed07b4a2-b2a6-4742-91f6-99eaeaa851cd",
+    "publish_date": "2026-11-25",
+    "resource_type": "Database",
+    "short_description": "This study used non-invasive ECG, PPG, FSR, and PZT finger recordings from healthy adult volunteers to investigate pulse arrival time, pulse transit time, pulse wave velocity, and dicrotic notch detection. The data was sampled at 10 kHz.",
+    "slug": "finger-pip-database",
+    "source_url": "https://physionet.org/content/finger-pip-database/1.0.0/",
+    "title": "Finger - PIP Database: Signals from Novel Biomedical FSR",
+    "topics": [],
+    "version": "1.0.0",
+    "version_doi": "10.13026/fmh5-3812"
+  },
+  "source": "physionet"
+}

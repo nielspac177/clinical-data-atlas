@@ -10,7 +10,7 @@
   "native_id": "Spinal-Multiple-Myeloma-SEG",
   "payload": {
     "datacite": {
-      "citationCount": 0,
+      "citationCount": 2,
       "container": {},
       "contentUrl": null,
       "contributors": [],
@@ -115,7 +115,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-03-27",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This dataset consists of dual-energy low-dose CT scans from 67 patients diagnosed with multiple myeloma, with a total of 72 scans. The dataset includes conventional CT images, virtual monoenergetic images (at 40, 80, and 120 keV), calcium-suppressed images (with suppression indices of 25, 50, 75, and 100), as well as segmentation masks of vertebrae (including vertebra type classification) and multiple myeloma lesions in the spine. In total, the dataset contains 576 image series comprising 564,464 axial slices. \n\nIn addition to image data, the dataset provides supporting non-image information, including basic demographic details of patients (mean age 66 years, range 48–85; 36% female) and their clinical data related to disease progression. \n\nThis dataset holds substantial promise for advancing and objectively evaluating Computer-Aided Detection and Diagnostic systems, particularly those based on machine learning and artificial intelligence. ",
@@ -125,18 +130,22 @@
       ],
       "doi": "10.7937/k4qv-hh78",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "NIfTI",
+        "TSV"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
         {
           "identifier": "Spinal-Multiple-Myeloma-SEG",
-          "identifierType": "TCIA Shortname"
+          "identifierType": "TCIA Short Name"
         }
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 2,
+      "metadataVersion": 7,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2026,
@@ -160,7 +169,41 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Bone"
+        },
+        {
+          "subject": "Bone Marrow"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Lumbar Region of Vertebral Column"
+        },
+        {
+          "subject": "Multiple Myeloma"
+        },
+        {
+          "subject": "Other"
+        },
+        {
+          "subject": "Radiology Images"
+        },
+        {
+          "subject": "Thoracic Region of Vertebral Column"
+        },
+        {
+          "subject": "Vertebral Column"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -180,12 +223,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2026-03-27T19:46:10Z",
+      "updated": "2026-11-12T21:02:22Z",
       "url": "https://www.cancerimagingarchive.net/collection/Spinal-Multiple-Myeloma-SEG",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 2441
+      "viewCount": 3616
     },
     "nbia": {
       "body_parts": [

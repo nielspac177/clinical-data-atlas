@@ -69,7 +69,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2023-08-31",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "We introduce a new AI-ready computational pathology dataset containing restained and co-registered digitized images from eight head-and-neck squamous cell carcinoma patients. Specifically, the same tumor sections were stained with the expensive multiplex immunofluorescence (mIF) assay first and then restained with cheaper multiplex immunohistochemistry (mIHC). This is a first public dataset that demonstrates the equivalence of these two staining methods which in turn allows several use cases; due to the equivalence, our cheaper mIHC staining protocol can offset the need for expensive mIF staining/scanning which requires highly skilled lab technicians. As opposed to subjective and error-prone immune cell annotations from individual pathologists (disagreement &gt; 50%) to drive SOTA deep learning approaches, this dataset provides objective immune and tumor cell annotations via mIF/mIHC restaining for more reproducible and accurate characterization of tumor immune microenvironment (e.g. for immunotherapy). We demonstrate the effectiveness of this dataset in three use cases: (1) IHC quantification of CD3/CD8 tumor-infiltrating lymphocytes via style transfer, (2) virtual translation of cheap mIHC stains to more expensive mIF stains, and (3) virtual tumor/immune cellular phenotyping on standard hematoxylin images.",
@@ -79,7 +84,9 @@
       ],
       "doi": "10.7937/tcia.2020.t90f-wb82",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "PNG"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -90,7 +97,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 5,
+      "metadataVersion": 9,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2023,
@@ -114,7 +121,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Craniocervical Region"
+        },
+        {
+          "subject": "Head"
+        },
+        {
+          "subject": "Head and Neck Cancer"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Neck"
+        },
+        {
+          "subject": "Pathology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -130,12 +156,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:17Z",
+      "updated": "2026-11-12T20:55:23Z",
       "url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
       "version": "2",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 2561
+      "viewCount": 2908
     },
     "nbia": null
   },

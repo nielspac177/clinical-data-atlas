@@ -1,0 +1,36 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-dischargebench",
+  "payload": {
+    "abstract": "<p><strong>MIMIC-IV-Ext-DischargeBench</strong> is a derived dataset of 320 curated hospitalization cases (v1.0.0) built from MIMIC-IV (v3.1) and MIMIC-IV-Note (v2.2). Each case is a structured patient profile drawn from the discharge documentation of a single hospitalization, covering diagnoses, medications, follow-up instructions, and post-discharge care plans. Cases were sampled from adult patients evenly across 16 diagnostic chapters, which combine matching ICD-9 and ICD-10 chapters into a single version-neutral grouping. Profiles were extracted from the structured tables and discharge notes with a large language model and manually reviewed against the source notes. Each case is paired with simulated-patient traits (personality, education level, health literacy, and medical-history recall). The dataset was developed for DischargeBench, a framework that simulates conversations in which an LLM educator explains discharge instructions to a simulated patient. The release also includes the complete simulation records of eight closed- and open-source models (GPT-5.5, GPT-5.4-mini, GPT-5.4-nano, Llama-3.3-70B-Instruct, Qwen3-32B, Qwen3-4B, MedGemma-27b-text-it, and MedGemma-4b-it), each run five times on every case. The simulation code and prompts are publicly available on the DischargeBench GitHub repository.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 81188707,
+    "core_doi": "10.13026/vnj3-jm35",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 328583927,
+    "public_project_uuid": "a56ea254-4d8a-4e24-a9df-f35965507db7",
+    "publish_date": "2026-10-29",
+    "resource_type": "Database",
+    "short_description": "MIMIC-IV-Ext-DischargeBench is a dataset for pre-deployment evaluation of LLM discharge educators through patient simulation. This contains seed files (demographics, extracted medical profiles) and the simulation logs from the paper.",
+    "slug": "mimic-iv-ext-dischargebench",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-dischargebench/1.0.0/",
+    "title": "MIMIC-IV-Ext-DischargeBench: Dataset for Pre-Deployment Evaluation of LLM Discharge Educators through Patient Simulation",
+    "topics": [
+      "patient education",
+      "discharge education",
+      "simulation benchmark"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/0tf4-ny14"
+  },
+  "source": "physionet"
+}

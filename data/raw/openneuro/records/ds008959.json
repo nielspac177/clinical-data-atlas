@@ -1,0 +1,90 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008959",
+  "payload": {
+    "created": "2026-10-19T07:58:27.802Z",
+    "id": "ds008959",
+    "latestSnapshot": {
+      "created": "2026-11-03T09:53:39.000Z",
+      "description": {
+        "Authors": [
+          "Perrine Porte",
+          "Alexis Robin",
+          "Flore Boscher",
+          "Childéric Dezier",
+          "Dorian Goueytes",
+          "Shiva Mahdian",
+          "Dominique Hoffmann",
+          "Philippe Kahane",
+          "Lorella Minotti",
+          "Michael Pereira",
+          "Jeanne Caron-Guyon",
+          "Louise Goupil",
+          "Nathan Faivre"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008959.v1.0.1",
+        "Funding": [
+          "ERC VOLTA 101125379"
+        ],
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "MetaMosquito",
+        "ReferencesAndLinks": null
+      },
+      "readme": "# MetaMosquito\n\nPorte, P., Robin, A., Boscher, F., Dezier, C., Goueytes, D., Mahdian, S., Hoffmann, D., Kahane, P., Minotti, L., Pereira, M., Caron-Guyon, J., Goupil, L., and Faivre, N. \nSupramodal Coding of Detection and Confidence in the Human Cortex\n\n## Overview\n\nThe goal of this project is to investigate whether detection and confidence processes rely on shared or separate neural markers across sensory modalities.\n\nTo this end, in a **preregistered experiment** (https://osf.io/cfdvq/overview), patients with drug-resistant focal epilepsy performed an **audiovisual detection task at unimodal near-threshold intensity** where they needed to indicate if a stimulus was present or absent, irrespective of the modality of presentation, before reporting their confidence. \n\nAll analysis scripts are available here: https://gitlab.com/nfaivre/bimodal_confidence_seeg_public\n\n## Description of the dataset\n\nThis dataset contains the high-gamma activity of the patients while performing the main task. Data are sampled at 512Hz and segmented into epochs: locked on the onset of the stimulus (files ending with epochs_visual_stim_AV_stim_audio_stim_catch_trials_final) and locked on the detection answer (files ending with epochs_response_final)\nData were preprocessed to remove channels and trials with artefacts.\n\n\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "ieeg"
+        ],
+        "secondaryModalities": [],
+        "sessions": [
+          "01"
+        ],
+        "size": 305488,
+        "subjects": [
+          "03",
+          "04",
+          "08",
+          "11",
+          "12",
+          "06",
+          "01",
+          "10"
+        ],
+        "tasks": [],
+        "totalFiles": 45
+      },
+      "tag": "1.0.1"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "Pharmacology Untractable Epilepsy",
+      "grantFunderName": "ERC Volta",
+      "modalities": [
+        "ieeg"
+      ],
+      "species": "Human",
+      "studyDesign": "Perceptual detection task with confidence ratings",
+      "studyDomain": "Metacognition, multisensory perception",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-10-19T09:07:25.252Z"
+  },
+  "source": "openneuro"
+}

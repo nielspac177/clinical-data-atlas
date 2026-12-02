@@ -99,7 +99,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-09-23",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This data set includes low-dose whole body CT images and tissue segmentations of thirty healthy adult research participants who underwent PET/CT imaging on the uEXPLORER total-body PET/CT system at UC Davis. Participants included in this study were healthy adults, 18 years of age or older, who were able to provide informed written consent. The participants' age, gender, weight, height, and body mass index are also provided.\nFifteen participants underwent PET/CT imaging at three timepoints during a 3-hour period (0 minutes, 90 minutes, and 180 minutes) after PET radiotracer injection, while the remaining 15 participants were imaged at six timepoints during a 12-hour period (additionally at 360 minutes, 540 minutes, and 720 minutes). The imaging timepoint is indicated in the Series Description DICOM tag, with a value of either 'dyn', '90min', '3hr', '6hr', '9hr', or '12hr', corresponding to the delay after PET tracer injection. CT images were acquired immediately before PET image acquisition. Currently, only CT images are included in the data set from either three or six timepoints. The tissue segmentations include 37 tissues consisting of 13 abdominal organs, 20 different bones, subcutaneous and visceral fat, skeletal and psoas muscle. Segmentations were automatically generated using MOOSE, an AI segmentation tool for whole body data. The segmentations are provided in NIFTI format and may need to be re-oriented to correctly match the CT image data in DICOM format.",
@@ -109,7 +114,12 @@
       ],
       "doi": "10.7937/nc7z-4f76",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "NIfTI",
+        "XLSX",
+        "ZIP"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -120,7 +130,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 14,
+      "metadataVersion": 19,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2023,
@@ -158,7 +168,29 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Healthy Subject"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Non-Cancer"
+        },
+        {
+          "subject": "Other"
+        },
+        {
+          "subject": "Radiology Images"
+        },
+        {
+          "subject": "Whole body"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -178,12 +210,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-12-17T18:59:31Z",
+      "updated": "2026-11-12T20:54:54Z",
       "url": "https://www.cancerimagingarchive.net/collection/healthy-total-body-cts/",
-      "version": "2",
+      "version": "3",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 12137
+      "viewCount": 15071
     },
     "nbia": null
   },

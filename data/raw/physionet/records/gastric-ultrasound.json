@@ -1,0 +1,40 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "gastric-ultrasound",
+  "payload": {
+    "abstract": "<p>Point-of-care gastric ultrasound is used before anaesthesia to judge whether the stomach is empty, holds clear fluid, or holds solid content, the last being the finding that most changes airway management. Work on automated interpretation has been limited by a lack of openly available data.</p>\n<p>This dataset contains 720 gastric ultrasound acquisitions from 30 fasted healthy adult volunteers. Each volunteer was imaged in four gastric states &mdash; fasted, after 250 mL of water, early after a solid meal, and late after that meal &mdash; in both the supine and right lateral decubitus positions. Each of the eight state-position combinations yielded one still image and two five-second cine loops, giving 240 stills and 480 loops. All imaging was performed by one operator on a single curvilinear system.</p>\n<p>Gastric content was set by the study protocol rather than judged from the image, so every acquisition carries a protocol-derived state label. Cine loops are released in full. Every frame is cropped to the acoustic sector, which removes the acquisition date and time, the session code, the manufacturer and hospital logos, the depth scale, and the operator's on-screen annotation. Machine settings and the timing of each acquisition relative to ingestion are provided as tabular files; participant demographics are reported in aggregate only.</p>\n<p>A future version will add gastric state labels assigned independently by experienced operators reading the images blind.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 1274711215,
+    "core_doi": "10.13026/mrdv-dk47",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International Public License"
+    },
+    "main_storage_size": 1275627524,
+    "public_project_uuid": "c57a519e-9de9-4624-852a-ee0a4c6711d6",
+    "publish_date": "2026-11-17",
+    "resource_type": "Database",
+    "short_description": "720 gastric ultrasound acquisitions from 30 healthy volunteers, imaged in four controlled gastric states in both the supine and right lateral decubitus positions, with protocol-derived state labels.",
+    "slug": "gastric-ultrasound",
+    "source_url": "https://physionet.org/content/gastric-ultrasound/1.0.0/",
+    "title": "Point-of-Care Gastric Ultrasound in Healthy Volunteers: Cine Loops and Still Images Across Four Controlled Gastric Content States",
+    "topics": [
+      "perioperative medicine",
+      "aspiration risk",
+      "image classification",
+      "cine loop",
+      "healthy volunteers",
+      "anaesthesia",
+      "point-of-care ultrasound",
+      "deep learning",
+      "gastric ultrasound"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/xpj0-mv11"
+  },
+  "source": "physionet"
+}

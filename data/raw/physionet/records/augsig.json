@@ -1,0 +1,38 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "augsig",
+  "payload": {
+    "abstract": "<p><span>The augsig package is a modular and extensible Python library for physiological signal augmentation. It provides a set of physiologically consistent augmentation methods for biomedical signals, designed to enhance data diversity, improve generalization of machine learning models, and support controlled signal-level experiments. Its NumPy-based implementation focuses on reproducibility, signal morphology preservation, and extensibility. Augmentation methods include time warping, amplitude modulation and drift, noise injection, and artifact simulation. Time warping and amplitude transformations are realized through B&eacute;zier and PCHIP curves, providing smooth, parametric deformations with mathematically guaranteed monotonicity. Each augmentation method exposes multiple configurable parameters, offering fine-grained control over the nature and degree of signal distortion. A multi-recipe pipeline architecture enables arbitrary combinations of transforms to be composed in a single call, supporting diverse augmentation strategies from simple single-transform perturbations to complex compound distortions.</span></p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 27182,
+    "core_doi": "10.13026/znjp-c333",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "The 3-Clause BSD License"
+    },
+    "main_storage_size": 82468,
+    "public_project_uuid": "25706233-8bed-4621-ae57-539f2fafb48e",
+    "publish_date": "2026-10-06",
+    "resource_type": "Software",
+    "short_description": "The augsig package augments physiological signals such as PPG and ECG. It provides noise injection, time warping, amplitude modulation and drift, burst artifacts, low-frequency noise, sinusoidal interference, temporal flip, and amplitude inversion.",
+    "slug": "augsig",
+    "source_url": "https://physionet.org/content/augsig/0.2.0/",
+    "title": "augsig: A Python Package for Physiological Signal Augmentation",
+    "topics": [
+      "amplitude drift",
+      "artifact simulation",
+      "signal augmentation",
+      "noise injection",
+      "physiological signal processing",
+      "time warping",
+      "amplitude modulation"
+    ],
+    "version": "0.2.0",
+    "version_doi": "10.13026/5qr1-ka61"
+  },
+  "source": "physionet"
+}

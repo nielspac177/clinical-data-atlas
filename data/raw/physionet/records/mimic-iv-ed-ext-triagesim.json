@@ -1,0 +1,42 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ed-ext-triagesim",
+  "payload": {
+    "abstract": "<p>Research on emergency department triage is largely restricted to structured electronic health records, because real nurse-patient triage conversations cannot be recorded and shared. We developed TriageSim, a framework that simulates persona-conditioned triage conversations from structured records, and use it with a larger seed set and open-weight models to build MIMIC-IV-ED-Ext-TriageSim: 31,761 simulated English nurse-patient triage dialogues grounded in 4,883 MIMIC-IV-ED visits sampled evenly across the five Emergency Severity Index (ESI) levels, each labelled with the visit's recorded ESI level. We release the training and development sets (22,238 dialogues) of a patient-level 60/10/30 split; the test set is held private. In TriageSim, three language-model agents interact turn by turn: a dialogue master that holds the visit record, enforces consistency with it and keeps the nurse's triage record; a nurse agent that interviews under the ESI algorithm without seeing the recorded level; and a patient agent that answers from what the patient knows about the visit, without vital signs or diagnoses. Nurse and patient personas combine traits documented in emergency care research, such as English proficiency, health literacy, recall, symptom reporting, disclosure, questioning style and workload. Simulations ran locally with three open-weight models (Qwen3.6, Gemma 4 and Nemotron 3 Nano). Patient speech carries filled pauses, repetitions and cut-off words at the persona's disfluency level. Dialogues carry both personas and the nurse's triage record. The corpus supports sequential clinical triage, spoken dialogue modelling, disfluency detection and generation, clinical information extraction, and speech synthesis and recognition research. Audio will follow in a future version.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 13478390,
+    "core_doi": "10.13026/p022-k130",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 69939536,
+    "public_project_uuid": "6abfd1df-d478-4638-92f4-063265fcdf2e",
+    "publish_date": "2026-11-20",
+    "resource_type": "Database",
+    "short_description": "A large-scale corpus of simulated nurse-patient emergency triage dialogues, each grounded in a real MIMIC-IV-ED visit and labelled with its recorded Emergency Severity Index (ESI) level.",
+    "slug": "mimic-iv-ed-ext-triagesim",
+    "source_url": "https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/",
+    "title": "MIMIC-IV-ED-Ext-TriageSim: A Dataset of Simulated Nurse-Patient Emergency Triage Dialogues Grounded in MIMIC-IV-ED Visits",
+    "topics": [
+      "ed conversations",
+      "triage dialogues",
+      "ed triage",
+      "mimic-iv",
+      "ed dialogues",
+      "nurse-patient conversations",
+      "clinical triage",
+      "triage conversations",
+      "emergency department"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/2ktg-rn93"
+  },
+  "source": "physionet"
+}

@@ -269,7 +269,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2025-06-09",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This collection introduces an open-source, anthropomorphic phantom-based dataset of CT scans for developing harmonization methods for deep learning based models. The phantom mimics human anatomy, allowing repeated scans without radiation delivery to real patients and isolating scanner effects by removing inter- and intra-patient variations. The dataset includes 268 image series from 13 scanners, 4 manufacturers, and 8 institutions, repeated 18-30 times at a 10 mGy dose using a harmonized protocol. An additional 1,378 image series were acquired with the same 13 scanners and  harmonized protocol but including additional acquisition doses. The presented phantom scans consist of three compartments from thorax, liver and test patterns. The 3D-printed liver includes three types of abnormal regions of interest, including two cysts, a metastasis, and a hemangioma, with ground truth segmentation masks that could be used for classification and segmentation.",
@@ -279,7 +284,9 @@
       ],
       "doi": "10.7937/m0pb-bh69",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -290,7 +297,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 1,
+      "metadataVersion": 5,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2025,
@@ -314,7 +321,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Hemangioma"
+        },
+        {
+          "subject": "Hepatic Cyst"
+        },
+        {
+          "subject": "Liver"
+        },
+        {
+          "subject": "Metastatic disease"
+        },
+        {
+          "subject": "Physical Phantom"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -329,12 +355,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:05Z",
+      "updated": "2026-11-20T17:32:40Z",
       "url": "https://www.cancerimagingarchive.net/collection/ct4harmonization-multicentric/",
-      "version": "1",
+      "version": "2",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 2371
+      "viewCount": 2743
     },
     "nbia": {
       "body_parts": [

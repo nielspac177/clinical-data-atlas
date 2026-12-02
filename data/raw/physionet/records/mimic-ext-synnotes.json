@@ -1,0 +1,40 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-ext-synnotes",
+  "payload": {
+    "abstract": "<p>MIMIC-III and MIMIC-IV are foundational resources for clinical NLP, but their scale is modest relative to the data volumes needed to train language models. Building on recent advances in synthetic data generation through LLM-based rephrasing, we construct <strong>MIMIC-Ext-SynNotes</strong> by rephrasing all clinical notes from MIMIC-III/IV with five open-weight LLMs. The release comprises eight synthetic corpora totalling <strong>13.7B words</strong>, roughly a tenfold expansion of the free text in MIMIC. An accompanying peer-reviewed study evaluates the corpus through intrinsic similarity analysis, downstream clinical NLP tasks, fairness assessment, LLM-based fact-checking, and human error analysis. It finds that the synthetic notes preserve core clinical information and predictive utility for coarse-grained tasks but lose fine-grained detail &mdash; a loss largely mitigated by rephrasing in chunks rather than whole notes. We release the resource to support research in clinical language modeling, synthetic data generation, and domain adaptation for healthcare LLMs.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 26767908067,
+    "core_doi": "10.13026/y0x0-6880",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 26773935806,
+    "public_project_uuid": "6e1da870-729c-46e8-927d-5d2c2bf6ea63",
+    "publish_date": "2026-10-05",
+    "resource_type": "Database",
+    "short_description": "Large-scale synthetic clinical notes, produced by rephrasing all MIMIC-III and MIMIC-IV with open-weight LLMs to support clinical language model development.",
+    "slug": "mimic-ext-synnotes",
+    "source_url": "https://physionet.org/content/mimic-ext-synnotes/1.0/",
+    "title": "MIMIC-Ext-SynNotes: Large-Scale Synthetic Clinical Notes via Rephrasing MIMIC-III/IV with LLMs",
+    "topics": [
+      "large language models",
+      "synthetic data",
+      "pretraining",
+      "natural language processing",
+      "clinical notes",
+      "data augmentation",
+      "mimic"
+    ],
+    "version": "1.0",
+    "version_doi": "10.13026/f6se-e243"
+  },
+  "source": "physionet"
+}

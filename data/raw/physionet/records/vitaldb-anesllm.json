@@ -1,0 +1,34 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "vitaldb-anesllm",
+  "payload": {
+    "abstract": "<p>AnesLLM is a dataset of real intraoperative anaesthetic decisions derived from VitalDB, an open database of high-resolution recordings from non-cardiac surgery at Seoul National University Hospital. It contains 84 813 decision windows from 3168 anaesthetic cases. Each window is anchored at a decision point and contains only information recorded before it: patient and surgical data, the last preoperative value of 34 laboratory tests, 10 min of vital signs as time series, drug concentrations and ventilatory parameters at the decision point, and a 20-min history of previous actions (280 fields in total). The label is the action actually taken by the anaesthetist, detected automatically from infusion-pump changes: increase or reduce hypnotic, increase or reduce opioid, or no action. Because more than one action is often acceptable, each window also includes the two actions most frequently chosen by the cohort&rsquo;s anaesthetists in similar clinical states (consensus actions), with their estimated probabilities; vasopressor may appear as an additional, investigator-defined consensus option. Cases are assigned to training (2994), development (25) and test (149) partitions at case level, and the test partition is stratified by case difficulty. The release includes a data dictionary, a partition manifest, a datasheet, machine-readable audit reports (integrity, information leakage, plausibility, drift, missingness and k-anonymity) and command-line utilities to filter windows, convert them to tables or text clinical cases, and verify the integrity of the download. AnesLLM is intended to evaluate any artificial intelligence system on choosing the next action at a specific moment of a real anaesthetic.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 78534769,
+    "core_doi": "10.13026/4xz3-mg81",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International Public License"
+    },
+    "main_storage_size": 996434913,
+    "public_project_uuid": "dc78d5df-6732-4428-9f6e-4c693599e077",
+    "publish_date": "2026-11-20",
+    "resource_type": "Database",
+    "short_description": "Real intraoperative anaesthetic decisions derived from VitalDB, each with the pre-decision patient state, the action taken and two consensus actions, for evaluating AI systems on choosing the next action.",
+    "slug": "vitaldb-anesllm",
+    "source_url": "https://physionet.org/content/vitaldb-anesllm/1.0/",
+    "title": "VitalDB - AnesLLM: a dataset and benchmark based on real intraoperative anaesthetic decisions",
+    "topics": [
+      "anaesthesia",
+      "benchmark",
+      "vital"
+    ],
+    "version": "1.0",
+    "version_doi": "10.13026/yexv-rf10"
+  },
+  "source": "physionet"
+}

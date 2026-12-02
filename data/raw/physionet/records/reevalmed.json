@@ -1,0 +1,32 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "reevalmed",
+  "payload": {
+    "abstract": "<p>Automatically generated radiology reports often receive high scores from existing evaluation metrics but fail to earn clinicians' trust. This gap reveals fundamental flaws in how current metrics assess the quality of generated reports. We rethink the design and evaluation of these metrics and propose a clinically grounded Meta-Evaluation framework. We define clinically grounded criteria spanning clinical alignment and key metric capabilities, including discrimination, robustness, and monotonicity. Using a fine-grained dataset of ground truth and rewritten report pairs annotated with error types, clinical significance labels, and explanations, we systematically evaluate existing metrics and reveal their limitations in interpreting clinical semantics, such as failing to distinguish clinically significant errors, over-penalizing harmless variations, and lacking consistency across error severity levels. Our framework offers guidance for building more clinically reliable evaluation methods. The full dataset contains 420 report pairs in total, consisting of 400 main aspect-level pairs and 20 calibration pairs used for monotonicity analysis.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 69650,
+    "core_doi": "10.13026/mey2-h988",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 424049,
+    "public_project_uuid": "fa7ccd29-3a48-4e92-beb8-7788c4b51d77",
+    "publish_date": "2026-10-26",
+    "resource_type": "Database",
+    "short_description": "A curated dataset of paired radiology reports derived from MIMIC-CXR, with controlled clinical rewrites and expert annotations. Designed for meta-evaluation of report evaluation metrics, focusing on clinical significance, error types, and severity.",
+    "slug": "reevalmed",
+    "source_url": "https://physionet.org/content/reevalmed/1.0.0/",
+    "title": "ReEvalMed: Rethinking Medical Report Evaluation by Aligning Metrics with Real-World Clinical Judgment",
+    "topics": [],
+    "version": "1.0.0",
+    "version_doi": "10.13026/esap-z328"
+  },
+  "source": "physionet"
+}

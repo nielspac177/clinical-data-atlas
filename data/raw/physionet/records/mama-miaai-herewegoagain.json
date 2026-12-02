@@ -1,0 +1,30 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mama-miaai-herewegoagain",
+  "payload": {
+    "abstract": "<p>The publicly available MAMA-MIA breast dynamic contrast-enhanced magnetic resonance imaging (MRI) dataset has become an important resource for artificial intelligence (AI) research on breast cancer, particularly for tumor detection and predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC).</p>\n<p>Of all the datasets, only the DUKE subset provides 100 whole-breast tissue masks together with a Breast U-Net AI model capable of automatically generating additional masks. These masks are essential for ensuring consistent preprocessing, a critical prerequisite for reliably analyzing tumors, blood vessels, and fibroglandular tissue (FGT) downstream. Signal i ntensity inhomogeneity is caused by external and local magnetic field non-uniformities that necessitate bias-field correction, which is most effective when applied within the tissue region of interest to avoid confounding factors from background voxels. </p>\n<p>To facilitate reproducible analysis in this field, we are developing and releasing an extended version of the \"MAMA-MIAAI &mdash; Here we go again\" dataset. This dataset includes expert-verified, AI-generated, automated, and manually created whole-breast tissue masks, as well as the corresponding bias-field-corrected DCE-MRI scans. The AI-generated masks were produced using a dedicated 3D U-Net model (MRI_BreastSeg), and N4 bias-field correction was performed using the SimpleITK library. The extended dataset contains 1,506 cases, each including a set of bias-field-corrected DCE-MRI scans and its corresponding breast tissue mask, for a total of 7,868 images and 1,506 automatic masks. All files are stored as 3D NIfTI files. Additionally, we are releasing the 94 manual masks used to train the AI model, along with the AI model itself. The AI model is available via a GitHub repository. This resource lowers the barrier to preprocessing, improves comparability between studies, and enables more robust radiomics and AI research in breast cancer.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 112240060775,
+    "core_doi": "10.13026/nqrx-c106",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License"
+    },
+    "main_storage_size": 161201112450,
+    "public_project_uuid": "a83a5206-ac5d-4ff9-80a5-4ade139d170b",
+    "publish_date": "2026-10-13",
+    "resource_type": "Database",
+    "short_description": "This publicly available, multi-centre dynamic contrast-enhanced (DCE) breast MRI dataset provides harmonised preprocessing, including N4 bias-field correction and whole-breast segmentation, alongside the original images.",
+    "slug": "mama-miaai-herewegoagain",
+    "source_url": "https://physionet.org/content/mama-miaai-herewegoagain/1.0.0/",
+    "title": "MAMA-MIAAI - Here We Go Again: An Extended Breast MRI Dataset with Bias Field Correction and Automated Breast Tissue Segmentation for Radiomics and AI Research",
+    "topics": [],
+    "version": "1.0.0",
+    "version_doi": "10.13026/w6wc-jh81"
+  },
+  "source": "physionet"
+}

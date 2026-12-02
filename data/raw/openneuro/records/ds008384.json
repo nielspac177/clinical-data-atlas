@@ -1,0 +1,96 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008384",
+  "payload": {
+    "created": "2026-07-19T16:48:19.223Z",
+    "id": "ds008384",
+    "latestSnapshot": {
+      "created": "2026-11-04T15:40:58.000Z",
+      "description": {
+        "Authors": [
+          "Liu Mengxing"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008384.v1.0.1",
+        "Funding": null,
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "QUANTUM_4S",
+        "ReferencesAndLinks": null
+      },
+      "readme": "# QUANTUM_4S: 7T fMRI of context inference in a hierarchical decision task\n\n## Overview\nFourteen healthy adults (10 female, aged 20-33 years) performed a hierarchical decision-making task across four fMRI sessions on different days. On each trial, a cloud of colored moving dots (cue) indicated which of two categorization subtasks to perform on a composite face/scene image (probe): face (male vs. female) or scene (city vs. landscape). The mapping between cue attributes (red, yellow, left, right) and subtasks defined four latent task contexts, two based on color and two based on motion. The context changed covertly every 10-20 trials and had to be inferred from feedback. Subjects reported both the subtask answer and the cue attribute they used, so their believed context could be identified on every trial. Color and motion coherence of the cue were varied independently across trials.\n\n## Dataset structure\n- 14 subjects, 4 sessions each (`ses-1` to `ses-4`, numbered in chronological order)\n- per session: 5 runs of the task (`task-Quantum4S`, 40 trials and 430 volumes per run) and one T1-weighted anatomical image\n\n## Acquisition\nGE SIGNA 7T, Magnetic Resonance Research Facility, University of Iowa.\n- Functional: multiband EPI (factor 2), TR = 1712 ms, TE = 20.5 ms, flip angle 60 deg, FoV 220 mm, 2 x 2 x 2 mm voxels, 68 transverse slices\n- Anatomical: MPRAGE, TR = 3600 ms, TE = 3 ms, flip angle 8 deg, FoV 220 mm, 0.70 x 0.43 x 0.43 mm voxels, 220 sagittal slices\n\nAnatomical images are defaced.\n\n## Ethics\nThe study was approved by the University of Iowa Institutional Review Board (IRB No. 202207126). All participants gave written informed consent, including consent for data sharing.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "size": 121292978988,
+        "subjects": [
+          "05",
+          "11",
+          "03",
+          "01",
+          "09",
+          "14",
+          "12",
+          "13",
+          "10",
+          "02",
+          "08",
+          "04",
+          "07",
+          "06"
+        ],
+        "tasks": [
+          "Quantum4S"
+        ],
+        "totalFiles": 679
+      },
+      "tag": "1.0.1"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        33,
+        20,
+        21,
+        24,
+        20,
+        20,
+        25,
+        22,
+        20,
+        27,
+        23,
+        20,
+        21,
+        26
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "",
+      "studyDesign": "",
+      "studyDomain": "",
+      "studyLongitudinal": ""
+    },
+    "publishDate": "2026-10-31T08:21:57.863Z"
+  },
+  "source": "openneuro"
+}

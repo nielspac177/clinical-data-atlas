@@ -8,7 +8,7 @@
     "created": "2025-08-27T02:02:39.651Z",
     "id": "ds006598",
     "latestSnapshot": {
-      "created": "2025-08-27T16:37:28.000Z",
+      "created": "2026-10-08T22:53:39.000Z",
       "description": {
         "Authors": [
           "Zach Ladwig",
@@ -22,16 +22,16 @@
           "Rodrigo M. Braga",
           "Caterina Gratton"
         ],
-        "DatasetDOI": "doi:10.18112/openneuro.ds006598.v1.0.0",
+        "DatasetDOI": "doi:10.18112/openneuro.ds006598.v2.0.1",
         "Funding": null,
-        "HowToAcknowledge": "When using this data, please cite Ladwig et al., Precision fMRI reveals densely interdigitated network patches with conserved motifs in the lateral prefrontal cortex and include the following: 'This data was obtained from the OpenNeuro database. Its accession number is ds006598'",
+        "HowToAcknowledge": "When using this data, please cite Ladwig et al. 2026, Precision fMRI reveals densely interdigitated network patches with conserved motifs in the lateral prefrontal cortex (https://www.cell.com/neuron/fulltext/S0896-6273(26)00280-1) and include the following: 'This data was obtained from the OpenNeuro database. Its accession number is ds006598'",
         "License": "CC0",
         "Name": "PAN: Precision targeting of Association Networks",
         "ReferencesAndLinks": null
       },
-      "readme": "This dataset contains the Precision targeting of Association Networks (PAN) data. Data were collected in 10 individuals over 6-9 separate two-hour scanning sessions. In all sessions, resting-state and task data was collected, totaling approximately 2 hours of resting-state and 6 hours of task-state data per individual. In the first two sessions, T1 data was also collected.\n\nThis data was processed using fMRIPrep 23.2.0, and the MNI-space derivatives as well as AFNI-compatible task timing files are provided here.\n\nDetails of this dataset are more fully described here - Ladwig et al., Precision fMRI reveals densely interdigitated network patches with conserved motifs in the lateral prefrontal cortex - https://www.biorxiv.org/content/10.1101/2025.07.24.666468v1.\n\nProcessing and analysis code is available here - https://www.github.com/GrattonLab/Ladwig-LPFC.\n",
+      "readme": "This dataset contains the Precision targeting of Association Networks (PAN) data. Data were collected in 10 individuals over 6-9 separate scanning sessions. In all sessions, resting-state and task data was collected, totaling approximately 2 hours of resting-state and 6 hours of task-state data per individual. \n\nIn the first two sessions, T1 data was also collected, and in the second two sessions, T2 data was collected. \n\nDetails of this dataset, including descriptions of tasks, are more fully described here - Ladwig et al., Precision fMRI reveals densely interdigitated network patches with conserved motifs in the lateral prefrontal cortex - https://www.cell.com/neuron/fulltext/S0896-6273(26)00280-1.\n\nThe data presented are unprocessed NIFTIs. Task timing files are in the derivatives folder as AFNI .1D files. Future versions of this dataset may include processed CIFTIs. Please reach out if these would be of interest to you.\n\nProcessing and analysis code is available here - https://www.github.com/GrattonLab/Ladwig-LPFC.",
       "summary": {
-        "dataProcessed": true,
+        "dataProcessed": false,
         "modalities": [
           "mri"
         ],
@@ -40,52 +40,52 @@
           "mri_structural"
         ],
         "sessions": [
-          "3",
-          "1",
-          "2",
-          "6",
-          "5",
           "4",
-          "9",
+          "3",
+          "6",
           "7",
-          "8"
+          "5",
+          "8",
+          "2",
+          "1",
+          "9"
         ],
-        "size": 635589583103,
+        "size": 719844576309,
         "subjects": [
+          "PAN01",
+          "PAN03",
+          "PAN02",
           "PAN06",
-          "PAN05",
-          "PAN04",
           "PAN08",
           "PAN09",
-          "PAN01",
-          "PAN07",
-          "PAN02",
           "PAN10",
-          "PAN03"
+          "PAN07",
+          "PAN05",
+          "PAN04"
         ],
         "tasks": [
-          "TheoryofMindFalse",
-          "Rest",
           "LanguageLocalizerAuditory",
-          "EpisodicProjection",
-          "AuditoryVisualAttention",
-          "AuditoryVisualWorkingMemory",
-          "TheoryofMindPain",
-          "VerbalMSIT",
+          "Rest",
+          "MSIT",
           "SpatialWorkingMemory",
+          "TheoryofMindFalse",
+          "EpisodicProjection",
           "LanguageLocalizerVisual",
-          "VerbalWorkingMemory",
-          "MSIT"
+          "VerbalMSIT",
+          "AuditoryVisualWorkingMemory",
+          "AuditoryVisualAttention",
+          "TheoryofMindPain",
+          "VerbalWorkingMemory"
         ],
-        "totalFiles": 1693
+        "totalFiles": 15576
       },
-      "tag": "1.0.0"
+      "tag": "2.0.1"
     },
     "metadata": {
       "affirmedDefaced": true,
       "ages": [],
       "associatedPaperDOI": null,
-      "dataProcessed": true,
+      "dataProcessed": null,
       "dxStatus": null,
       "grantFunderName": null,
       "modalities": [

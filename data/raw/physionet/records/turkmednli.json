@@ -1,0 +1,36 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "turkmednli",
+  "payload": {
+    "abstract": "<p>We introduce TurkMedNLI, a Turkish adaptation of the Medical Natural Language Inference (MedNLI) dataset for clinical NLP in Turkish. Starting from the MedNLI premise&ndash;hypothesis pairs, we build a two-stage pipeline. Stage 1 identifies clinical abbreviations and provides their English and Turkish long forms as structured side information. These signals are then applied to generate a normalized sentence that resolves abbreviations and converts units in text (e.g., &ldquo;HTN&rdquo;&rarr;&ldquo;hypertension&rdquo;; &deg;F&rarr;&deg;C), producing entity-aware, disambiguated context aligned with each pair. Stage 2 uses a high-coverage multilingual MT model to translate both the original and the normalized English sentences into Turkish while preserving clinical terminology and formatting. The resulting resource comprises (i) parallel Turkish sentence pairs for medical natural language inference and (ii) abbreviation expansions that can serve as entity-centric features for downstream tasks.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 1563239,
+    "core_doi": "10.13026/vhx5-3519",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 15934995,
+    "public_project_uuid": "61150612-1710-47ca-8f1f-e7b856ef15a9",
+    "publish_date": "2026-11-26",
+    "resource_type": "Database",
+    "short_description": "TurkMedNLI provides Turkish counterparts to MedNLI premise–hypothesis pairs with gold labels. It expands clinical abbreviations, normalizes units, and translates both original and normalized sentences, with abbreviation metadata.",
+    "slug": "turkmednli",
+    "source_url": "https://physionet.org/content/turkmednli/1.0.0/",
+    "title": "TurkMedNLI: A Turkish Natural Language Inference Dataset for the Clinical Domain",
+    "topics": [
+      "turkish language",
+      "recognizing textual entailment",
+      "natural language inference"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/q4m6-g967"
+  },
+  "source": "physionet"
+}

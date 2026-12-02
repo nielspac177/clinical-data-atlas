@@ -8,7 +8,7 @@
     "created": "2021-07-27T03:18:23.298Z",
     "id": "ds003745",
     "latestSnapshot": {
-      "created": "2024-01-07T02:41:54.000Z",
+      "created": "2026-10-14T05:06:55.000Z",
       "description": {
         "Authors": [
           "David V. Smith",
@@ -17,62 +17,64 @@
           "Crystal Reeck",
           "Dominic S. Fareri"
         ],
-        "DatasetDOI": "doi:10.18112/openneuro.ds003745.v2.1.1",
+        "DatasetDOI": "doi:10.18112/openneuro.ds003745.v2.2.0",
         "Funding": [
-          "R21-MH113917 (to DVS)",
-          "R03-DA046733 (to DVS)",
-          "RF1-AG067011 (to DVS)",
-          "R15-MH122927 (to DSF) ",
-          "Pilot Grant from the Scientific Research Network on Decision Neuroscience and Aging [to DVS; Subaward of NIH R24-AG054355 (PI Gregory Samanez-Larkin)]"
+          "Pilot Grant from Scientific Research Network on Decision Neuroscience and Aging (awarded to DVS; subaward of NIH R24-AG054355, PI Gregory Samanez-Larkin)",
+          "NIH RF1-AG067011 (awarded to DVS)",
+          "NIH R21-MH113917 (awarded to DVS)",
+          "NIH R03-DA046733 (awarded to DVS)",
+          "NIH R15-MH122927 (awarded to DSF)"
         ],
-        "HowToAcknowledge": "If using this dataset, please cite the following papers: 1) Fareri et al., 2022, NeuroImage (https://doi.org/10.1016/j.neuroimage.2022.119267); 2) Smith et al., 2024, Scientific Data (preprint: https://doi.org/10.31234/osf.io/k7d56). ",
+        "HowToAcknowledge": "If using this dataset, please cite the following papers: 1) Fareri et al., 2022, NeuroImage (https://doi.org/10.1016/j.neuroimage.2022.119267); 2) Smith et al., 2024, Scientific Data (https://doi.org/10.1038/s41597-024-02931-y); 3) Fareri et al., 2026, bioRxiv (https://doi.org/10.1101/2025.08.13.670194).",
         "License": "CC0",
-        "Name": "An fMRI Dataset on Social Reward Processing and Decision Making in Younger and Older Adults",
+        "Name": "Social Reward Processing and Decision Making in Younger and Older Adults",
         "ReferencesAndLinks": [
-          "GitHub repository: https://github.com/DVS-Lab/srndna-datapaper",
-          "Fareri et al., 2022, NeuroImage: https://doi.org/10.1016/j.neuroimage.2022.119267"
+          "Smith, D. V., Ludwig, R. M., Dennison, J. B., Reeck, C., & Fareri, D. S. (2024). An fMRI Dataset on Social Reward Processing and Decision Making in Younger and Older Adults. Scientific Data, 11, 158. https://doi.org/10.1038/s41597-024-02931-y",
+          "Fareri, D. S., Hackett, K., Tepfer, L. J., Kelly, V., Henninger, N., Reeck, C., Giovannetti, T., Smith, D.V. (2022). Age-related differences in ventral striatal and default mode network function during reciprocated trust. NeuroImage, 256, 119267. doi: https://doi.org/10.1016/j.neuroimage.2022.119267",
+          "Fareri, D. S., Yang, Y., Ludwig, R. M., Wyngaarden, J. B., III, Dwamena, D., Hackett, K., Giovannetti, T., & Smith, D. V. (2026). Older Adults Show Altered Default Mode and Executive Control Network Connectivity during Fairness Decisions. bioRxiv. https://doi.org/10.1101/2025.08.13.670194"
         ]
       },
-      "readme": "# Summary \nThis dataset is a pilot study supported by the Scientific Research Network on Decision Neuroscience and Aging. The full dataset is described in a submission to Scientific Data. \n\n# Abstract\nBehavioural and neuroimaging research has shown that older adults are less sensitive to financial losses compared to younger adults. Yet relatively less is known about age-related differences in social decisions and social reward processing. As part of a pilot study that was sponsored by the Scientific Research Network on Decision Neuroscience and Aging, we collected behavioural and functional magnetic resonance imaging (fMRI) data from 50 participants (Younger: N = 26, ages 18–34 years; Older: N = 24, ages 63–80 years) who completed three tasks in the scanner: an economic trust game as the investor with three partners (computer, stranger, friend) as the investee; a card-guessing task with monetary gains and losses are shared with three partners (computer, stranger, friend); and an ultimatum game as responder to three anonymous proposers (computer, age-similar adults, age-dissimilar adults). In addition to collecting fMRI data on each of these three tasks, we also collected B0 field maps and high-resolution structural images (T1-weighted and T2-weighted images). These data could be reused to answer questions about moment-to-moment variability in fMRI signal, representational similarity between tasks, and brain structure. \n\n# Additional Usage Notes\n* sub-2xx participants do not have imaging data because these individuals were the friends of the respective sub-1xx participants. For example, sub-204 was the participant outside the scanner playing the role of the investee while sub-104 was the participant inside the scanner playing the role of the investor\n* The derivatives folder contains subfolders for fmriprep and mriqc outputs. The derivatives folder also contains single-trial estimates and tnsr images. \n* All code related to this dataset can be found on GitHub (https://github.com/DVS-Lab/srndna-datapaper). This includes sourcedata for the scanner tasks and also stimulus presentation scripts.\n* For convenience, the `code` and `stimuli` subfolders of the GitHub repository have been copied to this dataset. \n",
+      "readme": "# Summary\n\nThis dataset is a pilot study supported by the Scientific Research Network on\nDecision Neuroscience and Aging. The full dataset is described in a published\nScientific Data article (https://doi.org/10.1038/s41597-024-02931-y).\n\n# Abstract\n\nBehavioural and neuroimaging research has shown that older adults are less\nsensitive to financial losses compared with younger adults. Yet relatively\nless is known about age-related differences in social decisions and social\nreward processing. We collected behavioural and functional magnetic resonance\nimaging (fMRI) data from 50 participants (younger: N = 26, ages 18–34 years;\nolder: N = 24, ages 63–80 years) who completed three tasks in the scanner: an\neconomic trust game as the investor with three partners (computer, stranger,\nfriend) as the investee; a card-guessing task in which monetary gains and\nlosses were shared with three partners (computer, stranger, friend); and an\nultimatum game as responder to three anonymous proposers (computer,\nage-similar adults, age-dissimilar adults). We also collected B0 field maps and\nhigh-resolution structural images (T1-weighted and T2-weighted images). These\ndata could be reused to answer questions about moment-to-moment variability in\nfMRI signal, representational similarity between tasks, and brain structure.\n\n# Additional Usage Notes\n\n* `sub-2xx` participants do not have imaging data because these individuals\n  were the friends of the respective `sub-1xx` participants. For example,\n  `sub-204` was the participant outside the scanner playing the role of the\n  investee while `sub-104` was the participant inside the scanner playing the\n  role of the investor.\n* The primary dataset and `participants.tsv` contain **50 imaging participants**.\n  Legacy `sub-2xx` records are auxiliary data and remain excluded by\n  `.bidsignore`; they are not additional members of the primary sample.\n  Their demographics and acquisition documentation are unavailable or\n  incomplete. Some source files contain repeated acquisitions or identical\n  records under different identifiers. These records require independent\n  evaluation before analysis. Supplementary exports and an unresolved-source\n  inventory are maintained separately in the code repository, not in the\n  primary BIDS release. See `code/FRIEND_BEHAVIOR_EXPORT.md` in that repository.\n* Task-linked partner ratings are stored as untimed BIDS behavioral recordings\n  under `sub-*/beh/`. The `acq-pre` and `acq-post` entities indicate collection\n  timing. When an acquisition was repeated, the final complete attempt is the\n  version of record. Missing ratings were not imputed.\n* The `derivatives` folder contains fMRIPrep and MRIQC outputs, single-trial\n  estimates, and temporal signal-to-noise ratio (tSNR) images.\n* All code related to this dataset is available at\n  https://github.com/DVS-Lab/srndna-datapaper. This includes source data for\n  the scanner tasks and stimulus-presentation scripts.\n* For convenience, the `code` and `stimuli` subfolders of the GitHub repository\n  have been copied to this dataset.\n* Partial-Fourier acquisition was not used. `PartialFourier: 1` is retained;\n  no partial-Fourier direction applies. Ontology links describe the associated\n  game paradigms, not the separate partner-rating recordings. CogPO IDs are\n  omitted where a matching definition has not been verified.\n\n# How to Acknowledge\n\nIf using this dataset, please cite the following papers: 1) Fareri et al., 2022,\nNeuroImage (https://doi.org/10.1016/j.neuroimage.2022.119267); 2) Smith et al.,\n2024, Scientific Data (https://doi.org/10.1038/s41597-024-02931-y); and 3) Fareri\net al., 2026, bioRxiv (https://doi.org/10.1101/2025.08.13.670194).\n\n## Trust run exclusions\n\nTrust run-05 for sub-134 and sub-138 is excluded from this release, together with its run-specific derivatives, because the corresponding behavioral records are unavailable. The previous event tables were empty conversion placeholders. Retained logs uniquely match the run-01 through run-04 trial schedules; the reason for the missing fifth-run records is unknown. The 218 regenerated Trust single-trial outputs already exclude these runs.\n",
       "summary": {
-        "dataProcessed": true,
+        "dataProcessed": false,
         "modalities": [
-          "mri"
+          "mri",
+          "beh"
         ],
         "secondaryModalities": [
           "mri_functional",
           "mri_structural"
         ],
         "sessions": [],
-        "size": 20694244530,
+        "size": 20593774033,
         "subjects": [
-          "104",
-          "105",
-          "106",
-          "107",
-          "108",
+          "150",
+          "151",
+          "115",
+          "117",
+          "131",
           "109",
-          "110",
-          "111",
+          "133",
+          "132",
+          "118",
+          "104",
           "112",
           "113",
-          "115",
-          "116",
-          "117",
-          "118",
           "120",
           "121",
           "122",
-          "124",
-          "125",
           "126",
           "127",
           "128",
-          "129",
           "130",
-          "131",
-          "132",
-          "133",
+          "124",
+          "125",
+          "129",
+          "111",
+          "110",
+          "106",
+          "107",
+          "108",
           "134",
           "135",
           "136",
@@ -86,8 +88,6 @@
           "145",
           "147",
           "149",
-          "150",
-          "151",
           "152",
           "153",
           "154",
@@ -95,16 +95,18 @@
           "156",
           "157",
           "158",
-          "159"
+          "159",
+          "116",
+          "105"
         ],
         "tasks": [
-          "sharedreward",
           "trust",
+          "sharedreward",
           "ultimatum"
         ],
-        "totalFiles": 1868
+        "totalFiles": 2088
       },
-      "tag": "2.1.1"
+      "tag": "2.2.0"
     },
     "metadata": {
       "affirmedDefaced": true,
@@ -161,11 +163,12 @@
         24
       ],
       "associatedPaperDOI": "https://doi.org/10.1101/2021.07.29.454071",
-      "dataProcessed": true,
+      "dataProcessed": null,
       "dxStatus": "Healthy / Control",
       "grantFunderName": "",
       "modalities": [
-        "mri"
+        "mri",
+        "beh"
       ],
       "species": "Human",
       "studyDesign": "",

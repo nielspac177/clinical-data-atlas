@@ -6,7 +6,7 @@
   "native_id": "breast-lesions-usg",
   "payload": {
     "datacite": {
-      "citationCount": 4,
+      "citationCount": 5,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -139,7 +139,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2024-01-08",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This dataset consists of 256 breast ultrasound scans collected from 256 patients and 266 benign and malignant segmented lesions.  It includes patient-level labels, image-level annotations, and tumor-level labels with all cases confirmed by follow-up care or biopsy result. Each scan was manually annotated and labeled by a radiologist experienced in breast ultrasound examination. In particular, each tumor was identified in the image via a freehand annotation and labeled according to BIRADS features. The tumor histopathological classification is stated for patients who underwent a biopsy. Patient-level labels include clinical data such as age, breast tissue composition, signs and symptoms. Image-level freehand annotations identify the tumor and other abnormal areas in the image. The tumor and image are labeled with BIRADS category, 7 BIRADS descriptors, and interpretation of critical findings as presence of breast diseases. Additional labels include the method of verification, tumor classification and histopathological diagnosis.",
@@ -149,7 +154,11 @@
       ],
       "doi": "10.7937/9wkk-q141",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "PNG",
+        "XLSX",
+        "ZIP"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -160,7 +169,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 9,
+      "metadataVersion": 14,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2024,
@@ -173,7 +182,12 @@
         {
           "relatedIdentifier": "10.1038/s41597-024-02984-z",
           "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
         }
       ],
       "relatedItems": [],
@@ -190,7 +204,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Breast"
+        },
+        {
+          "subject": "Breast Cancer"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -205,12 +238,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:08Z",
+      "updated": "2026-11-12T20:49:44Z",
       "url": "https://www.cancerimagingarchive.net/collection/breast-lesions-usg/",
-      "version": "2",
+      "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 13038
+      "viewCount": 15670
     },
     "nbia": null
   },

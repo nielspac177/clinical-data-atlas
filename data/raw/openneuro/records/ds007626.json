@@ -8,21 +8,23 @@
     "created": "2026-04-02T23:42:39.941Z",
     "id": "ds007626",
     "latestSnapshot": {
-      "created": "2026-05-08T21:53:59.000Z",
+      "created": "2026-12-01T22:48:00.000Z",
       "description": {
         "Authors": [
           "Hindy, Nicholas C.",
           "Coleman, Ryan",
           "Selvam, Surya Rajan Meenakshi"
         ],
-        "DatasetDOI": "doi:10.18112/openneuro.ds007626.v1.0.0",
+        "DatasetDOI": "doi:10.18112/openneuro.ds007626.v1.0.1",
         "Funding": [],
-        "HowToAcknowledge": "Please cite: Hindy, N. C., Coleman, R., & Selvam, S. R. M. (in press). Hippocampal reactivation trades episodic detail for semantic gist in human memory. Journal of Cognitive Neuroscience.",
+        "HowToAcknowledge": "Please cite: Hindy, N. C., Coleman, R., & Selvam, S. R. M. (2026). Hippocampal reactivation trades episodic detail for semantic gist in human memory. Journal of Cognitive Neuroscience. https://doi.org/10.1162/JOCN.a.2592",
         "License": "CC0",
         "Name": "Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory",
-        "ReferencesAndLinks": []
+        "ReferencesAndLinks": [
+          "https://doi.org/10.1162/JOCN.a.2592"
+        ]
       },
-      "readme": "# Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory\n\n## Overview\n\nThis dataset accompanies Hindy, Coleman, and Selvam (in press, Journal of Cognitive Neuroscience). Twenty-four participants encoded auditory DRM word lists spoken in male or female voices, creating orthogonal semantic (list theme) and episodic (voice source) information. Using high-resolution fMRI, we tracked list-specific reactivation in hippocampal subfields during a 90-second post-encoding delay. CA1 reactivation frequency showed opposing relationships with subsequent memory: greater reactivation predicted increased false recognition of semantic lures (gist extraction) and decreased accuracy for voice discrimination (source memory).\n\n## Task Description\n\nEach of five fMRI runs contained three phases:\n\n1. **Encoding**: Five 6-word DRM lists presented auditorily (male/female synthetic voices, 3 words per voice per list, randomly intermixed). Each list occupied 24 s with 8-s inter-list intervals. Participants indicated word voice via button press.\n2. **Delay**: 90-second post-encoding period with self-paced odd/even parity judgments on single digits.\n3. **Test**: Recognition confidence (6-point scale) for targets, gist lures, and foils; source voice discrimination (male/female) with 3-point confidence for items endorsed as \"old.\"\n\n## Participants\n\n- N = 24 (16 female, 8 male)\n- Age range: 19-31 years\n- Recruited from the University of Louisville community\n- Compensated $20/hour\n- No participants excluded\n\n## MRI Acquisition\n\nAll data were collected on a 3T Siemens Skyra with a 20-channel head coil at the University of Louisville.\n\n### Functional (task-drm)\nT2*-weighted multi-band EPI (CMRR sequence), TR = 1.6 s, TE = 30 ms, flip angle = 66 deg, voxel size = 1.745 x 1.745 x 1.9 mm, 63 axial slices (interleaved), 110 x 110 matrix, 192 mm FOV, multiband acceleration factor 3, in-plane GRAPPA factor 4. Partial coverage focused on medial temporal lobes. 280 volumes per run, 5 runs per subject. Each run began with 8 s of rest to approach steady-state magnetization.\n\n### Diffusion (dwi)\nSingle-shell diffusion-weighted EPI (ep2d_diff), TR = 6.8 s, TE = 94 ms, flip angle = 90 deg, voxel size = 2.5 mm isotropic, 49 axial slices (interleaved), 96 x 96 matrix, 240 mm FOV, b = 2000 s/mm2 with 50 diffusion directions and 6 interspersed b=0 volumes per run (56 volumes total). 12 runs per subject (600 diffusion-weighted volumes total).\n\n### T1w structural\nMPRAGE, 0.8 mm isotropic.\n\n### T2w structural\nTurbo spin-echo, 0.44 x 0.44 x 1.5 mm. Used for hippocampal subfield segmentation with ASHS.\n\n### Fieldmap\nGRE magnitude and phase images collected at end of experiment for B0 distortion correction.\n\n## Ethics\n\nUniversity of Louisville IRB Protocol #17.1065\n\n## Contact\n\nNicholas C. Hindy\nDepartment of Psychology\nCollege of Charleston\nhindync@cofc.edu\n\n## License\n\nCC0\n",
+      "readme": "# Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory\n\n## Overview\n\nThis dataset accompanies Hindy, Coleman, and Selvam (2026, Journal of Cognitive Neuroscience, https://doi.org/10.1162/JOCN.a.2592). Twenty-four participants encoded auditory DRM word lists spoken in male or female voices, creating orthogonal semantic (list theme) and episodic (voice source) information. Using high-resolution fMRI, we tracked list-specific reactivation in hippocampal subfields during a 90-second post-encoding delay. CA1 reactivation frequency showed opposing relationships with subsequent memory: greater reactivation predicted increased false recognition of semantic lures (gist extraction) and decreased accuracy for voice discrimination (source memory).\n\n## Task Description\n\nEach of five fMRI runs contained three phases:\n\n1. **Encoding**: Five 6-word DRM lists presented auditorily (male/female synthetic voices, 3 words per voice per list). One word every 4 s, so each list occupied 24 s, with 8 s between lists. Participants indicated each word's voice via button press.\n2. **Delay**: About 90 s of self-paced odd/even parity judgments on single digits.\n3. **Test**: 20 probes per run: 10 targets (2 per list), 5 gist lures (the theme word of each list), and 5 unrelated foils. Each probe got an old/new recognition judgment with confidence (6-point scale). After an \"old\" response, participants judged the source voice (male/female) with confidence (3-point scale). After a \"new\" response, they rated how often they encounter the word (a filler judgment).\n\nEach participant studied 25 of the 30 lists in stimuli/drm_word_lists.tsv.\n\n## Response Keys\n\nTwo button boxes. Left hand: 7 (index), 8 (middle), 9 (ring). Right hand: 2 (index), 3 (middle), 4 (ring). The left hand answered the option on the left of the screen. On confidence screens the index finger was \"High\", the middle finger \"Medium\", and the ring finger \"Low\".\n\n- Encoding (voice): 7 = male, 2 = female.\n- Delay (parity): 7 = odd, 2 = even.\n- Recognition: 7, 8, 9 = old with high, medium, low confidence. 2, 3, 4 = new with high, medium, low confidence. As a 1-6 rating: 2 = 1 (high-confidence new), 3 = 2, 4 = 3, 9 = 4, 8 = 5, 7 = 6 (high-confidence old).\n- Source: 7, 8, 9 = male with high, medium, low confidence. 2, 3, 4 = female with high, medium, low confidence.\n- Word frequency: 9, 8, 7, 2, 3, 4 = 1 to 6, as numbered on screen from left to right.\n\n## Events Files\n\nThere is one events file per run (sub-XX/func/sub-XX_task-drm_run-YY_events.tsv). The columns are described in task-drm_events.json. Each row is one spoken word, one parity trial, or one test screen. A row gives the word or probe, its list, list position and voice, the raw button code, the meaning of the button press, the confidence rating, response time, and accuracy.\n\nTime zero is the first scanner pulse of the run (the start of the first volume). Lists were scheduled to start on the pulses at 6.4, 38.4, 70.4, 102.4, and 134.4 s. Logged word onsets are usually 0.05 to 0.1 s after schedule. In some runs the audio was slow to load and words started 1 to 3 s late. The delay task ran from about 171 s to 262 s, and the test from about 266 s to the end of the run. Later phases were locked to the scanner pulse count, so a few runs ran one TR (1.6 s) earlier or later than this. The events files have the logged onsets.\n\n## Additional Files\n\n- stimuli/drm_word_lists.tsv: the 30 word lists.\n- derivatives/behavior/list_level_behavior.tsv: one row per participant, run, and list (600 rows) with that list's test results: lure recognition rating, target recognition ratings, and source accuracy and confidence. The columns are described in list_level_behavior.json.\n- code/eprime_to_events_v2.py: the script that built the events files and the list-level table from the E-Prime logs.\n\n## Known Issues\n\n- sub-24, run-01: E-Prime logged a false trigger 31.85 s before the scan started. Version 1.0.0 timed this run from the false trigger, so every onset in its events file was 31.85 s too late. This is fixed in version 1.0.1. Because the false trigger was counted as a pulse, this run ran one TR (1.6 s) earlier than the others.\n- sub-01, run-02: the lure slot for the Shirt list showed \"smoke\", the lure of the Smoke list. The Shirt list has no lure test, and \"smoke\" was probed twice. The list-level table uses the first \"smoke\" probe.\n- In five runs a foil was also a word from a studied list: \"door\" (sub-04 run-05, sub-07 run-03) and \"ball\" (sub-05 run-05, sub-07 run-04, sub-08 run-02). The word had been studied in an earlier run in every case except sub-08, where it was studied in the next run.\n- In 4 of the 3,600 encoding trials the word started more than 2 s late and its slot was cut to under 2 s: \"hand\" (sub-02 run-05), \"banner\" and \"elastic\" (sub-15 run-01), and \"soldier\" (sub-19 run-01). The slot for \"soldier\" was cut to zero, so that word may not have been heard. See the duration column.\n\n## Participants\n\n- N = 24 (16 female, 8 male)\n- Age range: 19-31 years\n- Recruited from the University of Louisville community\n- Compensated $20/hour\n- No participants excluded\n\n## MRI Acquisition\n\nAll data were collected on a 3T Siemens Skyra with a 20-channel head coil at the University of Louisville.\n\n### Functional (task-drm)\nT2*-weighted multi-band EPI (CMRR sequence), TR = 1.6 s, TE = 30 ms, flip angle = 66 deg, voxel size = 1.745 x 1.745 x 1.9 mm, 63 axial slices (interleaved), 110 x 110 matrix, 192 mm FOV, multiband acceleration factor 3, in-plane GRAPPA factor 4. Partial coverage focused on medial temporal lobes. 280 volumes per run (448 s), 5 runs per subject. All acquired volumes are included. The first word list began about 6.5 s (4 TRs) after the start of the first volume.\n\n### T1w structural\nMPRAGE, 0.8 mm isotropic.\n\n### T2w structural\nTurbo spin-echo, 0.44 x 0.44 x 1.5 mm. Used for hippocampal subfield segmentation with ASHS.\n\n### Fieldmap\nGRE magnitude and phase images collected at end of experiment for B0 distortion correction.\n\n### Diffusion\nDiffusion-weighted images were also collected. They were not analyzed for the paper and are not included in this dataset.\n\n## Ethics\n\nUniversity of Louisville IRB Protocol #17.1065\n\n## Contact\n\nNicholas C. Hindy\nDepartment of Psychology\nCollege of Charleston\nhindync@cofc.edu\n\n## License\n\nCC0\n",
       "summary": {
         "dataProcessed": false,
         "modalities": [
@@ -33,39 +35,39 @@
           "mri_structural"
         ],
         "sessions": [],
-        "size": 50737459810,
+        "size": 50737727563,
         "subjects": [
-          "19",
-          "12",
-          "04",
-          "10",
-          "06",
-          "07",
-          "17",
-          "24",
-          "14",
           "21",
-          "15",
-          "16",
-          "11",
-          "18",
-          "05",
-          "13",
-          "08",
           "09",
-          "22",
+          "12",
+          "16",
+          "05",
+          "11",
+          "04",
+          "06",
+          "08",
           "01",
-          "02",
           "03",
+          "07",
+          "13",
+          "15",
           "23",
-          "20"
+          "22",
+          "18",
+          "17",
+          "10",
+          "02",
+          "14",
+          "20",
+          "19",
+          "24"
         ],
         "tasks": [
           "drm"
         ],
-        "totalFiles": 415
+        "totalFiles": 416
       },
-      "tag": "1.0.0"
+      "tag": "1.0.1"
     },
     "metadata": {
       "affirmedDefaced": true,

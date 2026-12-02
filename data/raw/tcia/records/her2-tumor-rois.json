@@ -6,7 +6,7 @@
   "native_id": "her2-tumor-rois",
   "payload": {
     "datacite": {
-      "citationCount": 7,
+      "citationCount": 9,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -14,62 +14,67 @@
       "creators": [
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Farahmand",
+          "givenName": "Saman",
           "name": "Farahmand, Saman",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Fernandez",
+          "givenName": "Aileen I.",
           "name": "Fernandez, Aileen I",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Ahmed",
+          "givenName": "Fahad Shabbir",
           "name": "Ahmed, Fahad Shabbir",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Rimm",
+          "givenName": "David L.",
           "name": "Rimm, David L.",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Chuang",
+          "givenName": "Jeffrey H.",
           "name": "Chuang, Jeffrey H.",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Reisenbichler",
+          "givenName": "Emily",
           "name": "Reisenbichler, Emily",
           "nameIdentifiers": [],
           "nameType": null
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": null,
+          "familyName": "Zarringhalam",
+          "givenName": "Kourosh",
           "name": "Zarringhalam, Kourosh",
           "nameIdentifiers": [],
           "nameType": null
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2022-08-01",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "The current standard of care for many patients with HER2-positive breast cancer is neoadjuvant chemotherapy in combination with anti-HER2 agents, based on HER2 amplification as detected by in situ hybridization (ISH) or protein immunohistochemistry (IHC). However, hematoxylin & eosin (H&E) tumor stains are more commonly available, and accurate prediction of HER2 status and anti-HER2 treatment response from H&E would reduce costs and increase the speed of treatment selection. Computational algorithms for H&E have been effective in predicting a variety of cancer features and clinical outcomes, including moderate success in predicting HER2 status. We trained a CNN classifier on 188 H&E whole slide images (WSIs) manually annotated for tumor regions of interest (ROIs) by our pathology team. Our classifier achieved an area under the curve (AUC) of 0.90 in cross-validation of slide-level HER2 status and 0.81 on an independent TCGA test set. Moreover, we trained our classifier on pre-treatment samples from 187 HER2+ patients that subsequently received trastuzumab therapy. Our classifier achieved an AUC of 0.80 in a five-fold cross validation. Our work provides an H&E-based algorithm that can predict HER2 status and trastuzumab response in breast cancer at an accuracy that may benefit clinical evaluations. Here, we are providing the datasets used in the study to facilitate development of other HER2+ diagnosis and trastuzumab response applications.",
@@ -79,7 +84,11 @@
       ],
       "doi": "10.7937/e65c-am96",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "SVS",
+        "XLSX",
+        "XML"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -90,7 +99,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 10,
+      "metadataVersion": 15,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2022,
@@ -103,27 +112,52 @@
         {
           "relatedIdentifier": "10.1007/s00371-023-03131-2",
           "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
-        },
-        {
-          "relatedIdentifier": "https:/doi.org/10.1038/s41523-024-00620-y",
-          "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
-        },
-        {
-          "relatedIdentifier": "10.1038/s43018-024-00793-2",
-          "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
-        },
-        {
-          "relatedIdentifier": "10.1088/1748-3190/ad6825",
-          "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
         },
         {
           "relatedIdentifier": "10.1038/s41523-024-00620-y",
           "relatedIdentifierType": "DOI",
-          "relationType": "IsCitedBy"
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
+        },
+        {
+          "relatedIdentifier": "10.1038/s43018-024-00793-2",
+          "relatedIdentifierType": "DOI",
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
+        },
+        {
+          "relatedIdentifier": "10.1088/1748-3190/ad6825",
+          "relatedIdentifierType": "DOI",
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
+        },
+        {
+          "relatedIdentifier": "10.1038/s41523-024-00620-y",
+          "relatedIdentifierType": "DOI",
+          "relatedMetadataScheme": null,
+          "relationType": "IsCitedBy",
+          "relationTypeInformation": null,
+          "resourceTypeGeneral": null,
+          "schemeType": null,
+          "schemeUri": null
         }
       ],
       "relatedItems": [],
@@ -140,7 +174,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Breast"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "HER2+ Breast Cancer"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Metastatic disease"
+        },
+        {
+          "subject": "Pathology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -155,12 +208,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:11Z",
+      "updated": "2026-11-12T20:54:58Z",
       "url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
       "version": "3",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 6799
+      "viewCount": 7892
     },
     "nbia": null
   },

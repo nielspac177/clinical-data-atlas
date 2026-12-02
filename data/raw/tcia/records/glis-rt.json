@@ -6,7 +6,7 @@
   "native_id": "glis-rt",
   "payload": {
     "datacite": {
-      "citationCount": 10,
+      "citationCount": 12,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -41,7 +41,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2021-12-20",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "The imaging data consists of 230 cases of glioblastoma and low-grade glioma patients treated with surgery and adjuvant radiotherapy at Massachusetts General Hospital. The patients underwent routine post-surgical MRI examination by acquiring two MR sequences, contrast enhanced 3D-T1 and 2D multislice-T2 FLAIR required to define target volumes for radiotherapy treatment. CT scans were acquired after diagnostic imaging to use in radiotherapy treatment planning. All cases in the image set are provided with the radiotherapy targets, gross tumor volume (GTV) and clinical target volume (CTV) manually delineated by the treating radiation oncologist. The subset of these 230 cases consisting of 75 cases was used for the International Challenge “Anatomical Brain Barriers to Cancer Spread: Segmentation from CT and MR Images”, ABCs, organized in conjunction with the MICCAI 2020 conference (https://abcs.mgh.harvard.edu). For these cases, manual delineations are provided including 17 structures: falx cerebri, tentorium cerebelli, transverse and sagittal brain sinuses, ventricles, cerebellum, brainstem, optic chiasm, optic nerves, eyes, cochlea, and lacrimal glands.",
@@ -51,7 +56,9 @@
       ],
       "doi": "10.7937/tcia.t905-zq20",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -62,7 +69,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 12,
+      "metadataVersion": 16,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -129,7 +136,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Astrocytoma"
+        },
+        {
+          "subject": "Brain"
+        },
+        {
+          "subject": "Glioblastoma"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Low Grade Glioma"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -149,12 +175,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-12-17T20:40:14Z",
+      "updated": "2026-11-12T20:54:26Z",
       "url": "https://www.cancerimagingarchive.net/collection/glis-rt/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 4804
+      "viewCount": 5496
     },
     "nbia": null
   },

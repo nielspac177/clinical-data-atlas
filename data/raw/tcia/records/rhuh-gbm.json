@@ -111,7 +111,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2023-06-09",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This data collection consists of MRI scans of patients who underwent surgery with a pathologically confirmed diagnosis of WHO grade 4 astrocytoma at the Río Hortega University Hospital in Valladolid, Spain. There are 400 studies corresponding to 40 patients, including preoperative, early post-operative  and the follow-up scan in which the recurrence is diagnosed. Tumor progression was defined according to the modified Response assessment in neuro-oncology criteria (RANO). The images have been preprocessed using the CaPTk software according to the BraTS Challenge pipeline. The dataset includes the segmentations of the enhancing tumor, necrosis, and peritumoral region from the pre-postoperative and follow-up studies that experts have manually corrected. This dataset provides early postoperative studies along with their segmentations, filling the gap from other publicly available datasets. This dataset may facilitate the analysis of recurrence patterns in patients with total or near-total resection and contribute to developing new registration and segmentation algorithms focused on post-surgical and follow-up studies. The dataset includes clinical and pathological information.",
@@ -121,7 +126,11 @@
       ],
       "doi": "10.7937/4545-c905",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DICOM",
+        "NIfTI"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -132,7 +141,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 12,
+      "metadataVersion": 16,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2023,
@@ -179,7 +188,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Glioblastoma"
+        },
+        {
+          "subject": "Head"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -199,12 +227,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-12-17T19:26:36Z",
+      "updated": "2026-11-12T21:01:23Z",
       "url": "https://www.cancerimagingarchive.net/collection/rhuh-gbm/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 6434
+      "viewCount": 7768
     },
     "nbia": null
   },

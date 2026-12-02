@@ -1,0 +1,115 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds009136",
+  "payload": {
+    "created": "2026-11-21T06:02:54.524Z",
+    "id": "ds009136",
+    "latestSnapshot": {
+      "created": "2026-11-21T17:24:07.000Z",
+      "description": {
+        "Authors": [
+          "Xusheng Zhu",
+          "HsinYu Shih",
+          "ChiaEn Lu",
+          "Muqing Jian",
+          "Ying Choon Wu",
+          "Tzyy-Ping Jung"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds009136.v1.0.0",
+        "Funding": null,
+        "HowToAcknowledge": "Please cite the paper named in the README and this dataset.",
+        "License": "CC0",
+        "Name": "Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research",
+        "ReferencesAndLinks": [
+          "https://github.com/XushengZhu-ROOT/IMU_EEG_Dataset_code"
+        ]
+      },
+      "readme": "# Real-World Multiactivity EEG-IMU Dataset\n\nEEG and head motion recorded from 20 participants during a sitting or standing baseline and six movement tasks (straight walking, curved walking, head shaking, head nodding, picking up an object, and stair climbing and descending), each at a slow and a fast speed, with an auditory oddball task. The EEG comes from a dry-electrode headset with a built-in accelerometer, the head motion from a six-axis IMU.\n\nThe methods, file names and processing are described in the paper: Zhu X, Shih H, Lu C, Jian M, Wu YC, Jung T-P. Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research.\n\n## Folders\n\n- `sub-XX/eeg/`: EEG (BrainVision) and events of each segment.\n- `sub-XX/motion/`: head IMU data of each segment.\n- `sourcedata/`: the original recordings, XDF files and IMU text files. The recording dates were removed from the headers of the IMU text files and from the marker strings of the XDF files; in these strings, the Unix times (`system_time`, `offset` and the audio markers) are shifted by a whole number of days per participant.\n- `derivatives/clean/`: cleaned EEG of the movement segments; see its README.\n- `derivatives/eeg_text/`: the raw EEG as tab-separated text; see its README.\n\n`missing_recordings.tsv` lists the recordings that were not made, and `anomalies.tsv` the segments whose IMU data are not usable. Notes on single segments are in their `_eeg.json` and `_motion.json`.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "eeg",
+          "motion"
+        ],
+        "secondaryModalities": [],
+        "sessions": [],
+        "size": 2879675991,
+        "subjects": [
+          "03",
+          "08",
+          "09",
+          "14",
+          "15",
+          "17",
+          "19",
+          "02",
+          "20",
+          "01",
+          "04",
+          "05",
+          "06",
+          "18",
+          "07",
+          "16",
+          "10",
+          "13",
+          "11",
+          "12"
+        ],
+        "tasks": [
+          "headnod",
+          "headshake",
+          "pickup",
+          "rest",
+          "stairs",
+          "walkcurved",
+          "walkstraight"
+        ],
+        "totalFiles": 4964
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        21,
+        24,
+        23,
+        24,
+        20,
+        29,
+        24,
+        23,
+        23,
+        23,
+        26,
+        23,
+        21,
+        24,
+        27,
+        24,
+        21,
+        23,
+        27,
+        22
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "eeg",
+        "motion"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-11-21T17:40:42.385Z"
+  },
+  "source": "openneuro"
+}
