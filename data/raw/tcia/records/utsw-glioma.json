@@ -6,7 +6,7 @@
   "native_id": "utsw-glioma",
   "payload": {
     "datacite": {
-      "citationCount": 1,
+      "citationCount": 2,
       "container": {},
       "contentUrl": null,
       "contributors": [],
@@ -223,7 +223,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-03-18",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Gliomas are the most common primary brain tumors, with treatment and outcomes shaped by their molecular-marker profile. Traditionally, molecular markers are determined through pathological testing of biopsied tissue. MRI-based deep learning methods offer a promising, non-invasive way to predict these markers. However, they often require high-quality, well-annotated datasets. To support this need, we present a well-curated brain tumor dataset developed at The University of Texas Southwestern (UTSW) Medical Center. This dataset includes multi-contrast-MRI, demographics, molecular-markers, and multi-label tumor segmentations for 625 patients treated at UTSW between 2006 and 2023. Each patient record contains four MRI contrasts: pre-contrast-T1w, post-contrast-T1w, T2w, and T2w-FLAIR images. The dataset also provides comprehensive genetic information, including IDH mutation-status, 1p/19q co-deletion, MGMT promoter-methylation, tumor-type, and tumor-grade. This dataset offers a valuable resource for exploring the MRI-genetic relationships and serves as a robust benchmark for developing and validating DL models.",
@@ -233,7 +238,10 @@
       ],
       "doi": "10.7937/dfae-1b86",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "NIfTI",
+        "TSV"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -244,7 +252,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 2,
+      "metadataVersion": 5,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2026,
@@ -268,7 +276,23 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Brain"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Glioma"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -283,12 +307,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2026-03-12T13:51:59Z",
+      "updated": "2026-11-12T21:04:48Z",
       "url": "https://www.cancerimagingarchive.net/collection/utsw-glioma/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 4169
+      "viewCount": 6531
     },
     "nbia": null
   },

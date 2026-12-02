@@ -1,0 +1,106 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008948",
+  "payload": {
+    "created": "2026-10-16T00:18:20.435Z",
+    "id": "ds008948",
+    "latestSnapshot": {
+      "created": "2026-10-16T01:10:12.000Z",
+      "description": {
+        "Authors": [
+          "Yumeng Ma",
+          "Philip Kragel"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008948.v1.0.0",
+        "Funding": null,
+        "HowToAcknowledge": "Please cite Ma & Kragel (2026).",
+        "License": "CC0",
+        "Name": "Grid-like coding of affective space",
+        "ReferencesAndLinks": [
+          "https://github.com/ecco-laboratory/EmotionConceptNavigation",
+          "https://osf.io/5fkuy/"
+        ]
+      },
+      "readme": "This dataset contains raw data from an fMRI study investigating whether the human brain represents affective space using grid-like codes.\n\nDuring scanning, participants viewed emotion-laden stimuli presented in two modalities: morphs of facial expressions and sequences of phrases. Each trial consisted of a trajectory between two points in a two-dimensional affective space defined by valence and arousal. Participants judged whether the valence or arousal of the presented stimuli increased, decreased, or remained the same.\n\nBehavioral data: https://osf.io/5fkuy/\n\nAnalysis code: https://github.com/ecco-laboratory/EmotionConceptNavigation",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [],
+        "size": 36277238052,
+        "subjects": [
+          "0019",
+          "0006",
+          "0011",
+          "0001",
+          "0002",
+          "0003",
+          "0004",
+          "0007",
+          "0008",
+          "0009",
+          "0010",
+          "0012",
+          "0013",
+          "0014",
+          "0015",
+          "0016",
+          "0017",
+          "0018",
+          "0021"
+        ],
+        "tasks": [
+          "face",
+          "word"
+        ],
+        "totalFiles": 598
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        21,
+        52,
+        25,
+        27,
+        44,
+        37,
+        54,
+        36,
+        32,
+        38,
+        41,
+        49,
+        21,
+        22,
+        53,
+        39,
+        50,
+        60,
+        60
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "mri"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-10-16T01:12:32.175Z"
+  },
+  "source": "openneuro"
+}

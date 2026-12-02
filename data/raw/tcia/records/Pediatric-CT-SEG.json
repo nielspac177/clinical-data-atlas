@@ -10,7 +10,7 @@
   "native_id": "Pediatric-CT-SEG",
   "payload": {
     "datacite": {
-      "citationCount": 6,
+      "citationCount": 7,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -193,7 +193,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2022-03-31",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "This dataset was collected by a collaboration of researchers from Children’s Wisconsin, Marquette University, Varian Medical Systems, Medical College of Wisconsin, and Stanford University as part of a project funded by the National Institute of Biomedical Imaging and Bioengineering (U01EB023822) to develop tools for rapid, patient-specific CT organ dose estimation. The collection consists of CT images in DICOM format of 359 pediatric chest-abdomen-pelvis or abdomen-pelvis exams acquired from three CT scanners. The datasets represent random pediatric cases based upon routine clinical indications. Each dataset contains expert contours of up to twenty-nine structures in DICOM RTSS format. ",
@@ -203,7 +208,9 @@
       ],
       "doi": "10.7937/tcia.x0h0-1706",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -214,7 +221,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 18,
+      "metadataVersion": 22,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2021,
@@ -264,7 +271,26 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Abdomen"
+        },
+        {
+          "subject": "Chest"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Non-Cancer"
+        },
+        {
+          "subject": "Pelvis"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -284,12 +310,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:09Z",
+      "updated": "2026-11-12T20:59:03Z",
       "url": "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/",
       "version": "2",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 4559
+      "viewCount": 5504
     },
     "nbia": {
       "body_parts": [

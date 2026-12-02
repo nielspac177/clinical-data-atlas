@@ -1,0 +1,38 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mistie-iii-brain-segmentation",
+  "payload": {
+    "abstract": "<p>This resource supports evaluation of automated brain extraction (skull-stripping) in head CT from the MISTIE III intracerebral haemorrhage trial. It has two components. (1) Full-cohort visual QC: for 5,062 scans from 499 participants, PNG overlays (axial, coronal, sagittal) of the brain mask from each of seven methods (CTBET-UNet, 2,403 scans; see Methods), with pass/fail ratings for volumetric, registration and deep-learning failures in CSV files. (2) Manual reference set: for 10 purposively selected examinations from 10 participants, defaced CT volumes, expert full-brain masks, and the masks from the seven automated methods. The 10-scan set was created because other manual datasets used in the accompanying evaluation had been used to train some algorithms. It supports reference-based validation and illustrative benchmarking. It is not for training or for estimating performance in the full MISTIE III population. NIfTI volumes and masks are released for the 10 scans only.</p>",
+    "access_policy": "Restricted",
+    "compressed_storage_size": 677309924,
+    "core_doi": "10.13026/qdrt-a685",
+    "dua": {
+      "name": "PhysioNet Restricted Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Restricted Health Data License 1.5.0"
+    },
+    "main_storage_size": 687757598,
+    "public_project_uuid": "a3f7f248-e6a8-4990-b23b-6f048c81ed9d",
+    "publish_date": "2026-11-17",
+    "resource_type": "Database",
+    "short_description": "Manual, full-brain segmentations for 10 head computed tomography (CT) examinations from 10 participants in the MISTIE III intracerebral haemorrhage trial.",
+    "slug": "mistie-iii-brain-segmentation",
+    "source_url": "https://physionet.org/content/mistie-iii-brain-segmentation/1.0/",
+    "title": "Brain Segmentation Performance in Head CT from MISTIE III Trial",
+    "topics": [
+      "stroke",
+      "intracerebral hemorrhage",
+      "neuroimaging",
+      "ct",
+      "head ct"
+    ],
+    "version": "1.0",
+    "version_doi": "10.13026/a3rk-n089"
+  },
+  "source": "physionet"
+}

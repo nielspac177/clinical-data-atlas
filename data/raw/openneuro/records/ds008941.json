@@ -1,0 +1,156 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008941",
+  "payload": {
+    "created": "2026-10-14T20:37:18.329Z",
+    "id": "ds008941",
+    "latestSnapshot": {
+      "created": "2026-11-06T10:31:08.000Z",
+      "description": {
+        "Authors": [
+          "Yohay Zvi",
+          "Nitai Kerem",
+          "Eldad Aviv",
+          "Yaara Yeshurun"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008941.v1.0.1",
+        "Funding": null,
+        "HowToAcknowledge": "Please cite Zvi, Kerem, Aviv & Yeshurun (PNAS, doi:10.1073/pnas.2624145123).",
+        "License": "CC0",
+        "Name": "In-group neural alignment serves as a biomarker of social identity",
+        "ReferencesAndLinks": [
+          "https://osf.io/a9xqj/",
+          "https://github.com/YohayZvi/religion-neuro-sync",
+          "https://www.pnas.org/doi/10.1073/pnas.2624145123"
+        ]
+      },
+      "readme": "# In-group neural alignment serves as a biomarker of social identity\n\nRaw fMRI data for:\nYohay Zvi (1), Nitai Kerem (1), Eldad Aviv (2), Yaara Yeshurun (1, 2).\nIn-group neural alignment serves as a biomarker of social identity.\nPNAS (2026; https://www.pnas.org/doi/10.1073/pnas.2624145123).\n\n(1) Sagol School of Neuroscience, Tel Aviv University, Tel Aviv, Israel\n(2) School of Psychological Sciences, Tel Aviv University, Tel Aviv, Israel\n\nYaara Yeshurun Lab, Tel Aviv University.\nContact: Yohay Zvi (yohayzvi@gmail.com), Yaara Yeshurun (yaara.yeshurun@gmail.com)\n\n## Participants\n42 healthy, right-handed native Hebrew speakers (ages 21-33):\n- Religious (N = 21, 13 female): sub-rel01 ... sub-rel21\n- Secular   (N = 21, 14 female): sub-sec01 ... sub-sec21\nGroup membership is listed in participants.tsv. Participants were assigned to\ngroups by a preliminary questionnaire; religious participants were recruited from\na less conservative sector to ensure familiarity with the stimuli without offense.\nThe study was approved by Tel Aviv University's Ethics Committee and by the\nHelsinki Institutional Committee of the Sheba Tel-Hashomer Medical Center, and\nall participants gave written informed consent.\n\n## Task: free-viewing video task\nA single free-viewing video task. Participants passively watched three short\nHebrew social media and TV news videos, one per run, with no task during viewing.\nBecause this is naturalistic viewing, there are no events.tsv files.\n- task-neutral: weather report (2:07)\n- task-kosher:  video presented by a religious spokesman describing the risks of\n                non-institutional Kosher certification (2:23)\n- task-chametz: news report on hospitals banning Chametz during Passover (2:33)\nEach video was preceded by 8 s and followed by 10 s of grey screen, so the video\nstarts 8 s (8 volumes) after the first volume of each run. The neutral video was\nalways shown first; the order of the Kosher and Chametz videos varied across\nparticipants.\n\nAfter each video, participants rated agreement, interest and emotional engagement\non a visual analogue scale (0-100) inside the scanner. These ratings, the\npost-scan questionnaires and the stimuli are available on OSF (see below), not in\nthis dataset.\n\n### Run length\nThe number of volumes per run varies across participants (137-220). Recording was\nstopped at different points relative to the in-scanner rating questions: for some\nparticipants before the questions, for others during or after them. Volumes after\nthe end of the 10 s post-video grey screen may therefore include the rating period\nand should not be treated as stimulus-driven.\nsub-rel18 task-neutral is shorter (137 volumes) due to a technical problem with\nthe scanner; 128 TRs of this video were used in the analyses reported in the paper.\n\n## MRI acquisition\nSiemens Prisma 3T, 64-channel head-neck coil.\n- T1w: MPRAGE, TR = 2400 ms, TE = 2.78 ms, TI = 1000 ms, flip angle 8 deg,\n  bandwidth 200 Hz/px, GRAPPA 2, 0.9 mm isotropic.\n- BOLD: multiband gradient-echo EPI (CMRR), multiband factor 6, TR = 1000 ms,\n  TE = 30 ms, flip angle 60 deg, 2 mm isotropic, 72 slices.\nAcquisition parameters are taken from the DICOM headers and are listed in full in\neach image's JSON sidecar. DICOMs were converted to NIfTI with dcm2niix\n(v1.0.20190902). T1w images were defaced with quickshear (v1.2.0), using each\nparticipant's brain mask.\n\n## Related resources\nStimuli, behavioral data and analysis code (OSF):\nhttps://osf.io/a9xqj/\nGitHub repository: https://github.com/YohayZvi/religion-neuro-sync\n\n\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [],
+        "size": 28858158827,
+        "subjects": [
+          "sec21",
+          "rel09",
+          "sec15",
+          "rel04",
+          "rel03",
+          "rel12",
+          "rel06",
+          "rel14",
+          "rel16",
+          "sec03",
+          "rel05",
+          "rel01",
+          "rel07",
+          "rel02",
+          "rel10",
+          "rel13",
+          "rel08",
+          "rel15",
+          "sec12",
+          "sec11",
+          "sec19",
+          "sec18",
+          "sec17",
+          "sec16",
+          "sec13",
+          "sec10",
+          "sec09",
+          "sec08",
+          "sec14",
+          "sec07",
+          "sec06",
+          "sec05",
+          "sec04",
+          "sec01",
+          "rel21",
+          "sec20",
+          "sec02",
+          "rel11",
+          "rel17",
+          "rel19",
+          "rel20",
+          "rel18"
+        ],
+        "tasks": [
+          "chametz",
+          "kosher",
+          "neutral"
+        ],
+        "totalFiles": 344
+      },
+      "tag": "1.0.1"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "Healthy / Control",
+      "grantFunderName": "Israel Science Foundation ",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "Between-group (religious vs. secular), naturalistic viewing of three short videos in a single fMRI session",
+      "studyDomain": "Social Neuroscience ",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-10-15T08:00:01.781Z"
+  },
+  "source": "openneuro"
+}

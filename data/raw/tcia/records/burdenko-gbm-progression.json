@@ -6,7 +6,7 @@
   "native_id": "burdenko-gbm-progression",
   "payload": {
     "datacite": {
-      "citationCount": 7,
+      "citationCount": 8,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -195,7 +195,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2023-04-10",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "The Burdenko Glioblastoma Progression Dataset (BGPD) is a systematic data collection from 180 patients with primary glioblastoma treated at the Burdenko National Medical Research Center of Neurosurgery between 2014 and 2020. \nFor each patient, the dataset includes imaging studies conducted for radiotherapy planning and follow-up studies. The radiotherapy studies consist of 4 MRI sequences (T1, T1C, T2, FLAIR), a topometric CT scan, and associated radiotherapy planning files (RTSTRUCT, RTPlan, and RTDose). Follow-up studies (from 1 to 8-time per patient) include 2-4 MRI sequences (with a minimal set of T1C and FLAIR) per patient. Additional genetic information (IDH1/2, MGMT mutations); and a treatment response status (tumour progression, tumour pseudoprogression, treatment response) are available for a subset of patients. ",
@@ -205,7 +210,10 @@
       ],
       "doi": "10.7937/e1qp-d183",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -216,7 +224,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 19,
+      "metadataVersion": 23,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2023,
@@ -281,7 +289,23 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Brain"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Glioblastoma"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -296,12 +320,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-12-17T18:48:11Z",
+      "updated": "2026-11-12T20:49:55Z",
       "url": "https://www.cancerimagingarchive.net/collection/burdenko-gbm-progression/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 6192
+      "viewCount": 7407
     },
     "nbia": null
   },

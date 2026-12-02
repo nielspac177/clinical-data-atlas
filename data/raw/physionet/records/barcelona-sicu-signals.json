@@ -1,0 +1,30 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "barcelona-sicu-signals",
+  "payload": {
+    "abstract": "<p>Bedside monitors in intensive care units continuously generate high-resolution physiological signals that are rarely preserved systematically for research. This resource makes available to the community a set of multiparametric waveform recordings prospectively acquired in the surgical intensive care unit of Hospital Cl&iacute;nic de Barcelona (Spain). Data were captured with the open-source software VitalRecorder connected to Philips IntelliVue monitors, using a decentralized architecture without network transmission. Signals were recorded at their native sampling rates (electrocardiogram up to 500 Hz; plethysmography and invasive arterial pressure at 125 Hz; capnography, respiration and ventilator waveforms at 62.5 Hz; numeric trends at 1 Hz) and stored in the compressed binary .vital format. The set comprises 4,349 recordings (approximately 82 GB) totalling around 20,500 hours of monitoring over a twelve-month period. After privacy processing, 43 signal categories are published, all present in enough recordings to satisfy a k-anonymity threshold (k greater than or equal to 10, evaluated globally over the whole release, without temporal partitioning). The recordings, collected in pseudonymized form, are anonymized for this release: absolute timestamps, device and bed identifiers, patient data, and infrequent or potentially identifying signals are removed, leaving no re-identification key, and all times are relative to the start of each recording. Files are organized under a single folder with sequential names and are accompanied by per-recording metadata and documentation. The resource enables the development and validation of signal-based algorithms without the need for tabular clinical variables.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 81663869280,
+    "core_doi": "10.13026/fvrf-2v41",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International Public License"
+    },
+    "main_storage_size": 86102899839,
+    "public_project_uuid": "251cb7e3-e1e5-4207-8d8c-9368f15f5d46",
+    "publish_date": "2026-10-19",
+    "resource_type": "Database",
+    "short_description": "This dataset contains multiparametric physiological waveform recordings obtained from bedside monitors in the surgical intensive care unit (UCIQ) of Hospital Clínic de Barcelona (Spain).",
+    "slug": "barcelona-sicu-signals",
+    "source_url": "https://physionet.org/content/barcelona-sicu-signals/1.0.0/",
+    "title": "Continuous high-density physiological signals from a surgical intensive care unit at Hospital Clínic de Barcelona",
+    "topics": [],
+    "version": "1.0.0",
+    "version_doi": "10.13026/hgz9-s056"
+  },
+  "source": "physionet"
+}

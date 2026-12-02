@@ -1,0 +1,97 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008970",
+  "payload": {
+    "created": "2026-10-22T09:44:11.041Z",
+    "id": "ds008970",
+    "latestSnapshot": {
+      "created": "2026-11-19T03:24:43.000Z",
+      "description": {
+        "Authors": [
+          "Jianyu Yuan",
+          "Hongtao Zhang",
+          "Liwen Wan",
+          "Yuanxi Shen",
+          "Zhifei Zhu",
+          "Yexin Han",
+          "Zeping Xie",
+          "Pingfu Wang",
+          "Qian Wan",
+          "Xiaojing Long",
+          "Chao Zou",
+          "Dong Liang",
+          "Hairong Zheng",
+          "Ye Li",
+          "Yi He"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008970.v1.1.0",
+        "Funding": null,
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "UMR-5T human MRI",
+        "ReferencesAndLinks": null
+      },
+      "readme": "UMR-5T human MRI\n\nThis BIDS dataset contains MRI recordings from nine participants acquired at\n5 tesla on a UIH uMR Jupiter scanner. Participants sub-01 through sub-08 form\nthe original eight-participant cohort. Participant sub-09 contributes an\nadditional checkerboard task-fMRI run and its corresponding T1-weighted image.\n\nThe dataset includes 56 NIfTI images: nine T1-weighted, seven T2-weighted,\nseven FLAIR, nine resting-state BOLD runs, one checkerboard task BOLD run,\nnine BOLD reverse-encoding reference images, seven diffusion-weighted runs,\nand seven diffusion reverse-encoding reference images. Participant sub-01\nhas two resting-state BOLD runs and a T1-weighted image; sub-02 through sub-08\neach have one resting-state BOLD run and all three structural contrasts.\nSub-09 has one T1-weighted image and one task BOLD run, without an accompanying\nreverse-encoding reference image. Scout images, clinical reports, derived\ndiffusion maps, and additional TOF acquisitions are not included.\nAcquisition parameters and fieldmap associations are provided in the JSON\nsidecars. The eight-participant resting-state benchmark cohort is unchanged.\n\nCheckerboard task\n\nThe sub-09 run contains 600 volumes at TR = 1 s and 1.6 mm isotropic resolution.\nThe documented design comprises four 150-second groups. Each group begins\nwith a 30-second baseline, followed by four repetitions of 12 seconds of\ncheckerboard stimulation and 18 seconds of fixation/rest. There are 16\nstimulus blocks in total. The accompanying events.tsv specifies their nominal\nonsets and durations relative to the first saved volume of the complete run.\nNo volumes were removed from the released image.\n\nEvent timing follows the acquisition-design record and agrees with the\nhistorical analysis script. Individual stimulus-trigger logs were not\navailable for independent verification; these event times represent the\ndocumented nominal design, not measured trial-level trigger timestamps.\nAnalyses that remove initial volumes must adjust event onsets consistently.\n\nDe-identification and image preparation\n\nAcquisition dates, equipment serial identifiers and nonessential free-text\nmetadata have been omitted. NIfTI free-text fields and extensions have been\nremoved. Original DICOM files and internal participant identifiers are not\ndistributed.\n\nAll 23 structural images have been defaced. The FSL defacing mask was estimated\non a temporary 1 mm T1-weighted copy and transferred to the native image grid\nwith nearest-neighbour interpolation. For T2-weighted and FLAIR images, rigid\nregistration to the temporary T1-weighted copy was used only to transfer the\nbinary mask. The released structural images retain their original voxel grid,\naffine, data type and intensity scaling; values inside the retained region are\nbitwise unchanged, and masked voxels are set to zero. Temporary resampled\nimages, masks and registration matrices are not part of this dataset.\n\nOrthogonal before/after images were visually checked for facial removal and\nunintended brain removal. This sampled visual check is not an exhaustive\nsegmentation-based assessment. Functional, diffusion and reference image\nvoxel arrays were not resampled or otherwise preprocessed during packaging.\n\nLicense: CC0.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_structural",
+          "mri_diffusion",
+          "mri_functional"
+        ],
+        "sessions": [],
+        "size": 14777576067,
+        "subjects": [
+          "09",
+          "02",
+          "03",
+          "04",
+          "07",
+          "08",
+          "01",
+          "05",
+          "06"
+        ],
+        "tasks": [
+          "checkerboard",
+          "Resting state"
+        ],
+        "totalFiles": 133
+      },
+      "tag": "1.1.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "Eight participants with structural MRI, resting-state fMRI, and diffusion MRI acquired at 5T. Structural images have been defaced; images remain in native acquisition space.",
+      "studyDomain": "Multimodal human MRI at 5T: structural MRI, resting-state fMRI, and diffusion MRI.",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-10-23T06:37:04.972Z"
+  },
+  "source": "openneuro"
+}

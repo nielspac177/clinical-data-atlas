@@ -1,0 +1,37 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "scai-sci-gait",
+  "payload": {
+    "abstract": "<p>Instrumented gait analysis is the reference for assessing walking after spinal cord injury (SCI), but it needs a motion-capture laboratory that few clinics have, and markerless video methods are rarely validated on neurological gait. This dataset pairs both for 240 adults with traumatic or non-traumatic SCI assessed in the gait laboratory of the Swiss Paraplegic Centre, Nottwil. It contains 300 motion-capture trials (C3D: 20 lower-body markers, two force plates, and surface EMG in 194 trials), 300 three-dimensional SMPL body-model sequences reconstructed with CameraHMR from sagittal video of the same sessions, 299 renderings of those sequences, and a clinical table of the 240 participants coded to the International SCI Core Data Set v3.0 (sex, age group, neurologic category, completeness, etiology, time since injury), with grouped lower-extremity motor score, SCIM III mobility, spasticity, vibration sense and walking condition. An index describes every file, per-trial spatiotemporal gait parameters are provided, and one data dictionary documents every column. The data were de-identified following the SPHN risk assessment framework; no image of a participant is released. The resource supports benchmarking of markerless 3D pose and shape estimation on pathological gait, biomechanical modelling, and the study of gait patterns after SCI.</p>",
+    "access_policy": "Contributor Review",
+    "compressed_storage_size": 4106370902,
+    "core_doi": "10.13026/t5tx-6077",
+    "dua": {
+      "name": "PhysioNet Contributor Review Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Contributor Review Health Data License 1.5.0"
+    },
+    "main_storage_size": 4565648675,
+    "public_project_uuid": "a6197fe1-18f3-4bfd-9aa5-63f0ffbf087f",
+    "publish_date": "2026-11-25",
+    "resource_type": "Database",
+    "short_description": "Gait of 240 adults with spinal cord injury: laboratory motion capture with force plates and EMG, 3D SMPL body models reconstructed from video of the same sessions, and clinical data coded to the International SCI Core Data Set.",
+    "slug": "scai-sci-gait",
+    "source_url": "https://physionet.org/content/scai-sci-gait/1.0.0/",
+    "title": "SCAI-SCI Gait Dataset: Motion Capture of Overground Walking in Adults with Spinal Cord Injury",
+    "topics": [
+      "neurorehabilitation",
+      "motion capture",
+      "sci",
+      "gait analysis"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/rjsm-p475"
+  },
+  "source": "physionet"
+}

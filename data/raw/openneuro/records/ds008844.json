@@ -1,0 +1,170 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008844",
+  "payload": {
+    "created": "2026-09-18T07:51:52.802Z",
+    "id": "ds008844",
+    "latestSnapshot": {
+      "created": "2026-11-10T13:50:48.000Z",
+      "description": {
+        "Authors": [
+          "Batiah Keissar",
+          "Brianna Yamasaki",
+          "Upasana Nathaniel",
+          "Avantika Mathur",
+          "Jiuru Wang",
+          "Demi Zhang",
+          "Haaris Khan",
+          "Tali Bitan",
+          "James R. Booth"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008844.v1.0.0",
+        "Funding": [
+          "National Science Foundation BCS 1753626, awarded to James R. Booth",
+          "National Science Foundation BCS 1753611, awarded to Vedran Dronjic",
+          "United States-Israel Binational Science Foundation 2017613, awarded to Tali Bitan"
+        ],
+        "HowToAcknowledge": "Please cite the publication describing The Neural Basis of Morphological Learning of Words.",
+        "License": "CC0",
+        "Name": "The Neural Basis of Morphological Learning of Words",
+        "ReferencesAndLinks": [
+          "https://openneuro.org/"
+        ]
+      },
+      "readme": "# Known Issues\n\n* Not all participants have data for all functional tasks. The number of participants with available data is:\n  - AR (Auditory Repetition): N = 39\n  - uAR (Untrained Auditory Repetition): N = 36\n  - MJ (Meaning Judgement): N = 39\n  - uMJ (Untrained Meaning Judgement): N = 34\n\n* Some subjects/sessions have missing functional runs or incomplete task data. These differences reflect the data that were available from the original acquisition.\n\n* Sub-9079 ses-1: Both AR runs (301 and 401) retained; physical notes suggest they may be complementary scan parts.\n\n* Sub-9047 ses-2 MJ: The D1S0401 is an incomplete acquisition and contains only 22 volumes (~44 s), whereas D1S0501 contains 197 volumes (~394 s) and matches the full MATLAB event sequence (last onset 378.414 s).\n\n* Sub-9025 does not have events.tsv files as there were no output files found for this subject\n\n* Sub-9102 only has dir64 dwi scan and does not have dir6 dwi scan\n\n* Partial event runs: sub-9033/ses-2/D1S0401; sub-9069/ses-2/D1S0401 (discarded segment); sub-9070/ses-1/D1S0401; sub-9100/ses-1/D1S0401 (discarded segment); sub-9114/ses-2/D1S0301; sub-9114/ses-2/D1S0401. Partial runs were matched to the closest-timed available BOLD scan where possible; full scan/event matches were prioritized, and ambiguous partial runs were left unchanged.\n\n* The dataset was converted from DICOM to NIfTI using dcm2niix (v1.0.20230411). T1-weighted images were defaced using pydeface.\n\n* The dataset has been curated according to the BIDS specification, including correction of file naming, JSON metadata, phase-encoding directions, fieldmap IntendedFor fields, and functional events-file naming.\n\n* Some differences in the number of volumes across scans may be present due to the original acquisition and scanner procedures.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_diffusion",
+          "mri_structural"
+        ],
+        "sessions": [
+          "1",
+          "2"
+        ],
+        "size": 40610384060,
+        "subjects": [
+          "9029",
+          "9030",
+          "9046",
+          "9102",
+          "9079",
+          "9042",
+          "9044",
+          "9041",
+          "9043",
+          "9034",
+          "9038",
+          "9035",
+          "9059",
+          "9040",
+          "9033",
+          "9032",
+          "9031",
+          "9028",
+          "9027",
+          "9026",
+          "9025",
+          "9045",
+          "9047",
+          "9048",
+          "9091",
+          "9092",
+          "9096",
+          "9100",
+          "9114",
+          "9093",
+          "9113",
+          "9110",
+          "9074",
+          "9071",
+          "9070",
+          "9069",
+          "9067",
+          "9050",
+          "9049",
+          "9075",
+          "9036",
+          "9037",
+          "9999"
+        ],
+        "tasks": [
+          "MJ",
+          "AR",
+          "rest",
+          "uMJ",
+          "uAR"
+        ],
+        "totalFiles": 1945
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "Within-subject repeated-measures design; participants learned an artificial language and were tested on trained and untrained items; fMRI and behavioral measures were collected longitudinally across training/testing sessions.",
+      "studyDomain": "Language learning; second-language acquisition; artificial language learning; cognitive neuroscience",
+      "studyLongitudinal": "Longitudinal"
+    },
+    "publishDate": "2026-11-15T10:59:03.757Z"
+  },
+  "source": "openneuro"
+}

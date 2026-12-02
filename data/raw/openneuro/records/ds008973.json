@@ -1,0 +1,109 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008973",
+  "payload": {
+    "created": "2026-10-22T11:32:47.149Z",
+    "id": "ds008973",
+    "latestSnapshot": {
+      "created": "2026-10-23T09:16:04.000Z",
+      "description": {
+        "Authors": [
+          "Jaime Barranco",
+          "Yiwei Jia",
+          "Eleonora Fornari",
+          "Oscar Esteban",
+          "Jean-Baptiste Ledoux",
+          "Mauro Leidi",
+          "Helene Vitali",
+          "Cédric Campos Carvalho",
+          "Elena Najdenovska",
+          "Laura Elena Raileanu",
+          "Jessica Bastiaansen",
+          "Micah M. Murray",
+          "Benedetta Franceschiello"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008973.v1.0.0",
+        "Funding": [
+          "Fondation Asile des aveugles (grant #232933 to M.M.M.)",
+          "A grantor advised by Carigest SA (#232920 to M.M.M.)",
+          "Swiss National Science Foundation (grants #169206 to M.M.M., #220433 and #229214 to B.F.)",
+          "HES-SO University of Applied Sciences and Arts Western Switzerland (grant 129816/IA-RECHERCHE23-19)"
+        ],
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "MR-EyeTrack: gaze-resolved 3D T1w MRI of the eye with simultaneous eye tracking",
+        "ReferencesAndLinks": [
+          "https://github.com/MattechLab/MR-EyeTrack"
+        ]
+      },
+      "readme": "# MR-EyeTrack\n\n3D radial-spiral T1-weighted (pulseq LIBRE) MRI of the eye with simultaneous SR Research EyeLink\neye tracking. Each k-space readout (TR 8 ms) is labelled by gaze direction (up / down / left / right)\nand each bin is reconstructed independently, giving four motion-resolved images per subject.\n\n## Layout\n\n| path | content |\n| --- | --- |\n| `sub-*/anat/*_acq-full_rec-regu_T1w` | LIBRE image from all fixation readouts (no gaze binning), regularised (STEVA) |\n| `sub-*/anat/*_acq-full_rec-grid_T1w` | same readouts, gridding (MATHILDA) |\n| `sub-*/anat/*_acq-mprage_T1w` | reference MPRAGE from the scanner (Siemens IDEA), converted from DICOM |\n| `sourcedata/sub-*/rawdata` | Siemens twix `.dat`: `_T1wLIBRE` (main), `_HC` / `_BC` (head / body coil prescans), `_AdjCoilSens` |\n| `sourcedata/sub-*/et` | eye tracking: original EyeLink / PsychoPy files (EDF, csv, log, psydat) and the BIDS conversion (`.tsv.gz` + `.json`) |\n| `sourcedata/pulseq` | the `.seq` files defining the k-space trajectory (prescan and main) |\n| `derivatives/mreyetrack-recon` | gaze-binned and other reconstructions, coil sensitivity maps |\n| `derivatives/mreyetrack-binning` | ET masks and per-readout gaze labels, ET-MRI sync corrections |\n\n## File naming\n\n- `acq-up|down|left|right` gaze bin, `acq-full` all readouts.\n- `rec-regu` regularised iterative compressed-sensing reconstruction (STEVA, 20 iterations, delta 1);\n  `rec-grid` gridding (MATHILDA, the initial estimate of the iterative recon).\n- `desc-keep50|keep25|keep5` random undersampling study: percentage of the clean readouts kept.\n- Images are 240 x 240 x 240, about 1 mm isotropic, float32, RAS.\n\n## Readout indexing\n\nOf 82 368 acquired readouts (44 segments x 1872 shots), segment 1 of each shot (SI navigator) and the\nfirst 14 shots (warm-up) are dropped, leaving 79 894 (43 x 1858). Labels use the same ordering.\nIn numpy: `mask.reshape(1872, 44)[14:, 1:].ravel()`; MATLAB is column-major.\n\n## Authors\n\nJaime Barranco (1,2,3), Yiwei Jia (1,2,4), Eleonora Fornari (3,5), Oscar Esteban (1), Jean-Baptiste Ledoux (3,5),\nMauro Leidi (1,2), Helene Vitali (6,7), Cédric Campos Carvalho (8), Elena Najdenovska (8),\nLaura Elena Raileanu (8), Jessica Bastiaansen (9,10), Micah M. Murray (2,3), Benedetta Franceschiello (1,2).\n\n1. HES-SO University of Applied Sciences and Arts Western Switzerland.\n2. The Sense Innovation and Research Centre, Lausanne and Sion, Switzerland.\n3. Department of Radiology, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland.\n4. Graduate School for Cellular and Biomedical Sciences, University of Bern, Bern, Switzerland.\n5. CIBM Center for Biomedical Imaging, Lausanne, Switzerland.\n6. Unit for visually impaired people, Italian Institute of Technology, Genova, Italy.\n7. Department of Computer Science, Bioengineering, Robotics and Systems, University of Genoa, Genova, Italy.\n8. School of Engineering and Management Vaud (HEIG-VD), HES-SO University of Applied Sciences and Arts Western\n   Switzerland, Yverdon-les-Bains, Switzerland.\n9. Department of Diagnostic, Interventional and Pediatric Radiology (DIPR), Inselspital, Bern University Hospital,\n   University of Bern, Switzerland.\n10. Translation Imaging Center (TIC), Swiss Institute for Translational and Entrepreneurial Medicine, Bern, Switzerland.\n\nLead contact: Benedetta Franceschiello (benedetta.franceschiello@hevs.ch).\nTechnical contact: Jaime Barranco (jaime.barrancohernandez@hevs.ch).\nCode: https://github.com/MattechLab/MR-EyeTrack\n\n## Ethics, funding and competing interests\n\nThe MR-Eye Track protocol was approved by the local ethics committee through the Swiss BASEC\n(protocol number 2024-00165, 27 June 2024). The original protocol was approved by the cantonal ethics\ncommittee (protocol number 2018-00240). Funding is listed in `dataset_description.json`.\nThe authors had a previous patent application related to the original study; it has expired, and the\nauthors declare no competing interests.\n\n## Not included\n\nThe split k-space (mitosius, ~50 GB per subject) and the ROI-PCA compressed k-space are not shared; they\ncan be rebuilt from `sourcedata` + `derivatives/mreyetrack-binning` with the MR-EyeTrack pipeline.\nThe reference MPRAGE is not available for sub-010 and sub-011.\n\n## Known issues\n\n- Eye tracking of sub-007 and sub-009 started after the scan began (offsets -451 / -456 ms), unlike the\n  other subjects (about +61 ms). All offsets, plus the per-subject EyeLink clock-rate error, are in\n  `derivatives/mreyetrack-binning/sync_corrections.mat` and are already applied to the `_sync` labels.\n- The `acq-full_rec-grid` images of sub-001 to sub-005 are stored without intensity normalization (values\n  around 1e-8, against about 1-10 for every other image). They are intact, but a viewer with a fixed display\n  window shows them black; rescale the display window to view them.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_structural"
+        ],
+        "sessions": [],
+        "size": 1624989996,
+        "subjects": [
+          "009",
+          "011",
+          "013",
+          "001",
+          "002",
+          "003",
+          "008",
+          "010",
+          "007",
+          "004",
+          "012",
+          "006",
+          "005",
+          "014",
+          "015"
+        ],
+        "tasks": [],
+        "totalFiles": 91
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": false,
+      "ages": [
+        30,
+        26,
+        44,
+        42,
+        32,
+        40,
+        28,
+        40,
+        25,
+        21,
+        28,
+        27,
+        27,
+        30,
+        24
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "mri"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-10-23T09:18:18.682Z"
+  },
+  "source": "openneuro"
+}

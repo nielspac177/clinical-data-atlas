@@ -10,7 +10,7 @@
   "native_id": "FDG-PET-CT-Lesions",
   "payload": {
     "datacite": {
-      "citationCount": 24,
+      "citationCount": 27,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -39,7 +39,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-08-17",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Purpose: To provide an annotated data set of oncologic PET/CT studies for the development and training of machine learning methods and to help address the limited availability of publicly available high-quality training data for PET/CT image analysis projects.  This data can also be used for machine learning challenges.  \nData: The anonymized publication of data was approved by the local ethics committee and data protection officer. 501 consecutive whole body FDG-PET/CT data sets of patients with malignant lymphoma, melanoma and non small cell lung cancer (NSCLC) as well as 513 data sets without PET-positive malignant lesions (negative controls) examined between 2014 and 2018 at the University Hospital Tübingen were included. All examinations were acquired on a single, state-of-the-art PET/CT scanner (Siemens Biograph mCT). The imaging protocol consists of a diagnostic CT scan (mainly from skull base to mid-thigh level) with intravenous contrast enhancement in most cases, except for patients with contraindications. The following CT parameters were used: reference dose of 200 mAs, tube voltage of 120 kV, iterative reconstruction with a slice thickness of 2 - 3 mm. In addition, a whole-body FDG-PET scan was acquired 60 minutes after I.V. injection of 300-350 MBq 18F-FDG. PET data were reconstructed using an ordered-subset expectation maximization (OSEM) algorithm with 21 subsets and 2 iterations and a gaussian kernel of 2 mm and a matrix size of 400 x 400.\n\nAll data sets were analyzed in a clinical setting by a radiologist and nuclear medicine physician in consensus identifying primary tumors and metastases in each data set. All FDG-avid lesions identified as malignant based on patient history and prior examinations were manually segmented on PET images in a slice-per-slice manner by a single reader using dedicated software (NORA imaging platform, University of Freiburg, Germany).\n\nWe provide the anonymized original DICOM files of all studies as well as the DICOM segmentation masks.  Primary diagnosis, age and sex are provided as non-imaging information. In addition, we  provide a link to code that can produce a preprocessed version of the data with resampled and aligned PET, CT, and masks as a NIfTI file ready to use in machine learning projects.",
@@ -49,7 +54,10 @@
       ],
       "doi": "10.7937/gkr0-xv29",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -60,7 +68,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 15,
+      "metadataVersion": 19,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2022,
@@ -206,7 +214,35 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Lung"
+        },
+        {
+          "subject": "Lung Non-Small Cell Carcinoma"
+        },
+        {
+          "subject": "Lymphoid System"
+        },
+        {
+          "subject": "Lymphoma"
+        },
+        {
+          "subject": "Melanoma"
+        },
+        {
+          "subject": "Radiology Images"
+        },
+        {
+          "subject": "Skin of Body"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -226,12 +262,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2026-08-17T17:41:27Z",
+      "updated": "2026-11-12T20:54:12Z",
       "url": "https://www.cancerimagingarchive.net/collection/fdg-pet-ct-lesions/",
       "version": "2",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 32598
+      "viewCount": 37939
     },
     "nbia": {
       "body_parts": [

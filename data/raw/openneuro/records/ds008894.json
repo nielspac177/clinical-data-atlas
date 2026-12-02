@@ -1,0 +1,159 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008894",
+  "payload": {
+    "created": "2026-09-30T21:04:15.293Z",
+    "id": "ds008894",
+    "latestSnapshot": {
+      "created": "2026-10-02T19:44:11.000Z",
+      "description": {
+        "Authors": [
+          "Yoojin Lee",
+          "Jessica Gilbert",
+          "Carlos Zarate",
+          "Elizabeth Ballard"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008894.v1.0.0",
+        "Funding": [
+          "Intramural Research Program of the National Institutes of Health (NIH) ZIAMH002927"
+        ],
+        "HowToAcknowledge": null,
+        "License": "CC0",
+        "Name": "Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk",
+        "ReferencesAndLinks": [
+          "https://doi.org/10.1016/j.pscychresns.2026.112205"
+        ]
+      },
+      "readme": "# Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk\n\n## Overview\n\nThis dataset contains magnetoencephalography (MEG) data acquired while participants completed a suicide dot-probe task. It was used to investigate whether suicide risk is associated with altered selective attention to mortality-related information and with changes in the cortical dynamics that support sensory processing and attentional control as described in the paper: Lee Y, Gilbert JR, Lamontagne SJ, et al. Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk. Psychiatry Res Neuroimaging. 2026;359:112205. doi:10.1016/j.pscychresns.2026.112205.\n\n## Participants and recruitment\n\nThe dataset includes 43 participants of the 53 adults in the manuscript who consented to data sharing, aged 19-67 years (mean 37.1, SD 14.3), 27 females and 16 males.\n\nPsychiatric diagnoses were confirmed with the Structured Clinical Interview\nfor DSM Psychiatric Disorders (SCID). The participants were assigned to one of three groups:\n- `suicide risk` (n = 12): individuals with a lifetime history of suicidal ideation or a suicide attempt;\n- `clinical control` (n = 13): individuals with depression and no history of suicide risk; and\n- `healthy volunteer` (n = 18): individuals without the clinical characteristics defining the other groups.\n\nThe group counts above describe this dataset sample (43 participants).\n\nParticipants were recruited through the Neurobiology of Suicide protocol (NCT02543983) and the Development of Imaging Techniques for Studying Mood and Anxiety Disorders protocol (NCT00397111). Participants were excluded for current drug or alcohol dependence, severe or unstable medical conditions, a positive human immunodeficiency virus test, pregnancy, neurological conditions, schizophrenia, or inability to speak English. Participants were either medication-free or continued clinically indicated prescribed medications. Study procedures were conducted under the applicable institutional review and informed-consent requirements. Each patient was assigned a Clinical Research Advocate from the Human Subjects Protection Unit who served as an independent advocate from consent through study completion.\n\n## MEG acquisition\n\nMEG was collected with a 275-channel CTF system equipped with superconducting quantum interference device-based axial gradiometers (VSM MedTech Ltd., Coquitlam, British Columbia, Canada). Data were recorded in a magnetically shielded room at 1200 Hz with a bandwidth of 0–300 Hz. Synthetic third-order balancing was used for active noise cancellation.\n\n### Anatomical MRI acquisition and MEG coregistration\n\nT1-weighted structural MRI was acquired with a 3 T GE Signa scanner (GE,\nMilwaukee, Wisconsin, USA) and are available for 23 subjects. The MEG data were coregistered to each\nparticipant's T1-weighted image using fiducial coils at the nasion and the left and right preauricular points.\n\n\n## Suicide dot probe task\n\nDuring MEG recording, participants performed a modified dot-probe task using life-related, death-related, and neutral words. Each trial presented a vertical pair of words followed by a probe in the former location of one of the words. Participants used a button box to indicate whether the probe appeared in the top or bottom location. Participants indicated the location of the probe as quickly and accurately as possible. A trial was congruent when the probe replaced the target word and incongruent when it replaced the neutral word.\n\nThe task included five conditions:\n- death congruent\n- death incongruent\n- life congruent\n- life incongruent\n- neutral: stimulus 2 neutral words\n\nMEG runs consisted of 336 trials, 112 death related trials, 112 life related trials, and 112 neutral trials. The `*_events.tsv` files give the onset times for the MEG trigger stimulus and response events.\n\n## Clinical assessments\n\nThe `participants.tsv` file contains the summary totals for the following clinician rated assessments:\n- `cmars_madrs_tot`: Montgomery-Åsberg Depression Rating Scale (MADRS)\n- `cmars_hamd_24_tot`: 24-item Hamilton Depression Rating Scale (HAMD-24)\n- `cmars_hama_tot`: Hamilton Anxiety Rating Scale (HAM-A)\n- `ssi_total_curr` and `ssi_total_past`: Scale for Suicide Ideation (SSI), including past and current ideation.\n\nClinical scales were unavailable for the nine healthy volunteers recruited\nthrough NCT00397111.\n\n## Dataset contents and structure\n\nExample subject layout:\n\n```text\nsub-{label}/\n└── ses-1/\n    ├── anat/\n    │   ├── sub-{label}_ses-1_T1w.json\n    │   └── sub-{label}_ses-1_T1w.nii.gz\n    └── meg/\n        ├── sub-{label}_ses-1_coordsystem.json\n        ├── sub-{label}_ses-1_task-sprobe_channels.tsv\n        ├── sub-{label}_ses-1_task-sprobe_events.tsv\n        ├── sub-{label}_ses-1_task-sprobe_meg.json\n        └── sub-{label}_ses-1_task-sprobe_meg.ds/\n```\n\nThe `*_meg.ds/` directory contains the native CTF MEG recording. Its vendor\nfiles are retained as components of the raw recording.\n\n## Known issues\n\n- Partial MEG runs: sub-239 (285 trials), sub-319 (182 trials), sub-432 (321 trials), and sub-509 (335 trials).\n- 5 participants MEG data were excluded from this release.\n- Anatomical MRI scans are available for only 23 subjects.\n- For defacing purposes 2 subjects anatomical scans are skull stripped (sub-112 and sub-226)\n- Clinical scales are unavailable for some healthy volunteers.\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "meg",
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_structural"
+        ],
+        "sessions": [
+          "1"
+        ],
+        "size": 53920651484,
+        "subjects": [
+          "113",
+          "228",
+          "323",
+          "339",
+          "341",
+          "322",
+          "422",
+          "238",
+          "321",
+          "344",
+          "434",
+          "237",
+          "239",
+          "520",
+          "111",
+          "112",
+          "226",
+          "240",
+          "319",
+          "452",
+          "511",
+          "460",
+          "455",
+          "509",
+          "457",
+          "459",
+          "458",
+          "454",
+          "453",
+          "324",
+          "451",
+          "432",
+          "429",
+          "428",
+          "427",
+          "342",
+          "332",
+          "325",
+          "456",
+          "426",
+          "423",
+          "337",
+          "340"
+        ],
+        "tasks": [
+          "suicidedotprobe"
+        ],
+        "totalFiles": 267
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        29.2,
+        21.7,
+        23.6,
+        60.7,
+        42,
+        50.6,
+        25,
+        28.3,
+        34.3,
+        24,
+        22.4,
+        63.3,
+        60.1,
+        59.4,
+        19.6,
+        48.5,
+        48.4,
+        53.3,
+        67.2,
+        57.5,
+        65.7,
+        51.4,
+        36.5,
+        24.2,
+        30.8,
+        49.5,
+        33,
+        25.7,
+        32.1,
+        27.6,
+        21,
+        23,
+        30,
+        24,
+        27,
+        23,
+        35,
+        26,
+        30,
+        30,
+        39.3,
+        40.1,
+        32.5
+      ],
+      "associatedPaperDOI": null,
+      "dataProcessed": null,
+      "dxStatus": null,
+      "grantFunderName": null,
+      "modalities": [
+        "meg",
+        "mri"
+      ],
+      "species": null,
+      "studyDesign": null,
+      "studyDomain": null,
+      "studyLongitudinal": null
+    },
+    "publishDate": "2026-10-02T19:58:20.860Z"
+  },
+  "source": "openneuro"
+}

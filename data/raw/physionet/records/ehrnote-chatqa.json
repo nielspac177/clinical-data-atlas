@@ -1,0 +1,32 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "ehrnote-chatqa",
+  "payload": {
+    "abstract": "<p>EHRNote-ChatQA is a benchmark for evidence-grounded, multi-turn clinical question answering over longitudinal discharge summaries. Derived from de-identified MIMIC-IV data, it contains 967 patient-level samples covering one to five discharge summaries per patient and 16,072 medical-expert-verified multiple-choice questions.</p>\n<p>The dataset includes 8,036 clinical content questions and 8,036 paired evidence-grounding questions across eight categories: diagnosis, symptom, procedure, medication, microbiology, clinical assessment, clinical outcome, and discharge plan. Each content question is followed by a question asking which evidence-grounding source supports the preceding answer. All questions are five-option multiple choice.</p>\n<p>The questions within each sample are designed to reflect realistic inquiry patterns used by medical experts when reviewing a patient&rsquo;s discharge summaries. The dataset was constructed through an expert-informed pipeline combining a medical-expert-designed discharge-summary structuring schema, expert-curated multi-turn question-answering templates, and large language model-based data generation. Every patient-level question-answering sample was subsequently reviewed and, when necessary, revised by a medical expert to ensure clinical realism, accuracy, and reliable evidence grounding.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 11629401,
+    "core_doi": "10.13026/vr39-ra78",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 39731400,
+    "public_project_uuid": "3aa0e872-ff86-4bdb-9a4a-b959eee8a40c",
+    "publish_date": "2026-10-19",
+    "resource_type": "Database",
+    "short_description": "EHRNote-ChatQA is a benchmark of 967 patient-level multi-turn QA samples over longitudinal MIMIC-IV discharge summaries, with 16,072 medical-expert-verified content questions and evidence-grounding questions.",
+    "slug": "ehrnote-chatqa",
+    "source_url": "https://physionet.org/content/ehrnote-chatqa/1.0.0/",
+    "title": "EHRNote-ChatQA: A Benchmark for Evidence-Grounded Multi-Turn Clinical Question Answering over Longitudinal Discharge Summaries",
+    "topics": [],
+    "version": "1.0.0",
+    "version_doi": "10.13026/x533-f455"
+  },
+  "source": "physionet"
+}

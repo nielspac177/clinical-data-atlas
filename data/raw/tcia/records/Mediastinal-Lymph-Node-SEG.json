@@ -159,7 +159,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2024-08-28",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Accurate lymph node size estimation is critical for staging cancer patients, initial therapeutic management, and in longitudinal scans, assessing response to therapy. Machine learning models for medical image segmentation have shown remarkable progress in recent years, but we know of no tools available to fully quantify lymph nodes. Lymph nodes are often within the intensity profile of normal soft tissue and have ill-defined borders. Additionally, their presentation across subjects can vary significantly, making it difficult to scale from small datasets to a robust tool.\n\n This dataset contains chest CT scans from 540 patients acquired during treatment for various cancer types, curated for the LNQ2023 MICCAI Challenge (https://lnq2023.grand-challenge.org/ ) to help develop new segmentation tools from weakly annotated cases. The dataset contains both partially annotated (i.e., one mediastinal lymph node out of several in the case are segmented) as well as fully annotated (i.e., all mediastinal lymph nodes are segmented) cases and clinical data (gender/cancer type).",
@@ -169,7 +174,10 @@
       ],
       "doi": "10.7937/qvaz-ja09",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DICOM"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -180,7 +188,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 6,
+      "metadataVersion": 11,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2024,
@@ -204,7 +212,59 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Adenocarcinoma"
+        },
+        {
+          "subject": "Breast Cancer"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Colon Cancer"
+        },
+        {
+          "subject": "Head and Neck Cancer"
+        },
+        {
+          "subject": "Hodgkin Lymphoma"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Image Annotations"
+        },
+        {
+          "subject": "Lung Non-Small Cell Carcinoma"
+        },
+        {
+          "subject": "Lymph Node"
+        },
+        {
+          "subject": "Melanoma"
+        },
+        {
+          "subject": "Mesothelioma"
+        },
+        {
+          "subject": "Ovarian Cancer"
+        },
+        {
+          "subject": "Prostate Cancer"
+        },
+        {
+          "subject": "Radiology Images"
+        },
+        {
+          "subject": "Small Cell Lung Cancer"
+        },
+        {
+          "subject": "Thyroid Cancer"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -224,12 +284,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:05Z",
-      "url": "https://cancerimagingarchive.net/collection/mediastinal-lymph-node-seg/",
+      "updated": "2026-11-12T20:56:39Z",
+      "url": "https://www.cancerimagingarchive.net/collection/mediastinal-lymph-node-seg/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 7027
+      "viewCount": 7737
     },
     "nbia": {
       "body_parts": [

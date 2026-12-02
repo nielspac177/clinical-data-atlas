@@ -6,7 +6,7 @@
   "native_id": "brain-tr-gammaknife",
   "payload": {
     "datacite": {
-      "citationCount": 5,
+      "citationCount": 6,
       "container": {},
       "contentUrl": [],
       "contributors": [],
@@ -111,7 +111,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2023-03-21",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "Here we release a brain cancer MRI dataset with the companion Gamma Knife treatment planning and follow-up data for the purpose of tumor recurrence prediction. The dataset consisted of 47 subjects. A total of 244 lesions were collected with annotations. The dataset contains original patient MRI images (in DICOM format), radiation therapy structure data (in DICOM and NRRD format), code, and clinical information. First, dose MRI images were resampled to original MRI spacing via a linear transformation. Second, each region in each patient's MRI was extracted and cropped out; note that one patient may have multiple lesions and or multiple imaging sessions. Third, the corresponding radiation dose information was cropped out to the resampled aligned lesion mask. In this way, each lesion MRI is paired with its radiation dose MRI. The release of this dataset is expected to contribute to the development of automated brain tumor recurrence prediction algorithms.",
@@ -121,7 +126,12 @@
       ],
       "doi": "10.7937/xb6d-py67",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "DICOM",
+        "DOCX",
+        "NRRD",
+        "XLSX"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -132,7 +142,7 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 16,
+      "metadataVersion": 20,
       "partCount": 0,
       "partOfCount": 0,
       "publicationYear": 2023,
@@ -188,7 +198,23 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Brain"
+        },
+        {
+          "subject": "Brain Cancer"
+        },
+        {
+          "subject": "Clinical Data"
+        },
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Radiology Images"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -208,12 +234,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-12-17T19:28:39Z",
+      "updated": "2026-11-12T20:49:12Z",
       "url": "https://www.cancerimagingarchive.net/collection/brain-tr-gammaknife/",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 5301
+      "viewCount": 5953
     },
     "nbia": null
   },

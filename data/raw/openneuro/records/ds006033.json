@@ -8,22 +8,22 @@
     "created": "2025-03-19T10:16:24.423Z",
     "id": "ds006033",
     "latestSnapshot": {
-      "created": "2025-05-08T09:02:04.000Z",
+      "created": "2026-11-02T09:58:28.000Z",
       "description": {
         "Authors": [
           "Foteini Simistira Liwicki"
         ],
-        "DatasetDOI": "doi:10.18112/openneuro.ds006033.v1.0.1",
+        "DatasetDOI": "doi:10.18112/openneuro.ds006033.v1.0.2",
         "Funding": [
           "Kompetensutveckling till professor, Lulea University of Technology, Sweden [LTU-154-2023]",
           "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet, 2023 [LTU-4908-2022]",
           "Kempe Foundation, Sweden [JCSMK23-0102]"
         ],
-        "HowToAcknowledge": "Please cite: [Your Publication or DOI]",
+        "HowToAcknowledge": "Please cite: \nSimistira Liwicki F, Saini R, Chakladar DD, Rakesh S, Gupta V, Eriksson J, Liwicki M. Simultaneous electroencephalography (EEG) and functional magnetic resonance imaging (fMRI) data during an inner speech task. Data in Brief. 2025 Nov 12:112258.",
         "License": "CC0",
         "Name": "Synchronous EEG and fMRI dataset on inner speech",
         "ReferencesAndLinks": [
-          " https://your-lab-website.com"
+          "https://www.ltu.se/luleauniversityoftechnology/research/researchsubjects/machinelearning/researchareas/healthintelligence"
         ]
       },
       "readme": "# Inner Speech EEG-fMRI Dataset\n\n## Description\nThis dataset contains simultaneous EEG-fMRI recordings for inner speech experiments. Data were collected using a 3T MRI scanner and 64-channel BrainProducts EEG system. The EEG data have undergone preprocessing, including pulse artifact removal, using the BrainVision Analyzer software. No further data transformations have been applied to ensure the dataset remains BIDS-compliant as \"raw\".\n\n## Subjects\n- Number of subjects: 3\n- Sessions per subject: 2\n- Tasks: Inner speech\n\n## Experimental Protocol\n- Each trial includes a fixation period (2s), stimulus display (2s), and rest (12s).\n- 8 words were presented in random order, each repeated 40 times.\n- EEG sampled at 5000 Hz, fMRI acquired with TR=2s.\n\n## Data Organization\n- Functional MRI data: `sub-xx/ses-xx/func/`\n- EEG data: `sub-xx/ses-xx/eeg/`\n- Event markers: `events.tsv`\n- BIDS-compatible metadata included in JSON sidecars.\n\n## Contact\nFor inquiries, contact: Foteini Simistira Liwicki (Foteini.liwicki@ltu.se)\n",
@@ -41,18 +41,18 @@
           "02",
           "01"
         ],
-        "size": 16449271220,
+        "size": 16449273834,
         "subjects": [
           "01",
-          "02",
-          "03"
+          "03",
+          "02"
         ],
         "tasks": [
           "innerspeech"
         ],
-        "totalFiles": 63
+        "totalFiles": 64
       },
-      "tag": "1.0.1"
+      "tag": "1.0.2"
     },
     "metadata": {
       "affirmedDefaced": false,

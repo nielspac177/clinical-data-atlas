@@ -1,0 +1,36 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-devise",
+  "payload": {
+    "abstract": "<p>MIMIC-IV-Ext-DeVisE contains counterfactual ICU admission notes designed to enable controlled behavioral evaluation of medical large language models (LLMs) to clinically meaningful perturbations in patient data. It was created as part of the DeVisE (Demographics and Vital Signs Evaluation) framework.</p>\n<p>The dataset includes 1,001 ICU admission notes derived from MIMIC-IV and 135,861 single-variable counterfactual perturbations: 25,025 for demographics (age, sex, ethnicity) and 110,836 for vital signs (heart rate, blood pressure -systolic and diastolic- , respiratory rate, oxygen saturation, and temperature). Vital-sign perturbations are additionally provided in both unstructured and template-based note formats, yielding 246,697 counterfactual records in total across all JSONL files. All other clinical content is preserved, enabling controlled analysis of model sensitivity to clinically meaningful changes.</p>\n<p>Two complementary formats are provided: (i) unstructured clinical text derived from discharge summaries and (ii) template-based structured notes containing only variables of interest also derived from discharge summaries. Counterfactual values are sampled from clinically grounded severity ranges to ensure realism and interpretability.</p>\n<p>The dataset supports research on robustness, fairness, and clinical reasoning in medical LLMs by enabling controlled, minimally differing input comparisons.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 11599801,
+    "core_doi": "10.13026/cvrx-1w79",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 393493510,
+    "public_project_uuid": "01be8f85-dcc0-465d-8b20-2bf9b592d299",
+    "publish_date": "2026-10-30",
+    "resource_type": "Database",
+    "short_description": "A dataset of ICU admission notes with single-variable counterfactuals (demographics and vital signs) enabling controlled evaluation of medical LLM sensitivity, robustness, and clinical reasoning to meaningful patient data changes.",
+    "slug": "mimic-iv-ext-devise",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-devise/1.0.0/",
+    "title": "MIMIC-IV-Ext-DeVisE. Counterfactual ICU Admission Notes for Behavioral Evaluation of Medical Language Models",
+    "topics": [
+      "mimic",
+      "counterfactuals",
+      "clinical notes"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/r89h-ed36"
+  },
+  "source": "physionet"
+}

@@ -6,7 +6,7 @@
   "native_id": "MIDI-B-Test-MIDI-B-Validation",
   "payload": {
     "datacite": {
-      "citationCount": 0,
+      "citationCount": 4,
       "container": {},
       "contentUrl": null,
       "contributors": [],
@@ -126,9 +126,9 @@
         },
         {
           "affiliation": [],
-          "familyName": null,
-          "givenName": "Laura Opsahl-Ong",
-          "name": "Laura Opsahl-Ong",
+          "familyName": "Opsahl-Ong",
+          "givenName": "Laura",
+          "name": "Opsahl-Ong, Laura",
           "nameIdentifiers": [
             {
               "nameIdentifier": "https://orcid.org/0009-0009-1614-1709",
@@ -195,7 +195,12 @@
           "nameType": "Personal"
         }
       ],
-      "dates": [],
+      "dates": [
+        {
+          "date": "2025-05-02",
+          "dateType": "Updated"
+        }
+      ],
       "descriptions": [
         {
           "description": "These resources comprise a large and diverse collection of multi-site, multi-modality, and multi-cancer clinical DICOM images from 538 subjects infused with synthetic PHI/PII in areas encountered by TCIA curation teams. Also provided is a TCIA-curated version of the synthetic dataset, along with mapping files for mapping identifiers between the two.\n\nThis new MIDI data resource includes DICOM datasets used in the Medical Image De-Identification Benchmark (MIDI-B) challenge at MICCAI 2024. They are accompanied by ground truth answer keys and a validation script for evaluating the effectiveness of medical image de-identification workflows. The validation script systematically assesses de-identified data against an answer key outlining appropriate actions and values for proper de-identification of medical images, promoting safer and more consistent medical image sharing.",
@@ -205,7 +210,12 @@
       ],
       "doi": "10.7937/cf2p-aw56",
       "downloadCount": 0,
-      "formats": [],
+      "formats": [
+        "CSV",
+        "DICOM",
+        "SQLITE",
+        "ZIP"
+      ],
       "fundingReferences": [],
       "geoLocations": [],
       "identifiers": [
@@ -232,8 +242,8 @@
       ],
       "isActive": true,
       "language": null,
-      "metadataVersion": 6,
-      "partCount": 0,
+      "metadataVersion": 11,
+      "partCount": 4,
       "partOfCount": 0,
       "publicationYear": 2025,
       "published": null,
@@ -256,7 +266,20 @@
       "sizes": [],
       "source": "fabricaForm",
       "state": "findable",
-      "subjects": [],
+      "subjects": [
+        {
+          "subject": "Human"
+        },
+        {
+          "subject": "Other"
+        },
+        {
+          "subject": "Radiology Images"
+        },
+        {
+          "subject": "Various"
+        }
+      ],
       "titles": [
         {
           "lang": null,
@@ -271,12 +294,12 @@
         "ris": "DATA",
         "schemaOrg": "Dataset"
       },
-      "updated": "2025-06-01T01:01:09Z",
+      "updated": "2026-11-12T20:56:46Z",
       "url": "https://www.cancerimagingarchive.net/collection/MIDI-B-Test-MIDI-B-Validation",
       "version": "1",
       "versionCount": 0,
       "versionOfCount": 0,
-      "viewCount": 2692
+      "viewCount": 3392
     },
     "nbia": null
   },

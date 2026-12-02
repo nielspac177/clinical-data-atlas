@@ -1,0 +1,38 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "veterinary-vitals-anesthesia",
+  "payload": {
+    "abstract": "<p>This resource contains physiological time-series recordings from dogs and cats undergoing inhalational general anesthesia at VIP Animal Medical Center, Cheongdam, Seoul, Republic of Korea. The dataset was assembled from routine clinical recordings obtained in 2026 and includes 226 anesthesia cases (191 canine and 35 feline). Some cases were stored as multiple sequential recording files, and a small number of animals contributed more than one case; animal-level identifiers are not included in this release. Data were acquired using Vital Recorder from Dr&auml;ger Infinity M540 patient monitors and, where connected to the recording system, Dr&auml;ger Atlan A350 anesthesia workstations. Available signals differ between recordings: some contain monitor-derived numerical measurements only, whereas others additionally contain physiological waveforms and/or anesthesia-machine measurements and settings. Accompanying clinical metadata describe species, breed, age, sex, neuter status, body weight, physical status, and procedures performed. The release includes 241 de-identified recording files, totaling approximately 369 hours of recording, together with file-level signal inventories, a data dictionary, and an example for reading the recordings. The resource supports exploratory veterinary perioperative physiology research, signal-processing method development, and feasibility assessment for future larger studies. It represents a single-center, availability-based cohort rather than a complete census of anesthetized patients; heterogeneous signal availability and limited subgroup sizes should be considered when interpreting analyses.</p>",
+    "access_policy": "Open",
+    "compressed_storage_size": 664451368,
+    "core_doi": "10.13026/1s2v-wc36",
+    "dua": null,
+    "is_latest_version": true,
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International Public License"
+    },
+    "main_storage_size": 685169095,
+    "public_project_uuid": "d0e9b4cb-c9eb-4cad-ad54-b9629ee3bab7",
+    "publish_date": "2026-10-28",
+    "resource_type": "Database",
+    "short_description": "A retrospective dataset of continuous vital sign time-series recorded from dogs and cats during general anesthesia, collected from a veterinary hospital's anesthesia machines and patient monitors.",
+    "slug": "veterinary-vitals-anesthesia",
+    "source_url": "https://physionet.org/content/veterinary-vitals-anesthesia/1.0.0/",
+    "title": "A Veterinary Vital Sign Time-Series Database Collected During General Anesthesia",
+    "topics": [
+      "canine",
+      "time series",
+      "feline",
+      "anesthesia",
+      "veterinary medicine",
+      "patient monitoring",
+      "vital signs"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/wvfp-p831"
+  },
+  "source": "physionet"
+}

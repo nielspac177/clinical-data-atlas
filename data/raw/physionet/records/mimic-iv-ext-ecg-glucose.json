@@ -1,0 +1,42 @@
+{
+  "endpoints": [
+    "https://physionet.org/api/v1/project/published/"
+  ],
+  "harvest_method": "api:physionet-published",
+  "native_id": "mimic-iv-ext-ecg-glucose",
+  "payload": {
+    "abstract": "<p>Dysglycaemia is common in hospitalised and critically ill patients, and non-invasive estimation of blood glucose from the electrocardiogram (ECG) is an active research area. However, large public resources that link ECGs to contemporaneous glucose measurements are lacking. MIMIC-IV-Ext-ECG-Glucose is a derived dataset of 437,671 glucose&ndash;ECG pairs from 131,771 patients at Beth Israel Deaconess Medical Center. It was built by linking laboratory blood glucose results from MIMIC-IV (v3.1) with the temporally nearest 12-lead diagnostic ECG from MIMIC-IV-ECG (v1.0) recorded within &plusmn;240 minutes. Records come from emergency department, inpatient and intensive care unit (ICU) encounters; 80,598 records (18.4%) were measured during an ICU stay. Each record is annotated along three quality dimensions: (1) exposure to exogenous insulin or intravenous dextrose within fixed pharmacokinetic windows, derived from ICU medication administration records; (2) ECG signal quality, measured with a ten-component Signal Quality Index (SQI) computed from machine measurements; and (3) temporal alignment, grouped into four tiers from TIGHT (&le;30 minutes) to EXTENDED (121&ndash;240 minutes). A composite usability tier (IDEAL, USABLE, CAUTION, EXCLUDE) combines the three dimensions. The 101 columns cover demographics, admission and ICU context, glucose values and lagged dynamics, ECG interval measurements, four QTc correction formulas and patient-level glycaemic summaries. A deterministic patient-level 80/10/10 train/validation/test split is provided. The BigQuery SQL used to generate the dataset is included.</p>",
+    "access_policy": "Credentialed",
+    "compressed_storage_size": 67394738,
+    "core_doi": "10.13026/rxgc-at27",
+    "dua": {
+      "name": "PhysioNet Credentialed Health Data Use Agreement 1.5.0"
+    },
+    "is_latest_version": true,
+    "license": {
+      "name": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "main_storage_size": 316646236,
+    "public_project_uuid": "c0250bbd-9db3-454c-9306-692b9bff95ec",
+    "publish_date": "2026-10-06",
+    "resource_type": "Database",
+    "short_description": "437,671 laboratory blood glucose–12-lead ECG pairs from 131,771 MIMIC-IV patients (ED, inpatient and ICU), with insulin/dextrose exposure flags, ECG signal quality, temporal alignment tiers and a patient-level split.",
+    "slug": "mimic-iv-ext-ecg-glucose",
+    "source_url": "https://physionet.org/content/mimic-iv-ext-ecg-glucose/1.0.0/",
+    "title": "MIMIC-IV-Ext-ECG-Glucose: Temporally Aligned 12-Lead ECG and Laboratory Blood Glucose Pairs with Quality and Pharmacological Annotations",
+    "topics": [
+      "signal quality",
+      "insulin",
+      "qt interval",
+      "mimic-iv",
+      "machine learning",
+      "glycemia",
+      "blood glucose",
+      "hypoglycemia",
+      "electrocardiogram"
+    ],
+    "version": "1.0.0",
+    "version_doi": "10.13026/nts2-vj76"
+  },
+  "source": "physionet"
+}

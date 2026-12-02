@@ -1,0 +1,157 @@
+{
+  "endpoints": [
+    "https://openneuro.org/crn/graphql"
+  ],
+  "harvest_method": "api:openneuro-graphql",
+  "native_id": "ds008942",
+  "payload": {
+    "created": "2026-10-15T00:42:42.770Z",
+    "id": "ds008942",
+    "latestSnapshot": {
+      "created": "2026-10-21T20:53:02.000Z",
+      "description": {
+        "Authors": [
+          "Fanhua Guo",
+          "Andy Jeesu Kim",
+          "Chenyang Zhao",
+          "Tanxin Dong",
+          "Zixuan Liu",
+          "Zidong Yang",
+          "Kay Jann",
+          "Xingfeng Shao",
+          "Neda Jahanshad",
+          "Mara Mather",
+          "Danny JJ Wang"
+        ],
+        "DatasetDOI": "doi:10.18112/openneuro.ds008942.v1.0.0",
+        "Funding": [
+          "US National Institute of Health grant UF1-NS100614",
+          "US National Institute of Health grant S10-OD025312",
+          "US National Institute of Health grant R01-NS114382",
+          "US National Institute of Health grant R01-EB032169",
+          "US National Institute of Health grant RF1AG084072",
+          "US National Institute of Health grant R01-EB028297",
+          "US National Institute of Health grant R01-NS134712",
+          "US National Institute of Health grant R01-NS121040"
+        ],
+        "HowToAcknowledge": "Please cite the corresponding paper or contact the authors for details.",
+        "License": "CC0",
+        "Name": "Distinct spatial organization of human hippocampal perfusion and microvascular pulsatility across age",
+        "ReferencesAndLinks": [
+          "https://doi.org/...",
+          "..."
+        ]
+      },
+      "readme": "raw data for hippocampal vascular MRI study\n\ncite this paper: \nF. Guo, A.J. Kim, C. Zhao, et al. Distinct spatial organization of human hippocampal perfusion and microvascular pulsatility across age. BioRxiv, 2026.\n\ndescribe:\n1. sub-XX_ses-XX_T1w.nii.gz is the anatomical image collected by MP2RAGE\n2. sub-XX_ses-XX_TOF.nii.gz is the artery image collected by TOF\n3. sub-XX_ses-XX_task-rest_acq-asl_run-01_desc-cbf/control.nii.gz in derivatives folder is the custom reconstructed CBF/control images collected by ASL\n4. sub-XX_ses-XX_task-rest_run-01_bold/cbv.nii.gz is the BOLD/VASO image collected by SS-SI VASO\n",
+      "summary": {
+        "dataProcessed": false,
+        "modalities": [
+          "mri"
+        ],
+        "secondaryModalities": [
+          "mri_functional",
+          "mri_structural"
+        ],
+        "sessions": [
+          "01"
+        ],
+        "size": 33110807993,
+        "subjects": [
+          "04",
+          "56",
+          "61",
+          "55",
+          "02",
+          "67",
+          "15",
+          "08",
+          "52",
+          "05",
+          "69",
+          "59",
+          "13",
+          "51",
+          "03",
+          "62",
+          "54",
+          "06",
+          "07",
+          "12",
+          "14",
+          "53",
+          "09",
+          "10",
+          "11",
+          "65",
+          "66",
+          "68",
+          "99",
+          "64",
+          "60",
+          "16",
+          "58",
+          "57",
+          "63"
+        ],
+        "tasks": [
+          "rest"
+        ],
+        "totalFiles": 206
+      },
+      "tag": "1.0.0"
+    },
+    "metadata": {
+      "affirmedDefaced": true,
+      "ages": [
+        31,
+        29,
+        31,
+        32,
+        28,
+        40,
+        29,
+        29,
+        30,
+        36,
+        25,
+        21,
+        22,
+        32,
+        30,
+        74,
+        74,
+        70,
+        55,
+        71,
+        72,
+        74,
+        59,
+        50,
+        85,
+        72,
+        65,
+        76,
+        84,
+        67,
+        75,
+        63,
+        80,
+        84,
+        72
+      ],
+      "associatedPaperDOI": "",
+      "dataProcessed": null,
+      "dxStatus": "Healthy / Control",
+      "grantFunderName": "",
+      "modalities": [
+        "mri"
+      ],
+      "species": "Human",
+      "studyDesign": "resting-states",
+      "studyDomain": "Hippocampus Vascular",
+      "studyLongitudinal": "Cross-Sectional"
+    },
+    "publishDate": "2026-10-21T20:53:37.001Z"
+  },
+  "source": "openneuro"
+}
